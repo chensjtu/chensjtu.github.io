@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research Map | Chen Yang — World Models and 3D Intelligence</title>
   <meta name="author" content="Chen Yang">
-  <meta name="description" content="Chen Yang's open research map connecting world models, pretrained 3D generation, sparse-view reconstruction, spatial intelligence, public project materials, and reproducible comparison.">
+  <meta name="description" content="Chen Yang's open research map connecting world models, pretrained 3D generation, 3D reconstruction, embodied AI and sim-to-real, 3D data, and LLMs for 3D.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://chensjtu.github.io/research.html">
   <link rel="alternate" hreflang="en" href="https://chensjtu.github.io/research.html">
@@ -31,7 +31,7 @@
     "name": "Chen Yang Research Map: World Models and 3D Intelligence",
     "description": "A connected research path spanning world models, pretrained 3D generation, sparse-view reconstruction, and spatial intelligence.",
     "inLanguage": "en",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-23",
     "about": { "@id": "https://chensjtu.github.io/#person" },
     "hasPart": [
       { "@id": "https://chensjtu.github.io/papers/supratex.html#article" },
@@ -43,7 +43,7 @@
       { "@id": "https://chensjtu.github.io/papers/surgisim.html#article" },
       { "@id": "https://chensjtu.github.io/papers/gaussianobject.html#article" }
     ],
-    "keywords": ["world models", "3D intelligence", "spatial intelligence", "3D generation", "3D reconstruction", "embodied AI"]
+    "keywords": ["world models", "3D intelligence", "spatial intelligence", "3D generation", "3D reconstruction", "embodied AI", "sim-to-real", "3D data", "LLM 3D"]
   }
   </script>
   <script type="application/ld+json">
@@ -120,6 +120,22 @@
             <li><a href="https://github.com/Loping151/ForPlane"><strong>LerPlane</strong></a> — fast 4D reconstruction of deformable tissues.</li>
             <li><a href="https://loping151.github.io/endogslam/"><strong>EndoGSLAM</strong></a> — dense endoscopic reconstruction and tracking.</li>
             <li><a href="https://ieeexplore.ieee.org/document/10494102"><strong>ForPlane</strong></a> — efficient dynamic neural representations.</li>
+          </ul>
+        </article>
+        <article class="research-track">
+          <h2>Embodied AI and Sim-to-Real</h2>
+          <p>Turn real captures into 3D environments that can be simulated, so embodied agents can train in scenes close to the real world. My work is on the real-to-sim side of this loop.</p>
+          <ul class="research-work-list">
+            <li><a href="papers/worldact.html"><strong>WorldAct</strong></a> — interaction-ready, object-centric scenes for embodied AI.</li>
+            <li><a href="papers/surgisim.html"><strong>VDSim</strong></a> — a real surgical video becomes a physics-based simulation, with tissue parameters estimated from the video.</li>
+          </ul>
+        </article>
+        <article class="research-track">
+          <h2>3D Data and LLMs for 3D</h2>
+          <p>Good 3D models start with good 3D data. I have long worked hands-on with it, and have recently begun exploring how large language models (LLMs) and agents can build in 3D.</p>
+          <ul class="research-work-list">
+            <li><strong>3D data</strong> — cleaning, preparation, and evaluation for large-scale 3D pretraining and post-training; SUPRA-Tex and UniLat3D were trained only on public data.</li>
+            <li><strong>LLM 3D</strong> — agent-driven, structured 3D scene generation, such as <a href="index.html#misc">an everyday photo rebuilt in Blender by an AI agent</a>.</li>
           </ul>
         </article>
       </div>

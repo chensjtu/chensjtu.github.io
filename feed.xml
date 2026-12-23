@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://chensjtu.github.io/</id>
   <title>Chen Yang — Research and Product Updates</title>
-  <updated>2026-12-22T00:00:00+08:00</updated>
+  <updated>2026-12-23T00:00:00+08:00</updated>
   <subtitle>Recent research, publications, and 3D intelligence product updates from Chen Yang.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://chensjtu.github.io/feed.xml" />
   <link rel="alternate" type="text/html" href="https://chensjtu.github.io/" />
@@ -10,6 +10,17 @@
     <name>Chen Yang</name>
     <uri>https://orcid.org/0000-0003-4496-7849</uri>
   </author>
+
+  <entry>
+    <id>https://chensjtu.github.io/#news-worldgrow-martel</id>
+    <title>WorldGrow cited in Martel from World Labs</title>
+    <link rel="alternate" type="text/html" href="https://chensjtu.github.io/#news-worldgrow-martel" />
+    <link rel="related" type="text/html" href="https://arxiv.org/abs/2612.35454" />
+    <published>2026-12-23T00:00:00+08:00</published>
+    <updated>2026-12-23T00:00:00+08:00</updated>
+    <category term="research" />
+    <summary type="text">WorldGrow is cited in Martel, the new 3D world generator from Fei-Fei Li, Justin Johnson, and colleagues at World Labs. Both build a world block by block, lay out its large structure before its detail, and extend it from what is already there.</summary>
+  </entry>
 
   <entry>
     <id>https://chensjtu.github.io/#news-supratex-iclr-2027</id>

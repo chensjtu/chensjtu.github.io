@@ -107,6 +107,9 @@
       }
     ],
     "knowsAbout": [
+      "3D vision",
+      "3D data curation and processing",
+      "LLM 3D: LLM- and agent-driven 3D scene generation",
       "Foundation world models",
       "World models for embodied AI",
       "Infinite 3D world generation",
@@ -118,6 +121,7 @@
       "Floor-plan-to-3D scene generation",
       "Spatial intelligence",
       "Embodied AI",
+      "Sim-to-real and real-to-sim 3D environments",
       "Sparse-view 3D reconstruction",
       "Gaussian splatting",
       "Neural radiance fields"

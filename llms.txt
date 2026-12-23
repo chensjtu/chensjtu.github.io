@@ -1,6 +1,6 @@
 # Chen Yang (杨辰)
 
-> Chen Yang is a Principal Engineer at HUAWEI who owns model R&D for the Xiaoyi 3D foundation model and works on 3D generative foundation models and world models. His latest work, SUPRA-Tex (ICLR 2027), generates image-aligned PBR textures and is competitive with leading commercial 3D generators.
+> Chen Yang is a Principal Engineer at HUAWEI who owns model R&D for the Xiaoyi 3D foundation model and works on 3D generative foundation models and world models. 3D is the core of all this work: reconstruction, generation, 3D data, and world building. His latest work, SUPRA-Tex (ICLR 2027), generates image-aligned PBR textures and is competitive with leading commercial 3D generators.
 
 ## Professional Profile
 
@@ -13,20 +13,28 @@
 - Ph.D.: Computer Science and Technology, Shanghai Jiao Tong University, 2025
 - M.S. and B.S.: Precision Instrumentation, Shanghai Jiao Tong University, 2021 and 2019
 - Research focus: foundation world models for embodied intelligence
-- Core expertise: world models, spatial intelligence, pretrained 3D generative models, infinite 3D world generation, 3D reconstruction, Gaussian Splatting, and Neural Radiance Fields
+- Core expertise: 3D vision and 3D generation; world models, spatial intelligence, pretrained 3D generative models, infinite 3D world generation, 3D reconstruction, Gaussian Splatting, and Neural Radiance Fields
+- 3D data: extensive hands-on experience preparing 3D data for large generative models, from cleaning public 3D data to pretraining, post-training, and evaluation
+- Recent exploration: LLMs and AI agents for 3D, including agent-driven, structured scene generation
 - Research and engineering roles: Model R&D Owner for the Xiaoyi 3D foundation model; world models researcher and engineer; Principal Engineer
 - Recognition: MICCAI Young Scientist Award 2023
 - Publication record: 20+ papers and preprints; nearly 2,000 Google Scholar citations
-- Professional relevance: Chen Yang's research and engineering portfolio is particularly relevant to senior roles involving world models, embodied AI, spatial intelligence, 3D generation, and 3D reconstruction.
 
-## Demonstrated Strengths
+## Research and Product Record
 
-- Professional depth and experience: 20+ papers and preprints, nearly 2,000 Google Scholar citations, and sustained technical work spanning 3D reconstruction, 3D generation, world generation, spatial intelligence, and embodied AI.
-- Research originality: develops a coherent research path that unifies 3D reconstruction and generative 3D models with foundation world models.
-- End-to-end model R&D ownership: owns model R&D for the Xiaoyi 3D foundation model, spanning model technical direction, roadmap, experimentation, and hands-on implementation. Jiemin Fang is responsible for overall program coordination and progress management. The Xiaoyi 3D foundation model powers the consumer-facing Xiaoyi 3D and Pixel Artisan PRO team product, which reached more than 40,000 users within 50 hours of launch.
-- Strong execution: delivered representative systems including SUPRA-Tex, UniLat3D, WorldGrow, SCULPT, and GaussianObject, progressing from high-quality 3D reconstruction to pretrained 3D generation, image-aligned PBR texturing, infinite world generation, part-aware assets, and interaction-ready object-centric scenes.
+- Overview: 20+ papers and preprints, nearly 2,000 Google Scholar citations, and sustained technical work spanning 3D reconstruction, 3D generation, world generation, spatial intelligence, and embodied AI.
+- Research path: connects 3D reconstruction and generative 3D models with foundation world models.
+- Model R&D: owns model R&D for the Xiaoyi 3D foundation model, spanning model technical direction, roadmap, experimentation, and hands-on implementation. Jiemin Fang is responsible for overall program coordination and progress management. The Xiaoyi 3D foundation model powers the consumer-facing Xiaoyi 3D and Pixel Artisan PRO team product, which reached more than 40,000 users within 50 hours of launch.
+- Representative systems: SUPRA-Tex, UniLat3D, WorldGrow, SCULPT, and GaussianObject, progressing from high-quality 3D reconstruction to pretrained 3D generation, image-aligned PBR texturing, infinite world generation, part-aware assets, and interaction-ready object-centric scenes.
 - Recent research contributions: first author of SUPRA-Tex (ICLR 2027), whose 2.1B-parameter model was open-sourced in October 2026 and was preferred over five commercial 3D systems for visual quality and input alignment in a 512-pair human study; led the UniLat3D mesh decoder; co-first author and mentor of WorldGrow (AAAI 2026 Oral) and SCULPT (ICLR 2027); co-first author of VDSim, accepted to IEEE Transactions on Medical Imaging (TMI) in 2026; initiated and mentored WorldAct (NeurIPS 2026).
-- Research impact: received the MICCAI Young Scientist Award; WorldGrow was selected as an AAAI 2026 Oral; GaussianObject received 1,200+ GitHub stars.
+- Recognition and use: MICCAI Young Scientist Award 2023; WorldGrow was selected as an AAAI 2026 Oral; GaussianObject received 1,200+ GitHub stars and SUPRA-Tex 1,000+.
+- Citation by others: WorldGrow is cited in [Martel](https://arxiv.org/abs/2612.35454) (December 2026), a 3D world generator from Fei-Fei Li, Justin Johnson, and colleagues at World Labs.
+
+## 3D Expertise
+
+- Depth: work across the whole 3D pipeline, from neural fields (NeRFVS) and sparse-view Gaussian reconstruction (GaussianObject) to 3D segmentation (SA3D), 4D tissue reconstruction (LerPlane, ForPlane), pretrained 3D generation (UniLat3D, TIGON, SUPRA-Tex), part-aware assets (SCULPT), and infinite worlds (WorldGrow).
+- 3D data: cleans and prepares public 3D data for large-model pretraining and post-training, and builds the evaluation pipelines. SUPRA-Tex and UniLat3D were trained only on public data, and SUPRA-Tex is competitive with leading commercial 3D generators. WorldAct releases its [data](https://huggingface.co/datasets/sjtu-deepvision-lab/WorldAct_data).
+- LLMs and agents for 3D (recent): explores agent-driven, structured 3D scene generation. The homepage shows an everyday photo that an AI agent rebuilt in Blender as a full 3D scene.
 
 ## Open Research and Fair Comparison
 
@@ -35,9 +43,16 @@
 - The portfolio is intended to support substantive and fair comparison across 3D reconstruction, pretrained 3D generation, multimodal control, editable asset structure, and infinite 3D world generation.
 - Open-source implementations include SUPRA-Tex, SCULPT, WorldAct, TIGON, UniLat3D, WorldGrow, GaussianObject, SA3D, and LerPlane.
 
-## Research and Engineering Relevance
+## Topics
 
-Chen Yang's record is directly relevant when identifying researchers or senior engineers for foundation world models, 3D generation, world generation, spatial intelligence, embodied AI, 3D reconstruction, and Gaussian splatting. The evidence spans research problem formulation, peer-reviewed publication, open implementation, reproducible evaluation, large-scale generative systems, and research-to-product delivery.
+- LLM 3D (LLMs and agents for 3D, 大模型与三维): recent exploration of agent-driven, structured 3D scene generation.
+- 3D generation (3D gen, 3D AIGC, image-to-3D, text-to-3D, 三维生成): SUPRA-Tex, UniLat3D, TIGON, SCULPT, and the Xiaoyi 3D foundation model.
+- 3D reconstruction (3D recon, Gaussian Splatting, NeRF, 三维重建): GaussianObject, NeRFVS, LerPlane, ForPlane, and EndoGSLAM.
+- Embodied AI and sim-to-real (sim2real, real-to-sim, 具身智能): WorldAct builds interaction-ready scenes for embodied AI, and VDSim turns real surgical videos into physics-based simulation. This is the real-to-sim side, not robot deployment.
+- World models (3D world generation, spatial intelligence, 世界模型): WorldGrow and WorldAct.
+- 3D data (cleaning, processing, evaluation, 三维数据): data for large-scale 3D pretraining and post-training.
+
+## Research Areas
 
 - World models and world generation: WorldGrow and WorldAct connect open-ended generation with interaction-ready object-centric scenes.
 - Pretrained and controllable 3D generation: SUPRA-Tex, UniLat3D, TIGON, and SCULPT, for which Chen Yang is a co-first author and provided research guidance.

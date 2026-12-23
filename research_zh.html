@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>研究路线 | 杨辰 — 世界模型与三维智能</title>
   <meta name="author" content="Chen Yang">
-  <meta name="description" content="杨辰的开放研究路线，连接世界模型、预训练三维生成、稀疏视图重建与空间智能，并提供公开项目材料与可复现公平比较记录。">
+  <meta name="description" content="杨辰的开放研究路线，连接世界模型、预训练三维生成、三维重建、具身智能与 Sim-to-Real、三维数据和 LLM 3D。">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://chensjtu.github.io/research_zh.html">
   <link rel="alternate" hreflang="en" href="https://chensjtu.github.io/research.html">
@@ -31,7 +31,7 @@
     "name": "杨辰研究路线：世界模型与三维智能",
     "description": "连接世界模型、预训练三维生成、稀疏视图重建与空间智能的连续研究路线。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-23",
     "about": { "@id": "https://chensjtu.github.io/#person" },
     "hasPart": [
       { "@id": "https://chensjtu.github.io/papers/supratex.html#article" },
@@ -43,7 +43,7 @@
       { "@id": "https://chensjtu.github.io/papers/surgisim.html#article" },
       { "@id": "https://chensjtu.github.io/papers/gaussianobject.html#article" }
     ],
-    "keywords": ["世界模型", "三维智能", "空间智能", "三维生成", "三维重建", "具身智能"]
+    "keywords": ["世界模型", "三维智能", "空间智能", "三维生成", "三维重建", "具身智能", "Sim-to-Real", "三维数据", "LLM 3D"]
   }
   </script>
   <script type="application/ld+json">
@@ -120,6 +120,22 @@
             <li><a href="https://github.com/Loping151/ForPlane"><strong>LerPlane</strong></a> — 可变形组织快速四维重建。</li>
             <li><a href="https://loping151.github.io/endogslam/"><strong>EndoGSLAM</strong></a> — 内窥镜稠密重建与跟踪。</li>
             <li><a href="https://ieeexplore.ieee.org/document/10494102"><strong>ForPlane</strong></a> — 高效动态神经表示。</li>
+          </ul>
+        </article>
+        <article class="research-track">
+          <h2>具身智能与 Sim-to-Real</h2>
+          <p>把真实采集转化为可仿真的三维环境，让具身智能体在接近真实的场景中训练。我的工作集中在其中的 real-to-sim 环节。</p>
+          <ul class="research-work-list">
+            <li><a href="papers/worldact_zh.html"><strong>WorldAct</strong></a> — 面向具身智能、可直接交互的物体中心场景。</li>
+            <li><a href="papers/surgisim_zh.html"><strong>VDSim</strong></a> — 将真实手术视频转化为物理仿真，组织参数直接从视频中估计。</li>
+          </ul>
+        </article>
+        <article class="research-track">
+          <h2>三维数据与 LLM 3D</h2>
+          <p>好的三维模型始于好的三维数据。我长期在一线处理三维数据，近期也开始探索大语言模型（LLM）与智能体如何在三维中搭建场景。</p>
+          <ul class="research-work-list">
+            <li><strong>三维数据</strong> — 面向大规模三维预训练与后训练的数据清洗、处理与评测；<span style="white-space: nowrap">SUPRA-Tex</span> 与 UniLat3D 均仅用公开数据训练。</li>
+            <li><strong>LLM 3D</strong> — 智能体驱动的结构化三维场景生成，例如<a href="index_zh.html#misc">由 AI 智能体在 Blender 中重建的一张生活照</a>。</li>
           </ul>
         </article>
       </div>
