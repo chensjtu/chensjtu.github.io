@@ -216,7 +216,12 @@
     var load = function (asked) {
       if (link.classList.contains('loading')) return;
       link.classList.add('loading');
-      import('../vendor/model-viewer.min.js').then(function () {
+      /* The pictures come first: the model is large and would hold them up on a slow line. */
+      var pictures = Array.from(link.closest('.misc-model').querySelectorAll('img'), function (image) {
+        image.loading = 'eager';
+        return image.decode().catch(function () {});
+      });
+      Promise.all(pictures).then(function () { return import('../vendor/model-viewer.min.js'); }).then(function () {
         var viewer = link.nextElementSibling.content.querySelector('model-viewer').cloneNode(true);
         var progress = viewer.querySelector('.model-progress'), words = progress.textContent;
         var turn = function () { viewer.toggleAttribute('auto-rotate', !still && !paused()); };
