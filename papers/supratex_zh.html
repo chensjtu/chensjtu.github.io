@@ -1,0 +1,132 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SUPRA-Tex: 3D Generation with Super-Aligned Texture | 杨辰</title>
+  <meta name="author" content="Chen Yang, Jiemin Fang, Fanpeng Meng, Zihao Huang, Jichen Pang, Guanjun Wu, Zhikuan Bao, Qi Tian">
+  <meta name="description" content="SUPRA-Tex 只需一张图像，即可生成纹理与参考图精准对齐、可重光照的 PBR 三维资产。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://chensjtu.github.io/papers/supratex_zh.html">
+  <link rel="alternate" hreflang="en" href="https://chensjtu.github.io/papers/supratex.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://chensjtu.github.io/papers/supratex_zh.html">
+  <link rel="alternate" hreflang="x-default" href="https://chensjtu.github.io/papers/supratex.html">
+  <script src="../assets/theme.js?v=aa4977a7"></script>
+  <link rel="stylesheet" href="../global.css?v=bd90e95e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="SUPRA-Tex: 3D Generation with Super-Aligned Texture">
+  <meta property="og:description" content="面向单图三维生成的参考图对齐、可重光照 PBR 纹理。">
+  <meta property="og:url" content="https://chensjtu.github.io/papers/supratex_zh.html">
+  <meta property="og:image" content="https://chensjtu.github.io/images/web/supratex.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="citation_title" content="SUPRA-Tex: 3D Generation with Super-Aligned Texture">
+  <meta name="citation_author" content="Chen Yang">
+  <meta name="citation_author" content="Jiemin Fang">
+  <meta name="citation_author" content="Fanpeng Meng">
+  <meta name="citation_author" content="Zihao Huang">
+  <meta name="citation_author" content="Jichen Pang">
+  <meta name="citation_author" content="Guanjun Wu">
+  <meta name="citation_author" content="Zhikuan Bao">
+  <meta name="citation_author" content="Qi Tian">
+  <meta name="citation_publication_date" content="2027">
+  <meta name="citation_online_date" content="2026/10/15">
+  <meta name="citation_conference_title" content="International Conference on Learning Representations (ICLR)">
+  <meta name="citation_arxiv_id" content="2610.22352">
+  <meta name="citation_doi" content="10.48550/arXiv.2610.22352">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2610.22352">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "@id": "https://chensjtu.github.io/papers/supratex.html#article",
+    "url": "https://chensjtu.github.io/papers/supratex_zh.html",
+    "headline": "SUPRA-Tex: 3D Generation with Super-Aligned Texture",
+    "description": "SUPRA-Tex 只需一张图像，即可生成纹理与参考图精准对齐、可重光照的 PBR 三维资产。",
+    "datePublished": "2026-10-15",
+    "isPartOf": {"@type": "CreativeWork", "name": "International Conference on Learning Representations (ICLR) 2027"},
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "image": "https://chensjtu.github.io/images/web/supratex.jpg",
+    "identifier": ["arXiv:2610.22352", "https://doi.org/10.48550/arXiv.2610.22352"],
+    "sameAs": ["https://arxiv.org/abs/2610.22352", "https://supra-3d.github.io/supratex/", "https://github.com/Supra-3D/supra-tex"],
+    "keywords": ["单图三维生成", "三维纹理生成", "PBR 材质", "纹理对齐"],
+    "author": [
+      {"@type":"Person","@id":"https://chensjtu.github.io/#person","name":"Chen Yang","url":"https://chensjtu.github.io/","identifier":"https://orcid.org/0000-0003-4496-7849","sameAs":"https://orcid.org/0000-0003-4496-7849"},
+      {"@type":"Person","name":"Jiemin Fang"},
+      {"@type":"Person","name":"Fanpeng Meng"},
+      {"@type":"Person","name":"Zihao Huang"},
+      {"@type":"Person","name":"Jichen Pang"},
+      {"@type":"Person","name":"Guanjun Wu"},
+      {"@type":"Person","name":"Zhikuan Bao"},
+      {"@type":"Person","name":"Qi Tian"}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebPage","@id":"https://chensjtu.github.io/papers/supratex_zh.html#page","url":"https://chensjtu.github.io/papers/supratex_zh.html","inLanguage":"zh-CN","mainEntity":{"@id":"https://chensjtu.github.io/papers/supratex.html#article"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","@id":"https://chensjtu.github.io/#person","identifier":{"@type":"PropertyValue","propertyID":"ORCID","value":"0000-0003-4496-7849","url":"https://orcid.org/0000-0003-4496-7849"},"sameAs":"https://orcid.org/0000-0003-4496-7849"}
+  </script>
+  <link rel="icon" type="image/png" sizes="64x64" href="../images/web/icon.png">
+</head>
+<body class="paper-page">
+  <main class="paper-page-shell">
+    <nav class="paper-page-nav" aria-label="论文导航">
+      <a href="../index_zh.html">← 杨辰</a>
+      <span><a href="supratex.html" lang="en">English</a> &nbsp;/&nbsp; <strong>中文</strong></span>
+      <button class="theme-switch" type="button" aria-label="切换浅色与深色" title="切换浅色与深色"></button>
+    </nav>
+    <article>
+      <header class="paper-page-header">
+        <p class="paper-kicker">单图三维生成</p>
+        <h1 lang="en">SUPRA-Tex: 3D Generation with <span class="keep">Super-Aligned</span> Texture</h1>
+        <p class="paper-authors"><strong><a href="../index_zh.html">Chen Yang*</a></strong>, Jiemin Fang*, Fanpeng Meng*, Zihao Huang, Jichen Pang, Guanjun Wu, Zhikuan Bao, Qi Tian</p>
+        <p class="paper-venue"><strong>ICLR</strong>，2027</p>
+        <div class="paper-resource-links" aria-label="论文资源">
+          <a href="https://supra-3d.github.io/supratex/">项目主页</a>
+          <a href="https://arxiv.org/abs/2610.22352">arXiv</a>
+          <a href="https://arxiv.org/pdf/2610.22352">PDF</a>
+          <a href="https://github.com/Supra-3D/supra-tex">代码</a>
+          <a href="https://huggingface.co/supra3d/supra-tex">模型权重</a>
+          <a href="https://huggingface.co/spaces/UniLat3D/Supra-Tex">在线体验</a>
+        </div>
+        <ul class="paper-tags" aria-label="研究关键词">
+          <li>单图三维生成</li><li>PBR 材质</li><li>纹理对齐</li>
+        </ul>
+      </header>
+      <figure class="paper-hero"><video autoplay loop muted playsinline controls preload="metadata" poster="../images/web/supratex.jpg" aria-label="SUPRA-Tex 参考图对齐的三维纹理生成演示"><source src="../videos/web/supratex.mp4" type="video/mp4"></video></figure>
+      <section class="paper-section" aria-labelledby="supratex-zh-tldr">
+        <h2 id="supratex-zh-tldr">一句话概述</h2>
+        <p class="paper-summary">只需一张图像，SUPRA-Tex 即可生成纹理与参考图精准对齐、可重光照的 PBR 三维资产，连细小文字、图案与材质边界都清晰保留。它先把图中可见的材质对齐到网格表面，再补全图中看不到的区域。</p>
+      </section>
+      <section class="paper-section" aria-labelledby="supratex-zh-abstract">
+        <h2 id="supratex-zh-abstract">摘要</h2>
+        <p>单图三维生成需要为三维网格赋予可重光照的材质，同时忠实保留参考图中的视觉细节。现有方法要么在融合不一致的多视角预测时产生伪影，要么因依赖隐式图像特征条件而难以保留精细细节。SUPRA-Tex 将可见材质估计、表面对齐与观测引导的三维补全解耦，让在有限三维数据上训练的生成器专注于保留可见信息、补全不可见表面。具体而言，首先由基于 MLLM 的图像编辑模型在参考视角下预测与光照分离的 PBR 贴图；随后将这些贴图投影到可见表面，并用预训练的材质 VAE 编码器编码为原生观测潜变量，使其与生成目标处于同一潜空间；最后，交错式流 Transformer 将这些潜变量作为固定的只读锚点，交替更新未观测区域与完整表面，生成完整的材质潜变量。由此，可见区域做到“所见即所得”，不可见表面也能得到连贯补全。SUPRA-Tex 仅使用公开数据集训练，在给定几何的纹理生成与端到端三维资产生成两项任务上均达到 SOTA，在真实场景图像上的表现媲美甚至超过领先的商业系统。</p>
+      </section>
+      <section class="paper-section" aria-labelledby="supratex-zh-contributions">
+        <h2 id="supratex-zh-contributions">主要贡献</h2>
+        <ul class="paper-contributions">
+          <li>在三维生成之前先建立与表面对齐的材质观测，让生成器专注于保留参考图细节、补全不可见表面。</li>
+          <li>提出原生观测编码，将参考视角的 PBR 估计投影到有效表面位置，并在目标潜空间中编码局部材质。</li>
+          <li>提出交错式流 Transformer，以固定的只读观测潜变量为锚点，交替更新未观测区域与完整表面，实现连贯的材质补全。</li>
+          <li>仅使用公开数据集训练；在加入合成背视图条件的设置下，512 组人类偏好对比中，输入对齐与视觉质量的胜率均高于五款商业系统。</li>
+        </ul>
+      </section>
+      <section class="paper-section" aria-labelledby="supratex-zh-citation">
+        <h2 id="supratex-zh-citation">引用</h2>
+        <pre class="paper-citation">@inproceedings{yang2026supratex,
+  title={{SUPRA-Tex}: 3D Generation with Super-Aligned Texture},
+  author={Yang, Chen and Fang, Jiemin and Meng, Fanpeng and Huang, Zihao and Pang, Jichen and Wu, Guanjun and Bao, Zhikuan and Tian, Qi},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
+  eprint={2610.22352},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2610.22352}
+}</pre>
+      </section>
+    </article>
+    <footer class="paper-page-footer"><a href="../index_zh.html#publications">← 返回杨辰的论文列表</a></footer>
+  </main>
+</body>
+</html>

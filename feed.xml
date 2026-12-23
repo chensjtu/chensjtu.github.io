@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://chensjtu.github.io/</id>
   <title>Chen Yang — Research and Product Updates</title>
-  <updated>2026-08-31T00:00:00+08:00</updated>
+  <updated>2026-12-22T00:00:00+08:00</updated>
   <subtitle>Recent research, publications, and 3D intelligence product updates from Chen Yang.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://chensjtu.github.io/feed.xml" />
   <link rel="alternate" type="text/html" href="https://chensjtu.github.io/" />
@@ -10,6 +10,50 @@
     <name>Chen Yang</name>
     <uri>https://orcid.org/0000-0003-4496-7849</uri>
   </author>
+
+  <entry>
+    <id>https://chensjtu.github.io/#news-supratex-iclr-2027</id>
+    <title>SUPRA-Tex accepted to ICLR 2027</title>
+    <link rel="alternate" type="text/html" href="https://chensjtu.github.io/papers/supratex.html" />
+    <published>2026-12-22T00:00:00+08:00</published>
+    <updated>2026-12-22T00:00:00+08:00</updated>
+    <category term="research" />
+    <category term="paper" />
+    <summary type="text">SUPRA-Tex was accepted to the International Conference on Learning Representations (ICLR) 2027. It generates PBR textures that stay aligned with the reference image.</summary>
+  </entry>
+
+  <entry>
+    <id>https://chensjtu.github.io/#news-sculpt-iclr-2027</id>
+    <title>SCULPT accepted to ICLR 2027</title>
+    <link rel="alternate" type="text/html" href="https://chensjtu.github.io/papers/sculpt.html" />
+    <published>2026-12-22T00:00:00+08:00</published>
+    <updated>2026-12-22T00:00:00+08:00</updated>
+    <category term="research" />
+    <category term="paper" />
+    <summary type="text">SCULPT was accepted to the International Conference on Learning Representations (ICLR) 2027 for its subtractive composition approach to part-aware 3D generation.</summary>
+  </entry>
+
+  <entry>
+    <id>https://chensjtu.github.io/#news-surgisim-tmi-2026</id>
+    <title>VDSim accepted to TMI</title>
+    <link rel="alternate" type="text/html" href="https://chensjtu.github.io/papers/surgisim.html" />
+    <published>2026-12-22T00:00:00+08:00</published>
+    <updated>2026-12-22T00:00:00+08:00</updated>
+    <category term="research" />
+    <category term="paper" />
+    <summary type="text">VDSim (formerly SurgiSim) was accepted to IEEE Transactions on Medical Imaging. It builds visually realistic soft-tissue simulations from monocular surgical videos.</summary>
+  </entry>
+
+  <entry>
+    <id>https://chensjtu.github.io/#news-supratex-stars</id>
+    <title>SUPRA-Tex surpasses 1,000 GitHub stars</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Supra-3D/supra-tex" />
+    <published>2026-12-05T00:00:00+08:00</published>
+    <updated>2026-12-05T00:00:00+08:00</updated>
+    <category term="research" />
+    <category term="open-source" />
+    <summary type="text">The open-source SUPRA-Tex repository surpassed 1,000 GitHub stars.</summary>
+  </entry>
 
   <entry>
     <id>https://chensjtu.github.io/papers/sculpt.html</id>
@@ -56,7 +100,7 @@
   <entry>
     <id>https://sjtu-deepvisionlab.github.io/WorldAct/</id>
     <title>WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes</title>
-    <link rel="alternate" type="text/html" href="https://sjtu-deepvisionlab.github.io/WorldAct/" />
+    <link rel="alternate" type="text/html" href="https://chensjtu.github.io/papers/worldact.html" />
     <published>2026-05-15T00:00:00+08:00</published>
     <updated>2026-05-15T00:00:00+08:00</updated>
     <category term="research" />

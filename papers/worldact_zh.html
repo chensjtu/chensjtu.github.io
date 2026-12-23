@@ -1,0 +1,149 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes | 杨辰</title>
+  <meta name="author" content="Jichen Hu, Jiawei Guo, Jiazhong Cen, Chen Yang, Sikuang Li, Wei Shen">
+  <meta name="description" content="WorldAct 将静态的 3D Gaussian 世界拆成独立物体与修复后的背景，让场景可以编辑，也能供机器人操作。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://chensjtu.github.io/papers/worldact_zh.html">
+  <link rel="alternate" hreflang="en" href="https://chensjtu.github.io/papers/worldact.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://chensjtu.github.io/papers/worldact_zh.html">
+  <link rel="alternate" hreflang="x-default" href="https://chensjtu.github.io/papers/worldact.html">
+  <script src="../assets/theme.js?v=aa4977a7"></script>
+  <link rel="stylesheet" href="../global.css?v=bd90e95e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes">
+  <meta property="og:description" content="把静态三维世界变成物体可编辑、可移动、可抓取的场景。">
+  <meta property="og:url" content="https://chensjtu.github.io/papers/worldact_zh.html">
+  <meta property="og:image" content="https://chensjtu.github.io/images/web/worldact.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="citation_title" content="WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes">
+  <meta name="citation_author" content="Jichen Hu">
+  <meta name="citation_author" content="Jiawei Guo">
+  <meta name="citation_author" content="Jiazhong Cen">
+  <meta name="citation_author" content="Chen Yang">
+  <meta name="citation_author" content="Sikuang Li">
+  <meta name="citation_author" content="Wei Shen">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_online_date" content="2026/05/15">
+  <meta name="citation_conference_title" content="Advances in Neural Information Processing Systems (NeurIPS)">
+  <meta name="citation_arxiv_id" content="2605.15843">
+  <meta name="citation_doi" content="10.48550/arXiv.2605.15843">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2605.15843">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "@id": "https://chensjtu.github.io/papers/worldact.html#article",
+    "url": "https://chensjtu.github.io/papers/worldact_zh.html",
+    "headline": "WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes",
+    "description": "WorldAct 将静态的 3D Gaussian 世界拆成独立物体与修复后的背景，让场景可以编辑，也能供机器人操作。",
+    "datePublished": "2026-05-15",
+    "isPartOf": {"@type": "CreativeWork", "name": "Advances in Neural Information Processing Systems (NeurIPS) 2026"},
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "image": "https://chensjtu.github.io/images/web/worldact.jpg",
+    "identifier": ["arXiv:2605.15843", "https://doi.org/10.48550/arXiv.2605.15843"],
+    "sameAs": ["https://arxiv.org/abs/2605.15843", "https://sjtu-deepvisionlab.github.io/WorldAct/", "https://github.com/SJTU-DeepVisionLab/WorldAct"],
+    "keywords": ["可交互三维世界", "物体中心场景", "3D Gaussian Splatting", "具身仿真"],
+    "author": [
+      {"@type":"Person","name":"Jichen Hu"},
+      {"@type":"Person","name":"Jiawei Guo"},
+      {"@type":"Person","name":"Jiazhong Cen"},
+      {"@type":"Person","@id":"https://chensjtu.github.io/#person","name":"Chen Yang","url":"https://chensjtu.github.io/","identifier":"https://orcid.org/0000-0003-4496-7849","sameAs":"https://orcid.org/0000-0003-4496-7849"},
+      {"@type":"Person","name":"Sikuang Li"},
+      {"@type":"Person","name":"Wei Shen"}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebPage","@id":"https://chensjtu.github.io/papers/worldact_zh.html#page","url":"https://chensjtu.github.io/papers/worldact_zh.html","inLanguage":"zh-CN","mainEntity":{"@id":"https://chensjtu.github.io/papers/worldact.html#article"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","@id":"https://chensjtu.github.io/#person","identifier":{"@type":"PropertyValue","propertyID":"ORCID","value":"0000-0003-4496-7849","url":"https://orcid.org/0000-0003-4496-7849"},"sameAs":"https://orcid.org/0000-0003-4496-7849"}
+  </script>
+  <link rel="icon" type="image/png" sizes="64x64" href="../images/web/icon.png">
+</head>
+<body class="paper-page">
+  <main class="paper-page-shell">
+    <nav class="paper-page-nav" aria-label="论文导航">
+      <a href="../index_zh.html">← 杨辰</a>
+      <span><a href="worldact.html" lang="en">English</a> &nbsp;/&nbsp; <strong>中文</strong></span>
+      <button class="theme-switch" type="button" aria-label="切换浅色与深色" title="切换浅色与深色"></button>
+    </nav>
+    <article>
+      <header class="paper-page-header">
+        <p class="paper-kicker">可交互三维世界</p>
+        <h1 lang="en">WorldAct: Activating Monolithic 3D Worlds into <span class="keep">Interactive-Ready</span> <span class="keep">Object-Centric</span> Scenes</h1>
+        <p class="paper-authors">Jichen Hu*, Jiawei Guo*, Jiazhong Cen*, <strong><a href="../index_zh.html">Chen Yang</a></strong>, Sikuang Li, Wei Shen</p>
+        <p class="paper-venue"><strong>NeurIPS</strong>，2026</p>
+        <p class="paper-role">杨辰发起该项目并参与研究指导。</p>
+        <div class="paper-resource-links" aria-label="论文资源">
+          <a href="https://sjtu-deepvisionlab.github.io/WorldAct/">项目主页</a>
+          <a href="https://arxiv.org/abs/2605.15843">arXiv</a>
+          <a href="https://arxiv.org/pdf/2605.15843">PDF</a>
+          <a href="https://github.com/SJTU-DeepVisionLab/WorldAct">代码</a>
+          <a href="https://huggingface.co/datasets/sjtu-deepvision-lab/WorldAct_data">数据</a>
+        </div>
+        <ul class="paper-tags" aria-label="研究关键词">
+          <li>世界模型</li><li>物体中心场景</li><li>具身仿真</li>
+        </ul>
+      </header>
+      <figure class="paper-hero"><video autoplay loop muted playsinline controls preload="metadata" poster="../images/web/worldact.jpg" aria-label="WorldAct 演示：机械臂在转换后的三维场景中操作"><source src="../videos/web/worldact.mp4" type="video/mp4"></video></figure>
+      <section class="paper-section" aria-labelledby="worldact-zh-tldr">
+        <h2 id="worldact-zh-tldr">一句话概述</h2>
+        <p class="paper-summary">生成的三维世界看起来很真实，里面的东西却是连成一体的。WorldAct 找出其中的物体，把它们逐一拆开，修复被遮挡的背景，再放回干净完整的物体，让人可以编辑场景，也让机器人可以在其中行动。</p>
+      </section>
+      <section class="paper-section" aria-labelledby="worldact-zh-overview">
+        <h2 id="worldact-zh-overview">概述</h2>
+        <p>近来的三维世界模型可以由文字或图像生成大范围、连贯的场景，但输出通常是一整团 3D Gaussian，杯子、桌子和墙面融在一起。什么都拿不起来，也无法移动或替换，因此既难用于内容创作，也难用于训练具身智能体。</p>
+        <p>WorldAct 以这样的场景为输入，无论它是生成的还是重建的，都无需人工标注即可完成转换。结果保留原场景的观感，同时每个物体都有独立的 Gaussian 与网格，背景也有自己的碰撞几何。</p>
+        <figure class="paper-hero"><img src="../images/worldact-teaser.png" width="1110" height="486" loading="lazy" alt="左：原始静态场景。右：同一场景拆出独立物体，机械臂将其抓起并移动。"></figure>
+      </section>
+      <section class="paper-section" aria-labelledby="worldact-zh-method">
+        <h2 id="worldact-zh-method">工作流程</h2>
+        <ol class="paper-contributions">
+          <li><strong>发现：</strong>视觉语言智能体浏览场景的渲染画面，列出其中可以操作的物体。</li>
+          <li><strong>拆分：</strong>在多个视角中分割每个物体，再把掩码提升到三维，将它的 Gaussian 从场景中分离出来。</li>
+          <li><strong>修复：</strong>补全物体移走后留下的空洞并还原到三维，同时用简化的背景网格提供碰撞几何。</li>
+          <li><strong>重生成：</strong>智能体为每个物体挑选最清晰的视角，据此生成完整的三维资产。</li>
+          <li><strong>组装：</strong>将每个资产对齐回原来的位置，并约束它与支撑面接触、不与其他表面穿插。</li>
+        </ol>
+      </section>
+      <section class="paper-section" aria-labelledby="worldact-zh-contributions">
+        <h2 id="worldact-zh-contributions">主要贡献</h2>
+        <ul class="paper-contributions">
+          <li>提出一套框架，将整体式三维场景转换为物体独立、可编辑、可操作的环境。</li>
+          <li>设计由智能体驱动的流程，自动完成物体发现、场景拆分、背景修复与物体重建，无需人工标注。</li>
+          <li>以实际用途为中心进行评测，涵盖场景编辑、机器人抓取、视觉质量与用户研究。</li>
+        </ul>
+      </section>
+      <section class="paper-section" aria-labelledby="worldact-zh-results">
+        <h2 id="worldact-zh-results">实验结果</h2>
+        <ul class="paper-contributions">
+          <li><strong>智能体能找到更多物体：</strong>可交互物体的召回率在 Marble 场景中从 23.8% 提升到 78.8%，在 HY-World 场景中从 8.1% 提升到 71.0%。</li>
+          <li><strong>机器人可以在转换后的场景中学习：</strong>预训练策略抓取杯子和细瓶各 10 次，全部失败。每个物体用场景中自动采集的 20 条示范微调后，杯子 10 次全部成功，细瓶 10 次成功 7 次。</li>
+          <li><strong>物体质量提升，整体观感略有损失：</strong>20 名参与者按五分制评分，重新生成的物体整体质量从 2.49 分升至 3.75 分，转换后的场景为 4.13 分，略低于原场景的 4.41 分。</li>
+          <li><strong>单张消费级显卡即可运行：</strong>转换一个场景通常需要约 1 小时，使用一张 RTX 3090。</li>
+        </ul>
+        <p>目前的局限：质量与摩擦等物理参数仍需手动设定，且只支持刚性物体。</p>
+      </section>
+      <section class="paper-section" aria-labelledby="worldact-zh-citation">
+        <h2 id="worldact-zh-citation">引用</h2>
+        <pre class="paper-citation">@inproceedings{hu2026worldact,
+  title={{WorldAct}: Activating Monolithic {3D} Worlds into Interactive-Ready Object-Centric Scenes},
+  author={Hu, Jichen and Guo, Jiawei and Cen, Jiazhong and Yang, Chen and Li, Sikuang and Shen, Wei},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2026},
+  eprint={2605.15843},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2605.15843}
+}</pre>
+      </section>
+    </article>
+    <footer class="paper-page-footer"><a href="../index_zh.html#publications">← 返回杨辰的论文列表</a></footer>
+  </main>
+</body>
+</html>

@@ -6,7 +6,7 @@
   "name": "Chen Yang (杨辰) — Xiaoyi 3D Model R&D Owner",
   "description": "Machine-readable profile of Chen Yang, a Principal Engineer at HUAWEI who owns end-to-end model R&D for the Xiaoyi 3D foundation model while advancing world models and spatial intelligence research. Jiemin Fang is responsible for overall program coordination and progress management.",
   "inLanguage": "en",
-  "dateModified": "2026-08-31",
+  "dateModified": "2026-12-22",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://chensjtu.github.io/#person",
@@ -40,15 +40,35 @@
       "name": "Shanghai Jiao Tong University",
       "sameAs": "https://www.sjtu.edu.cn/"
     },
-    "hasCredential": {
-      "@type": "EducationalOccupationalCredential",
-      "credentialCategory": "PhD",
-      "name": "Ph.D. in Computer Science and Technology",
-      "recognizedBy": {
-        "@type": "CollegeOrUniversity",
-        "name": "Shanghai Jiao Tong University"
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "PhD",
+        "name": "Ph.D. in Computer Science and Technology",
+        "recognizedBy": {
+          "@type": "CollegeOrUniversity",
+          "name": "Shanghai Jiao Tong University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Master's degree",
+        "name": "M.S. in Precision Instrumentation",
+        "recognizedBy": {
+          "@type": "CollegeOrUniversity",
+          "name": "Shanghai Jiao Tong University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Bachelor's degree",
+        "name": "B.S. in Precision Instrumentation",
+        "recognizedBy": {
+          "@type": "CollegeOrUniversity",
+          "name": "Shanghai Jiao Tong University"
+        }
       }
-    },
+    ],
     "hasOccupation": [
       {
         "@type": "Occupation",
@@ -116,6 +136,24 @@
     "subjectOf": [
       {
         "@type": "ScholarlyArticle",
+        "@id": "https://chensjtu.github.io/papers/supratex.html#article",
+        "name": "SUPRA-Tex: 3D Generation with Super-Aligned Texture",
+        "url": "https://chensjtu.github.io/papers/supratex.html",
+        "isAccessibleForFree": true,
+        "about": ["3D generation", "image-aligned PBR texture generation"],
+        "author": { "@id": "https://chensjtu.github.io/#person" },
+        "creditText": "Chen Yang: first author; Chen Yang, Jiemin Fang, and Fanpeng Meng contributed equally",
+        "creativeWorkStatus": "Accepted to ICLR 2027",
+        "sameAs": ["https://arxiv.org/abs/2610.22352", "https://supra-3d.github.io/supratex/"],
+        "subjectOf": {
+          "@type": "SoftwareSourceCode",
+          "name": "SUPRA-Tex open-source implementation",
+          "codeRepository": "https://github.com/Supra-3D/supra-tex",
+          "isAccessibleForFree": true
+        }
+      },
+      {
+        "@type": "ScholarlyArticle",
         "@id": "https://chensjtu.github.io/papers/sculpt.html#article",
         "name": "SCULPT: Subtractive Composition for 3D Part Generation",
         "url": "https://chensjtu.github.io/papers/sculpt.html",
@@ -123,6 +161,7 @@
         "about": ["part-aware 3D generation", "structured 3D latents"],
         "author": { "@id": "https://chensjtu.github.io/#person" },
         "creditText": "Chen Yang: co-first author and research guidance",
+        "creativeWorkStatus": "Accepted to ICLR 2027",
         "sameAs": ["https://arxiv.org/abs/2608.13541", "https://sculpt-part.github.io/"],
         "subjectOf": {
           "@type": "SoftwareSourceCode",
@@ -133,9 +172,22 @@
       },
       {
         "@type": "ScholarlyArticle",
-        "@id": "https://sjtu-deepvisionlab.github.io/WorldAct/#paper",
+        "@id": "https://chensjtu.github.io/papers/surgisim.html#article",
+        "name": "Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos",
+        "alternativeHeadline": ["VDSim: Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos", "SurgiSim: Realistic Surgical Simulation from Monocular Videos"],
+        "url": "https://chensjtu.github.io/papers/surgisim.html",
+        "isAccessibleForFree": true,
+        "about": ["surgical simulation", "3D Gaussian splatting", "deformable tissue modeling"],
+        "author": { "@id": "https://chensjtu.github.io/#person" },
+        "creditText": "Chen Yang: co-first author",
+        "creativeWorkStatus": "Accepted to IEEE Transactions on Medical Imaging (TMI), 2026",
+        "sameAs": ["https://arxiv.org/abs/2412.02359", "https://namaenashibot.github.io/000_SurgiSim/", "https://github.com/NamaeNashiBot/SurgiSim"]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://chensjtu.github.io/papers/worldact.html#article",
         "name": "WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes",
-        "url": "https://sjtu-deepvisionlab.github.io/WorldAct/",
+        "url": "https://chensjtu.github.io/papers/worldact.html",
         "isAccessibleForFree": true,
         "about": ["interactive 3D worlds", "object-centric scenes", "3D Gaussian splatting"],
         "author": [

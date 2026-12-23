@@ -1,0 +1,40 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>VDSim: Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos | 杨辰</title><meta name="author" content="Kailing Wang, Chen Yang, Keyang Zhao, Xiaokang Yang, Wei Shen"><meta name="description" content="VDSim 将单目手术视频转换为可直接用于仿真的三维高斯场景，并在其中模拟视觉逼真的软组织黏弹性形变。"><meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://chensjtu.github.io/papers/surgisim_zh.html"><link rel="alternate" hreflang="en" href="https://chensjtu.github.io/papers/surgisim.html"><link rel="alternate" hreflang="zh-CN" href="https://chensjtu.github.io/papers/surgisim_zh.html"><link rel="alternate" hreflang="x-default" href="https://chensjtu.github.io/papers/surgisim.html"><script src="../assets/theme.js?v=aa4977a7"></script>
+<link rel="stylesheet" href="../global.css?v=bd90e95e">
+  <meta property="og:type" content="article"><meta property="og:title" content="VDSim: Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos"><meta property="og:description" content="从单目手术视频到视觉逼真的、基于物理的软组织仿真。"><meta property="og:url" content="https://chensjtu.github.io/papers/surgisim_zh.html"><meta property="og:image" content="https://chensjtu.github.io/images/web/surgisim.jpg"><meta name="twitter:card" content="summary_large_image">
+  <meta name="citation_title" content="Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos"><meta name="citation_author" content="Kailing Wang"><meta name="citation_author" content="Chen Yang"><meta name="citation_author" content="Keyang Zhao"><meta name="citation_author" content="Xiaokang Yang"><meta name="citation_author" content="Wei Shen"><meta name="citation_publication_date" content="2024/12/03"><meta name="citation_journal_title" content="IEEE Transactions on Medical Imaging"><meta name="citation_arxiv_id" content="2412.02359"><meta name="citation_pdf_url" content="https://arxiv.org/pdf/2412.02359">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ScholarlyArticle","@id":"https://chensjtu.github.io/papers/surgisim.html#article","url":"https://chensjtu.github.io/papers/surgisim_zh.html","headline":"VDSim: Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos","alternativeHeadline":["Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos","SurgiSim: Realistic Surgical Simulation from Monocular Videos"],"description":"VDSim 将单目手术视频转换为可直接用于仿真的三维高斯场景，并在其中模拟视觉逼真的软组织黏弹性形变。","datePublished":"2024-12-03","inLanguage":"en","isAccessibleForFree":true,"image":"https://chensjtu.github.io/images/web/surgisim.jpg","identifier":["arXiv:2412.02359","https://doi.org/10.48550/arXiv.2412.02359"],"sameAs":["https://arxiv.org/abs/2412.02359","https://namaenashibot.github.io/000_SurgiSim/","https://github.com/NamaeNashiBot/SurgiSim"],"keywords":["手术仿真","单目手术视频","三维高斯泼溅","黏弹性形变","物质点法","物理参数估计"],"author":[{"@type":"Person","name":"Kailing Wang"},{"@type":"Person","@id":"https://chensjtu.github.io/#person","name":"Chen Yang","url":"https://chensjtu.github.io/"},{"@type":"Person","name":"Keyang Zhao"},{"@type":"Person","name":"Xiaokang Yang"},{"@type":"Person","name":"Wei Shen"}],"isPartOf":{"@type":"Periodical","name":"IEEE Transactions on Medical Imaging"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebPage","@id":"https://chensjtu.github.io/papers/surgisim_zh.html#page","url":"https://chensjtu.github.io/papers/surgisim_zh.html","inLanguage":"zh-CN","mainEntity":{"@id":"https://chensjtu.github.io/papers/surgisim.html#article"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","@id":"https://chensjtu.github.io/#person","identifier":{"@type":"PropertyValue","propertyID":"ORCID","value":"0000-0003-4496-7849","url":"https://orcid.org/0000-0003-4496-7849"},"sameAs":"https://orcid.org/0000-0003-4496-7849"}
+  </script>
+  <link rel="icon" type="image/png" sizes="64x64" href="../images/web/icon.png">
+</head>
+<body class="paper-page">
+  <main class="paper-page-shell">
+    <nav class="paper-page-nav" aria-label="论文导航"><a href="../index_zh.html">← 杨辰</a><span><a href="surgisim.html" lang="en">English</a> &nbsp;/&nbsp; <strong>中文</strong></span><button class="theme-switch" type="button" aria-label="切换浅色与深色" title="切换浅色与深色"></button></nav>
+    <article>
+      <header class="paper-page-header"><p class="paper-kicker">手术仿真</p><h1 lang="en">VDSim: Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos</h1><p class="paper-authors">Kailing Wang*, <strong><a href="../index_zh.html">Chen Yang*</a></strong>, Keyang Zhao, Xiaokang Yang, Wei Shen</p><p class="paper-venue"><strong>IEEE Transactions on Medical Imaging (TMI)</strong>，2026（已录用）。arXiv 版标题为 “SurgiSim: Realistic Surgical Simulation from Monocular Videos”。</p><div class="paper-resource-links" aria-label="论文资源"><a href="https://namaenashibot.github.io/000_SurgiSim/">项目主页</a><a href="https://arxiv.org/abs/2412.02359">arXiv</a><a href="https://arxiv.org/pdf/2412.02359">PDF</a><a href="https://github.com/NamaeNashiBot/SurgiSim">项目仓库</a></div><ul class="paper-tags" aria-label="研究关键词"><li>手术仿真</li><li>高斯泼溅</li><li>黏弹性动力学</li></ul></header>
+      <figure class="paper-hero paper-hero-small"><video loop muted controls playsinline preload="metadata" poster="../images/web/surgisim.jpg"><source src="../videos/web/surgisim.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></figure>
+      <section class="paper-section" aria-labelledby="surgisim-zh-tldr"><h2 id="surgisim-zh-tldr">一句话概述</h2><p class="paper-summary">只需在首帧框选一次，VDSim 就能自动将一段单目手术视频转换为几何一致的三维高斯场景，从同一段视频中推断组织的物理参数，并在该场景中完成视觉逼真的软组织黏弹性仿真。</p></section>
+      <section class="paper-section" aria-labelledby="surgisim-zh-abstract"><h2 id="surgisim-zh-abstract">摘要</h2><p>现有手术仿真系统通常依赖人工构建网格和手动调节物理参数，可模拟的场景因而受到限制。VDSim 则直接从容易获取的单目手术视频出发：以规范空间中的三维高斯和形变场表示动态手术场景，通过带有轨迹正则与各向异性正则的多阶段优化保持规范场景的几何一致性，再经表面增厚获得仿真所需的体积。在物理建模方面，方法采用基于 Maxwell 模型的黏弹性形变模型，并用物质点法（MPM）求解，从而抑制纯弹性模型常见的果冻状来回振荡。组织的物理参数同样来自视频：先借助点跟踪和深度估计恢复组织运动，用它驱动仿真，再最小化仿真结果与输入视频之间的差异。在 EndoNeRF 视频片段上，VDSim 比对比基线更忠实地复现了视频中的操作；在 68 人参与的用户研究中，外科医生（57.8%）和普通观众（77.8%）最偏好的都是 VDSim 的结果。</p></section>
+      <section class="paper-section" aria-labelledby="surgisim-zh-contributions"><h2 id="surgisim-zh-contributions">主要贡献</h2><ul class="paper-contributions"><li>以单目手术视频为输入，仅需在首帧框选一次，即可自动构建可用于仿真的手术环境，并在其中完成基于物理的仿真。</li><li>提出面向三维高斯泼溅的多阶段优化策略，在随时间变化的形变中保持几何一致性。</li><li>将黏弹性形变模型与物理参数自动估计相结合，借助点跟踪和深度估计从视频中获取组织参数。</li></ul></section>
+      <section class="paper-section" aria-labelledby="surgisim-zh-citation"><h2 id="surgisim-zh-citation">引用</h2><pre class="paper-citation">@article{wang2026vdsim,
+  title={Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos},
+  author={Wang, Kailing and Yang, Chen and Zhao, Keyang and Yang, Xiaokang and Shen, Wei},
+  journal={IEEE Transactions on Medical Imaging},
+  year={2026},
+  note={Accepted}
+}</pre></section>
+    </article>
+    <footer class="paper-page-footer"><a href="../index_zh.html#publications">← 返回杨辰的论文列表</a></footer>
+  </main>
+</body>
+</html>

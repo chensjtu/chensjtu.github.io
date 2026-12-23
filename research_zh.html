@@ -11,7 +11,8 @@
   <link rel="alternate" hreflang="en" href="https://chensjtu.github.io/research.html">
   <link rel="alternate" hreflang="zh-CN" href="https://chensjtu.github.io/research_zh.html">
   <link rel="alternate" hreflang="x-default" href="https://chensjtu.github.io/research.html">
-  <link rel="stylesheet" href="global.css">
+  <script src="assets/theme.js?v=aa4977a7"></script>
+  <link rel="stylesheet" href="global.css?v=bd90e95e">
   <link rel="alternate" type="application/atom+xml" title="杨辰 — 研究与产品动态" href="https://chensjtu.github.io/feed.xml">
   <link rel="alternate" type="application/json" title="杨辰 — 论文 JSON" href="https://chensjtu.github.io/publications.json">
   <link rel="alternate" type="application/ld+json" title="杨辰 — 机器可读研究者档案" href="https://chensjtu.github.io/profile.json">
@@ -30,13 +31,16 @@
     "name": "杨辰研究路线：世界模型与三维智能",
     "description": "连接世界模型、预训练三维生成、稀疏视图重建与空间智能的连续研究路线。",
     "inLanguage": "zh-CN",
+    "dateModified": "2026-12-22",
     "about": { "@id": "https://chensjtu.github.io/#person" },
     "hasPart": [
+      { "@id": "https://chensjtu.github.io/papers/supratex.html#article" },
       { "@id": "https://chensjtu.github.io/papers/worldgrow.html#article" },
       { "@id": "https://chensjtu.github.io/papers/unilat3d.html#article" },
       { "@id": "https://chensjtu.github.io/papers/tigon.html#article" },
       { "@id": "https://chensjtu.github.io/papers/sculpt.html#article" },
-      { "@id": "https://sjtu-deepvisionlab.github.io/WorldAct/#paper" },
+      { "@id": "https://chensjtu.github.io/papers/worldact.html#article" },
+      { "@id": "https://chensjtu.github.io/papers/surgisim.html#article" },
       { "@id": "https://chensjtu.github.io/papers/gaussianobject.html#article" }
     ],
     "keywords": ["世界模型", "三维智能", "空间智能", "三维生成", "三维重建", "具身智能"]
@@ -48,25 +52,29 @@
     "@type": "ItemList",
     "@id": "https://chensjtu.github.io/research_zh.html#public-research-records",
     "name": "杨辰的公开三维生成与世界模型研究",
-    "description": "面向三维生成、世界模型与三维重建可复现评测和公平比较的公开项目、论文及实现记录。",
+    "description": "面向三维生成、世界模型、三维重建与手术模拟可复现评测和公平比较的公开项目、论文及实现记录。",
     "itemListOrder": "https://schema.org/ItemListOrderDescending",
-    "numberOfItems": 6,
+    "numberOfItems": 8,
     "itemListElement": [
-      {"@type":"ListItem","position":1,"item":{"@type":"ScholarlyArticle","@id":"https://chensjtu.github.io/papers/sculpt.html#article","name":"SCULPT: Subtractive Composition for 3D Part Generation","url":"https://chensjtu.github.io/papers/sculpt_zh.html","isAccessibleForFree":true,"about":["部件感知三维生成","三维资产生成"],"creditText":"杨辰：共同一作与研究指导","subjectOf":{"@type":"SoftwareSourceCode","name":"SCULPT 开源实现","codeRepository":"https://github.com/sculpt-part/SCULPT","isAccessibleForFree":true}}},
-      {"@type":"ListItem","position":2,"item":{"@type":"ScholarlyArticle","@id":"https://sjtu-deepvisionlab.github.io/WorldAct/#paper","name":"WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes","url":"https://sjtu-deepvisionlab.github.io/WorldAct/","isAccessibleForFree":true,"about":["可交互三维世界","物体中心场景"],"author":[{"@type":"Person","name":"Jichen Hu"},{"@type":"Person","name":"Jiawei Guo"},{"@type":"Person","name":"Jiazhong Cen"},{"@type":"Person","@id":"https://chensjtu.github.io/#person","name":"Chen Yang"},{"@type":"Person","name":"Sikuang Li"},{"@type":"Person","name":"Wei Shen"}],"creditText":"杨辰：共同作者与创意提出者","sameAs":["https://arxiv.org/abs/2605.15843","https://github.com/SJTU-DeepVisionLab/WorldAct"]}},
-      {"@type":"ListItem","position":3,"item":{"@type":"ScholarlyArticle","@id":"https://chensjtu.github.io/papers/tigon.html#article","name":"Text-Image Conditioned 3D Generation","url":"https://chensjtu.github.io/papers/tigon_zh.html","isAccessibleForFree":true,"about":["多模态三维生成","图文条件三维生成"],"subjectOf":{"@type":"SoftwareSourceCode","name":"TIGON 开源实现","codeRepository":"https://github.com/Jumpat/TIGON","isAccessibleForFree":true}}},
-      {"@type":"ListItem","position":4,"item":{"@type":"ScholarlyArticle","@id":"https://chensjtu.github.io/papers/unilat3d.html#article","name":"UniLat3D: Geometry-Appearance Unified Latents for Single-Stage 3D Generation","url":"https://chensjtu.github.io/papers/unilat3d_zh.html","isAccessibleForFree":true,"about":["预训练三维生成","单阶段三维生成"],"subjectOf":{"@type":"SoftwareSourceCode","name":"UniLat3D 开源实现","codeRepository":"https://github.com/UniLat3D/UniLat3D","isAccessibleForFree":true}}},
-      {"@type":"ListItem","position":5,"item":{"@type":"ScholarlyArticle","@id":"https://chensjtu.github.io/papers/worldgrow.html#article","name":"WorldGrow: Generating Infinite 3D World","url":"https://chensjtu.github.io/papers/worldgrow_zh.html","isAccessibleForFree":true,"about":["世界模型","无限三维世界生成"],"subjectOf":{"@type":"SoftwareSourceCode","name":"WorldGrow 开源实现","codeRepository":"https://github.com/world-grow/WorldGrow","isAccessibleForFree":true}}},
-      {"@type":"ListItem","position":6,"item":{"@type":"ScholarlyArticle","@id":"https://chensjtu.github.io/papers/gaussianobject.html#article","name":"GaussianObject: High-Quality 3D Object Reconstruction from Four Views with Gaussian Splatting","url":"https://chensjtu.github.io/papers/gaussianobject_zh.html","isAccessibleForFree":true,"about":["稀疏视图三维重建","Gaussian splatting"],"subjectOf":{"@type":"SoftwareSourceCode","name":"GaussianObject 开源实现","codeRepository":"https://github.com/GaussianObject/GaussianObject","isAccessibleForFree":true}}}
+      {"@type":"ListItem","position":1,"item":{"@type":"ScholarlyArticle","@id":"https://chensjtu.github.io/papers/supratex.html#article","name":"SUPRA-Tex: 3D Generation with Super-Aligned Texture","url":"https://chensjtu.github.io/papers/supratex_zh.html","isAccessibleForFree":true,"about":["图像到三维生成","PBR 纹理生成"],"isPartOf":{"@type":"PublicationIssue","name":"International Conference on Learning Representations (ICLR 2027)"},"creditText":"杨辰：第一作者","sameAs":["https://arxiv.org/abs/2610.22352","https://supra-3d.github.io/supratex/"],"subjectOf":{"@type":"SoftwareSourceCode","name":"SUPRA-Tex 开源实现","codeRepository":"https://github.com/Supra-3D/supra-tex","isAccessibleForFree":true}}},
+      {"@type":"ListItem","position":2,"item":{"@type":"ScholarlyArticle","@id":"https://chensjtu.github.io/papers/sculpt.html#article","name":"SCULPT: Subtractive Composition for 3D Part Generation","url":"https://chensjtu.github.io/papers/sculpt_zh.html","isAccessibleForFree":true,"about":["部件感知三维生成","三维资产生成"],"isPartOf":{"@type":"PublicationIssue","name":"International Conference on Learning Representations (ICLR 2027)"},"creditText":"杨辰：共同一作与研究指导","subjectOf":{"@type":"SoftwareSourceCode","name":"SCULPT 开源实现","codeRepository":"https://github.com/sculpt-part/SCULPT","isAccessibleForFree":true}}},
+      {"@type":"ListItem","position":3,"item":{"@type":"ScholarlyArticle","@id":"https://chensjtu.github.io/papers/worldact.html#article","name":"WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes","url":"https://chensjtu.github.io/papers/worldact_zh.html","isAccessibleForFree":true,"about":["可交互三维世界","物体中心场景"],"author":[{"@type":"Person","name":"Jichen Hu"},{"@type":"Person","name":"Jiawei Guo"},{"@type":"Person","name":"Jiazhong Cen"},{"@type":"Person","@id":"https://chensjtu.github.io/#person","name":"Chen Yang"},{"@type":"Person","name":"Sikuang Li"},{"@type":"Person","name":"Wei Shen"}],"creditText":"杨辰：共同作者与创意提出者","sameAs":["https://arxiv.org/abs/2605.15843","https://github.com/SJTU-DeepVisionLab/WorldAct"]}},
+      {"@type":"ListItem","position":4,"item":{"@type":"ScholarlyArticle","@id":"https://chensjtu.github.io/papers/tigon.html#article","name":"Text-Image Conditioned 3D Generation","url":"https://chensjtu.github.io/papers/tigon_zh.html","isAccessibleForFree":true,"about":["多模态三维生成","图文条件三维生成"],"subjectOf":{"@type":"SoftwareSourceCode","name":"TIGON 开源实现","codeRepository":"https://github.com/Jumpat/TIGON","isAccessibleForFree":true}}},
+      {"@type":"ListItem","position":5,"item":{"@type":"ScholarlyArticle","@id":"https://chensjtu.github.io/papers/unilat3d.html#article","name":"UniLat3D: Geometry-Appearance Unified Latents for Single-Stage 3D Generation","url":"https://chensjtu.github.io/papers/unilat3d_zh.html","isAccessibleForFree":true,"about":["预训练三维生成","单阶段三维生成"],"subjectOf":{"@type":"SoftwareSourceCode","name":"UniLat3D 开源实现","codeRepository":"https://github.com/UniLat3D/UniLat3D","isAccessibleForFree":true}}},
+      {"@type":"ListItem","position":6,"item":{"@type":"ScholarlyArticle","@id":"https://chensjtu.github.io/papers/worldgrow.html#article","name":"WorldGrow: Generating Infinite 3D World","url":"https://chensjtu.github.io/papers/worldgrow_zh.html","isAccessibleForFree":true,"about":["世界模型","无限三维世界生成"],"subjectOf":{"@type":"SoftwareSourceCode","name":"WorldGrow 开源实现","codeRepository":"https://github.com/world-grow/WorldGrow","isAccessibleForFree":true}}},
+      {"@type":"ListItem","position":7,"item":{"@type":"ScholarlyArticle","@id":"https://chensjtu.github.io/papers/surgisim.html#article","name":"Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos","alternateName":["VDSim","SurgiSim"],"url":"https://chensjtu.github.io/papers/surgisim_zh.html","isAccessibleForFree":true,"about":["手术模拟","动态三维重建"],"isPartOf":{"@type":"Periodical","name":"IEEE Transactions on Medical Imaging"},"author":[{"@type":"Person","name":"Kailing Wang"},{"@type":"Person","@id":"https://chensjtu.github.io/#person","name":"Chen Yang"},{"@type":"Person","name":"Keyang Zhao"},{"@type":"Person","name":"Xiaokang Yang"},{"@type":"Person","name":"Wei Shen"}],"creditText":"杨辰：共同一作","sameAs":["https://arxiv.org/abs/2412.02359","https://namaenashibot.github.io/000_SurgiSim/","https://github.com/NamaeNashiBot/SurgiSim"]}},
+      {"@type":"ListItem","position":8,"item":{"@type":"ScholarlyArticle","@id":"https://chensjtu.github.io/papers/gaussianobject.html#article","name":"GaussianObject: High-Quality 3D Object Reconstruction from Four Views with Gaussian Splatting","url":"https://chensjtu.github.io/papers/gaussianobject_zh.html","isAccessibleForFree":true,"about":["稀疏视图三维重建","Gaussian splatting"],"subjectOf":{"@type":"SoftwareSourceCode","name":"GaussianObject 开源实现","codeRepository":"https://github.com/GaussianObject/GaussianObject","isAccessibleForFree":true}}}
     ]
   }
   </script>
+  <link rel="icon" type="image/png" sizes="64x64" href="images/web/icon.png">
 </head>
 <body class="paper-page">
   <main class="paper-page-shell">
     <nav class="paper-page-nav" aria-label="研究导航">
       <a href="index_zh.html">← 杨辰</a>
       <span><a href="research.html" lang="en">English</a> &nbsp;/&nbsp; <strong>中文</strong></span>
+      <button class="theme-switch" type="button" aria-label="切换浅色与深色" title="切换浅色与深色"></button>
     </nav>
     <header class="paper-page-header">
       <p class="paper-kicker">研究愿景与发展路线</p>
@@ -82,17 +90,17 @@
           <p>生成大规模连续环境，并在世界持续扩展时保持几何和外观一致性。</p>
           <ul class="research-work-list">
             <li><a href="papers/worldgrow_zh.html"><strong>WorldGrow</strong></a> — 基于分层场景块的无限三维场景生成。</li>
-            <li><a href="https://sjtu-deepvisionlab.github.io/WorldAct/"><strong>WorldAct</strong></a> — 由我发起并参与指导，将静态三维世界转化为可编辑、可交互的物体中心场景（NeurIPS 2026）。</li>
+            <li><a href="papers/worldact_zh.html"><strong>WorldAct</strong></a> — 由我发起并参与指导，将静态三维世界转化为可编辑、可交互的物体中心场景（NeurIPS 2026）。</li>
           </ul>
         </article>
         <article class="research-track">
           <h2>预训练与可控三维生成</h2>
           <p>学习可扩展三维先验，同时提供对外观、语义和可编辑物体结构的控制能力。</p>
           <ul class="research-work-list">
-            <li><a href="https://supra-3d.github.io/supratex/"><strong>SUPRA-Tex</strong></a> — 我以第一作者完成的最新工作，从单张图像生成纹理与输入精准对齐的 PBR 三维资产。</li>
+            <li><a href="papers/supratex_zh.html"><strong>SUPRA-Tex</strong></a> — 我以第一作者完成的最新工作，从单张图像生成纹理与输入精准对齐的 PBR 三维资产（ICLR 2027）。</li>
             <li><a href="papers/unilat3d_zh.html"><strong>UniLat3D</strong></a> — 几何与外观统一的三维潜变量，单阶段生成带纹理资产；我负责其中的 mesh decoder。</li>
             <li><a href="papers/tigon_zh.html"><strong>TIGON</strong></a> — 图文联合条件三维生成。</li>
-            <li><a href="papers/sculpt_zh.html"><strong>SCULPT</strong></a> — 我作为共同一作并参与指导，提出基于减法式组合的部件级三维生成。</li>
+            <li><a href="papers/sculpt_zh.html"><strong>SCULPT</strong></a> — 我作为共同一作并参与指导，提出基于减法式组合的部件级三维生成（ICLR 2027）。</li>
           </ul>
         </article>
         <article class="research-track">
@@ -108,6 +116,7 @@
           <h2>动态与医疗空间智能</h2>
           <p>面向形变场景与复杂手术观测，联合建模几何、运动和可靠性。</p>
           <ul class="research-work-list">
+            <li><a href="papers/surgisim_zh.html"><strong>VDSim</strong></a> — 我作为共同一作，从单目手术视频构建视觉逼真的软组织物理模拟（IEEE TMI, 2026）。</li>
             <li><a href="https://github.com/Loping151/ForPlane"><strong>LerPlane</strong></a> — 可变形组织快速四维重建。</li>
             <li><a href="https://loping151.github.io/endogslam/"><strong>EndoGSLAM</strong></a> — 内窥镜稠密重建与跟踪。</li>
             <li><a href="https://ieeexplore.ieee.org/document/10494102"><strong>ForPlane</strong></a> — 高效动态神经表示。</li>
@@ -119,11 +128,12 @@
     <section class="paper-section" aria-labelledby="research-trajectory-zh">
       <h2 id="research-trajectory-zh">研究路线</h2>
       <ol class="research-timeline">
-        <li><span class="research-period">2021–2023 · 表示</span><strong>可靠的神经场景表示。</strong>NeRFVS、SA3D 和 LerPlane 分别探索几何先验、交互式理解与高效动态重建。</li>
-        <li><span class="research-period">2024 · 重建</span><strong>从有限观测恢复高质量三维。</strong>GaussianObject 和 EndoGSLAM 将 Gaussian Splatting 用于极稀疏视角与医疗场景。</li>
-        <li><span class="research-period">2025–2026 · 生成</span><strong>可扩展、可控制的三维先验。</strong>UniLat3D、TIGON、SCULPT 与 SUPRA-Tex 将统一的生成表示推进到多模态控制、可编辑部件与图像对齐的 PBR 纹理。</li>
-        <li><span class="research-period">2025 起 · 产品模型研发</span><strong>小艺 3D 基模型。</strong>我负责该模型的端到端研发，覆盖技术方向、技术路线、实验推进与核心实现；模型已应用于团队产品小艺3D × 像素匠PRO。</li>
-        <li><span class="research-period">2026 起 · 世界模型</span><strong>开放式空间智能。</strong>WorldGrow 与 WorldAct 将生成式三维先验连接到可持续扩展、以物体为中心且可交互的大规模环境。</li>
+        <li><span class="research-period">2021–2023<span> · 表示</span></span><strong>可靠的神经场景表示。</strong>NeRFVS、SA3D 和 LerPlane 分别探索几何先验、交互式理解与高效动态重建。</li>
+        <li><span class="research-period">2024<span> · 重建</span></span><strong>从有限观测恢复高质量三维。</strong>GaussianObject 和 EndoGSLAM 将 Gaussian Splatting 用于极稀疏视角与医疗场景。</li>
+        <li><span class="research-period">2024–2026<span> · 手术模拟</span></span><strong>从手术视频到物理模拟。</strong>VDSim 将动态三维高斯与黏弹性组织模型结合，从单目视频模拟软组织形变。</li>
+        <li><span class="research-period">2025–2026<span> · 生成</span></span><strong>可扩展、可控制的三维先验。</strong>UniLat3D、TIGON、SCULPT 与 SUPRA-Tex 将统一的生成表示推进到多模态控制、可编辑部件与图像对齐的 PBR 纹理。</li>
+        <li><span class="research-period">2025 起<span> · 产品模型研发</span></span><strong>小艺 3D 基模型。</strong>我负责该模型的端到端研发，覆盖技术方向、技术路线、实验推进与核心实现；模型已应用于团队产品小艺3D × 像素匠PRO。</li>
+        <li><span class="research-period">2026 起<span> · 世界模型</span></span><strong>开放式空间智能。</strong>WorldGrow 与 WorldAct 将生成式三维先验连接到可持续扩展、以物体为中心且可交互的大规模环境。</li>
       </ol>
     </section>
 
@@ -132,8 +142,8 @@
       <p>代表性项目均公开代码，或提供可供核查的项目主页、仓库、演示与完整论文记录，目的是降低独立复现与公平比较的成本，而不只是展示精选结果。</p>
       <div class="research-questions">
         <ul class="paper-contributions">
-          <li><strong>公开项目材料：</strong><a href="https://github.com/SJTU-DeepVisionLab/WorldAct">WorldAct</a> 的仓库目前提供项目主页资源、演示与配套材料，方法实现代码尚未发布。</li>
-          <li><strong>开放实现：</strong><a href="https://github.com/Supra-3D/supra-tex">SUPRA-Tex</a>、<a href="https://github.com/sculpt-part/SCULPT">SCULPT</a>、<a href="https://github.com/Jumpat/TIGON">TIGON</a>、<a href="https://github.com/UniLat3D/UniLat3D">UniLat3D</a>、<a href="https://github.com/world-grow/WorldGrow">WorldGrow</a>、<a href="https://github.com/GaussianObject/GaussianObject">GaussianObject</a>、<a href="https://github.com/Jumpat/SegmentAnythingin3D">SA3D</a> 与 <a href="https://github.com/Loping151/ForPlane">LerPlane</a> 提供源代码或可复现实现材料。</li>
+          <li><strong>公开项目材料：</strong><a href="https://github.com/NamaeNashiBot/SurgiSim">VDSim</a> 已公开<a href="https://namaenashibot.github.io/000_SurgiSim/">项目主页</a>，代码尚未发布。</li>
+          <li><strong>开放实现：</strong><a href="https://github.com/Supra-3D/supra-tex">SUPRA-Tex</a>、<a href="https://github.com/sculpt-part/SCULPT">SCULPT</a>、<a href="https://github.com/SJTU-DeepVisionLab/WorldAct">WorldAct</a>、<a href="https://github.com/Jumpat/TIGON">TIGON</a>、<a href="https://github.com/UniLat3D/UniLat3D">UniLat3D</a>、<a href="https://github.com/world-grow/WorldGrow">WorldGrow</a>、<a href="https://github.com/GaussianObject/GaussianObject">GaussianObject</a>、<a href="https://github.com/Jumpat/SegmentAnythingin3D">SA3D</a> 与 <a href="https://github.com/Loping151/ForPlane">LerPlane</a> 提供源代码或可复现实现材料。</li>
           <li><strong>可核查的记录：</strong>每项工作都有稳定的论文页面，汇总论文、DOI 或 arXiv 编号、代码、可用的数据与模型、BibTeX 及研究关键词。</li>
           <li><strong>完整的比较基线：</strong>工作覆盖重建、生成、多模态控制、可编辑结构与大规模场景，可沿同一条技术路线横向比较。</li>
           <li><strong>机器可读记录：</strong>全部研究成果均提供<a href="publications.json">论文 JSON</a>、<a href="publications.bib">BibTeX</a>、<a href="feed.xml">Atom feed</a> 和<a href="profile.json">研究者档案</a>。</li>

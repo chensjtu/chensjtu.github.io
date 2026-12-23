@@ -13,8 +13,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <link rel="canonical" href="https://chensjtu.github.io/index_zh.html">
-  <link rel="icon" type="image/jpeg" href="images/chenyangSIGA.jpg">
-  <link rel="stylesheet" href="global.css">
+  <link rel="icon" type="image/png" sizes="64x64" href="images/web/icon.png">
+  <script src="assets/theme.js?v=aa4977a7"></script>
+  <link rel="stylesheet" href="global.css?v=bd90e95e">
   <link rel="alternate" type="application/atom+xml" title="杨辰 — 研究与产品动态" href="https://chensjtu.github.io/feed.xml">
   <link rel="alternate" type="application/json" title="杨辰 — 论文 JSON" href="https://chensjtu.github.io/publications.json">
   <link rel="alternate" type="application/ld+json" title="杨辰 — 机器可读研究者档案" href="https://chensjtu.github.io/profile.json">
@@ -23,21 +24,28 @@
   <link rel="alternate" hreflang="en" href="https://chensjtu.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://chensjtu.github.io/index_zh.html">
   <link rel="alternate" hreflang="x-default" href="https://chensjtu.github.io/">
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0A0D14">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cy-song.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cy-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cy-hand.woff2" as="font" type="font/woff2" crossorigin>
 
   <meta property="og:type" content="profile">
   <meta property="og:title" content="杨辰 (Chen Yang) | 三维生成基础模型与世界模型">
   <meta property="og:description" content="华为主任工程师，负责小艺 3D 基模型研发，研究三维生成基础模型与世界模型。">
   <meta property="og:url" content="https://chensjtu.github.io/index_zh.html">
-  <meta property="og:image" content="https://chensjtu.github.io/images/chenyangSIGA.jpg">
+  <meta property="og:image" content="https://chensjtu.github.io/images/web/share_zh.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="四张盆景照片与由它们重建出的点云盆景，旁边是杨辰的名字">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="profile:first_name" content="Chen">
   <meta property="profile:last_name" content="Yang">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="杨辰 (Chen Yang) | 三维生成基础模型与世界模型">
   <meta name="twitter:description" content="华为主任工程师，负责小艺 3D 基模型研发，研究三维生成基础模型与世界模型。">
-  <meta name="twitter:image" content="https://chensjtu.github.io/images/chenyangSIGA.jpg">
+  <meta name="twitter:image" content="https://chensjtu.github.io/images/web/share_zh.jpg">
 
   <script type="application/ld+json">
   {
@@ -48,14 +56,48 @@
     "name": "杨辰 (Chen Yang) | 三维生成基础模型与世界模型",
     "description": "杨辰的学术主页。华为主任工程师，负责小艺 3D 基模型研发，研究三维生成基础模型与世界模型。",
     "inLanguage": "zh-CN",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-22",
     "hasPart": [
-      { "@type": "ScholarlyArticle", "@id": "https://chensjtu.github.io/papers/sculpt.html#article", "url": "https://chensjtu.github.io/papers/sculpt_zh.html" },
-      { "@type": "ScholarlyArticle", "@id": "https://chensjtu.github.io/papers/tigon.html#article", "url": "https://chensjtu.github.io/papers/tigon_zh.html" },
-      { "@type": "ScholarlyArticle", "@id": "https://chensjtu.github.io/papers/unilat3d.html#article", "url": "https://chensjtu.github.io/papers/unilat3d_zh.html" },
-      { "@type": "ScholarlyArticle", "@id": "https://chensjtu.github.io/papers/worldgrow.html#article", "url": "https://chensjtu.github.io/papers/worldgrow_zh.html" },
-      { "@type": "ScholarlyArticle", "@id": "https://sjtu-deepvisionlab.github.io/WorldAct/#paper", "url": "https://sjtu-deepvisionlab.github.io/WorldAct/" },
-      { "@type": "ScholarlyArticle", "@id": "https://chensjtu.github.io/papers/gaussianobject.html#article", "url": "https://chensjtu.github.io/papers/gaussianobject_zh.html" }
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://chensjtu.github.io/papers/surgisim.html#article",
+        "url": "https://chensjtu.github.io/papers/surgisim_zh.html"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://chensjtu.github.io/papers/supratex.html#article",
+        "url": "https://chensjtu.github.io/papers/supratex_zh.html"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://chensjtu.github.io/papers/sculpt.html#article",
+        "url": "https://chensjtu.github.io/papers/sculpt_zh.html"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://chensjtu.github.io/papers/tigon.html#article",
+        "url": "https://chensjtu.github.io/papers/tigon_zh.html"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://chensjtu.github.io/papers/unilat3d.html#article",
+        "url": "https://chensjtu.github.io/papers/unilat3d_zh.html"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://chensjtu.github.io/papers/worldgrow.html#article",
+        "url": "https://chensjtu.github.io/papers/worldgrow_zh.html"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://chensjtu.github.io/papers/worldact.html#article",
+        "url": "https://chensjtu.github.io/papers/worldact_zh.html"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://chensjtu.github.io/papers/gaussianobject.html#article",
+        "url": "https://chensjtu.github.io/papers/gaussianobject_zh.html"
+      }
     ],
     "mainEntity": {
       "@type": "Person",
@@ -76,27 +118,65 @@
           "@type": "Occupation",
           "name": "小艺 3D 基模型研发负责人",
           "description": "负责小艺 3D 基模型研发，覆盖模型方向、技术路线与核心实现。",
-          "skills": ["3D 基模型", "技术所有权", "模型架构", "研究产品化"]
+          "skills": [
+            "3D 基模型",
+            "技术所有权",
+            "模型架构",
+            "研究产品化"
+          ]
         },
         {
           "@type": "Occupation",
           "name": "World Models Researcher and Engineer",
           "description": "基础世界模型、无限三维世界、空间智能与具身智能方向的研究与工程研发。",
-          "skills": ["world models", "3D world generation", "spatial intelligence", "embodied AI"]
+          "skills": [
+            "world models",
+            "3D world generation",
+            "spatial intelligence",
+            "embodied AI"
+          ]
         },
         {
           "@type": "Occupation",
           "name": "3D Generation Researcher and Engineer",
           "description": "预训练与可控三维生成、三维重建、Gaussian splatting 及研究成果工程落地。",
-          "skills": ["3D generation", "3D reconstruction", "Gaussian splatting", "multimodal generation"]
+          "skills": [
+            "3D generation",
+            "3D reconstruction",
+            "Gaussian splatting",
+            "multimodal generation"
+          ]
         }
       ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "credentialCategory": "PhD",
-        "name": "Ph.D. in Computer Science and Technology",
-        "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Shanghai Jiao Tong University" }
-      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "PhD",
+          "name": "Ph.D. in Computer Science and Technology",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Shanghai Jiao Tong University"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Master's degree",
+          "name": "M.S. in Precision Instrumentation",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Shanghai Jiao Tong University"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Bachelor's degree",
+          "name": "B.S. in Precision Instrumentation",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Shanghai Jiao Tong University"
+          }
+        }
+      ],
       "description": "华为主任工程师，负责小艺 3D 基模型研发，研究三维生成基础模型与世界模型。",
       "worksFor": {
         "@type": "Organization",
@@ -141,6 +221,64 @@
       "subjectOf": [
         {
           "@type": "ScholarlyArticle",
+          "@id": "https://chensjtu.github.io/papers/supratex.html#article",
+          "headline": "SUPRA-Tex: 3D Generation with Super-Aligned Texture",
+          "name": "SUPRA-Tex: 3D Generation with Super-Aligned Texture",
+          "url": "https://chensjtu.github.io/papers/supratex_zh.html",
+          "sameAs": [
+            "https://arxiv.org/abs/2610.22352",
+            "https://supra-3d.github.io/supratex/",
+            "https://github.com/Supra-3D/supra-tex"
+          ],
+          "identifier": "arXiv:2610.22352",
+          "datePublished": "2026-10-15",
+          "inLanguage": "en",
+          "isAccessibleForFree": true,
+          "author": {
+            "@id": "https://chensjtu.github.io/#person"
+          },
+          "creditText": "Chen Yang, Jiemin Fang, Fanpeng Meng, Zihao Huang, Jichen Pang, Guanjun Wu, Zhikuan Bao, Qi Tian",
+          "isPartOf": {
+            "@type": "PublicationEvent",
+            "name": "ICLR 2027"
+          },
+          "keywords": [
+            "Image-to-3D",
+            "PBR Materials",
+            "Texture Alignment"
+          ]
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://chensjtu.github.io/papers/surgisim.html#article",
+          "headline": "Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos",
+          "name": "Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos",
+          "url": "https://chensjtu.github.io/papers/surgisim_zh.html",
+          "sameAs": [
+            "https://arxiv.org/abs/2412.02359",
+            "https://namaenashibot.github.io/000_SurgiSim/",
+            "https://github.com/NamaeNashiBot/SurgiSim"
+          ],
+          "identifier": "arXiv:2412.02359",
+          "datePublished": "2024-12-03",
+          "inLanguage": "en",
+          "isAccessibleForFree": true,
+          "author": {
+            "@id": "https://chensjtu.github.io/#person"
+          },
+          "creditText": "Kailing Wang, Chen Yang, Keyang Zhao, Xiaokang Yang, Wei Shen",
+          "isPartOf": {
+            "@type": "Periodical",
+            "name": "IEEE Transactions on Medical Imaging"
+          },
+          "keywords": [
+            "Surgical Simulation",
+            "3D Gaussian Splatting",
+            "Physics-Based Simulation"
+          ]
+        },
+        {
+          "@type": "ScholarlyArticle",
           "@id": "https://chensjtu.github.io/papers/sculpt.html#article",
           "headline": "SCULPT: Subtractive Composition for 3D Part Generation",
           "name": "SCULPT: Subtractive Composition for 3D Part Generation",
@@ -155,22 +293,29 @@
           "datePublished": "2026-08-13",
           "inLanguage": "en",
           "isAccessibleForFree": true,
-          "author": { "@id": "https://chensjtu.github.io/#person" },
+          "author": {
+            "@id": "https://chensjtu.github.io/#person"
+          },
           "creditText": "Sikuang Li, Chen Yang, Jiemin Fang, Jiazhong Cen, Yuhe Wei, Jichen Pang, Wei Shen, Qi Tian",
           "keywords": [
             "部件感知三维生成",
             "减法式组合",
             "结构化三维潜变量"
-          ]
+          ],
+          "isPartOf": {
+            "@type": "PublicationEvent",
+            "name": "ICLR 2027"
+          }
         },
         {
           "@type": "ScholarlyArticle",
-          "@id": "https://sjtu-deepvisionlab.github.io/WorldAct/#paper",
+          "@id": "https://chensjtu.github.io/papers/worldact.html#article",
           "headline": "WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes",
           "name": "WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes",
-          "url": "https://sjtu-deepvisionlab.github.io/WorldAct/",
+          "url": "https://chensjtu.github.io/papers/worldact_zh.html",
           "sameAs": [
             "https://arxiv.org/abs/2605.15843",
+            "https://sjtu-deepvisionlab.github.io/WorldAct/",
             "https://github.com/SJTU-DeepVisionLab/WorldAct"
           ],
           "identifier": "arXiv:2605.15843",
@@ -178,15 +323,38 @@
           "inLanguage": "en",
           "isAccessibleForFree": true,
           "author": [
-            { "@type": "Person", "name": "Jichen Hu" },
-            { "@type": "Person", "name": "Jiawei Guo" },
-            { "@type": "Person", "name": "Jiazhong Cen" },
-            { "@type": "Person", "@id": "https://chensjtu.github.io/#person", "name": "Chen Yang" },
-            { "@type": "Person", "name": "Sikuang Li" },
-            { "@type": "Person", "name": "Wei Shen" }
+            {
+              "@type": "Person",
+              "name": "Jichen Hu"
+            },
+            {
+              "@type": "Person",
+              "name": "Jiawei Guo"
+            },
+            {
+              "@type": "Person",
+              "name": "Jiazhong Cen"
+            },
+            {
+              "@type": "Person",
+              "@id": "https://chensjtu.github.io/#person",
+              "name": "Chen Yang"
+            },
+            {
+              "@type": "Person",
+              "name": "Sikuang Li"
+            },
+            {
+              "@type": "Person",
+              "name": "Wei Shen"
+            }
           ],
           "creditText": "Jichen Hu, Jiawei Guo, Jiazhong Cen, Chen Yang, Sikuang Li, Wei Shen",
-          "keywords": ["可交互三维世界", "物体中心场景", "3D Gaussian Splatting"]
+          "keywords": [
+            "可交互三维世界",
+            "物体中心场景",
+            "3D Gaussian Splatting"
+          ]
         },
         {
           "@type": "ScholarlyArticle",
@@ -207,7 +375,9 @@
           "datePublished": "2026-03-22",
           "inLanguage": "en",
           "isAccessibleForFree": true,
-          "author": { "@id": "https://chensjtu.github.io/#person" },
+          "author": {
+            "@id": "https://chensjtu.github.io/#person"
+          },
           "creditText": "Jiazhong Cen, Jiemin Fang, Sikuang Li, Guanjun Wu, Chen Yang, Taoran Yi, Zanwei Zhou, Zhikuan Bao, Lingxi Xie, Wei Shen, Qi Tian",
           "keywords": [
             "图文条件三维生成",
@@ -233,7 +403,9 @@
           "datePublished": "2025-10-24",
           "inLanguage": "en",
           "isAccessibleForFree": true,
-          "author": { "@id": "https://chensjtu.github.io/#person" },
+          "author": {
+            "@id": "https://chensjtu.github.io/#person"
+          },
           "creditText": "Sikuang Li, Chen Yang, Jiemin Fang, Taoran Yi, Jia Lu, Jiazhong Cen, Lingxi Xie, Wei Shen, Qi Tian",
           "award": "AAAI 2026 Oral",
           "keywords": [
@@ -258,7 +430,9 @@
           "datePublished": "2025-09-29",
           "inLanguage": "en",
           "isAccessibleForFree": true,
-          "author": { "@id": "https://chensjtu.github.io/#person" },
+          "author": {
+            "@id": "https://chensjtu.github.io/#person"
+          },
           "creditText": "Guanjun Wu, Jiemin Fang, Chen Yang, Sikuang Li, Taoran Yi, Jia Lu, Zanwei Zhou, Jiazhong Cen, Lingxi Xie, Xiaopeng Zhang, Wei Wei, Wenyu Liu, Xinggang Wang, Qi Tian",
           "keywords": [
             "三维生成",
@@ -284,7 +458,9 @@
           "datePublished": "2024-02-15",
           "inLanguage": "en",
           "isAccessibleForFree": true,
-          "author": { "@id": "https://chensjtu.github.io/#person" },
+          "author": {
+            "@id": "https://chensjtu.github.io/#person"
+          },
           "creditText": "Chen Yang, Sikuang Li, Jiemin Fang, Ruofan Liang, Lingxi Xie, Xiaopeng Zhang, Wei Shen, Qi Tian",
           "keywords": [
             "稀疏视角三维重建",
@@ -296,675 +472,497 @@
     }
   }
   </script>
-  <script type="module" src="vendor/model-viewer.min.js"></script>
+  <script type="module" src="assets/hero.js?v=7d5f6dfb"></script>
+  <script type="module" src="assets/portrait.js?v=fbb57f43"></script>
+  <script type="module" src="assets/scene.js?v=9cd5c675"></script>
+  <script type="module" src="assets/news.js?v=2e600d74"></script>
+  <script type="module" src="assets/orbit.js?v=c1106804"></script>
+  <script defer src="assets/site.js?v=50170d3f"></script>
 
 </head>
 
-<body>
-  <nav class="language-switch" aria-label="语言">
-    <a href="./index.html" lang="en">English</a> &nbsp;/&nbsp; <strong>中文</strong>
+<body class="home">
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <canvas class="space" data-hero data-points="assets/hero-points.bin?v=323e39fd" data-start=".hero" data-end=".site-footer" data-focus-x="0.722" data-focus-y="0.522" data-focus-x-mobile="0.52" data-focus-y-mobile="0.272" aria-hidden="true"></canvas>
+
+  <header class="hero" id="top">
+    <nav class="site-nav" aria-label="主导航">
+      <a href="#news">动态</a>
+      <a href="#work">项目</a>
+      <a href="#publications">论文</a>
+      <a href="./research_zh.html">研究路线</a>
+      <span class="language-switch"><a href="./index.html" lang="en">English</a></span>
+      <button class="theme-switch" type="button" aria-label="切换浅色与深色" title="切换浅色与深色"></button>
+    </nav>
+    <div class="hero-body">
+      <h1>杨辰 <span lang="en">Chen Yang</span></h1>
+      <p class="hero-lede"><span>我构建三维生成基础模型与世界模型，</span><span>让智能体拥有可以理解、可以行动的三维世界。</span></p>
+      <p class="hero-role">华为主任工程师，负责小艺 3D 基模型研发。<span>上海交通大学本硕博。</span></p>
+      <p class="hero-links">
+          <a href="mailto:chenyang.res@gmail.com">邮箱</a>
+          <a rel="me" href="https://scholar.google.com/citations?user=StdXTR8AAAAJ&amp;hl">Google Scholar</a>
+          <a rel="me" href="https://github.com/chensjtu">GitHub</a>
+          <a href="./cv_zh.pdf">CV</a>
+          <a rel="me" href="https://dblp.org/pid/01/2478-23">DBLP</a>
+          <a rel="me" href="https://orcid.org/0000-0003-4496-7849">ORCID</a>
+      </p>
+      <div class="hero-forms" role="group" aria-label="研究方向">
+        <button type="button" data-form="0" aria-pressed="true"><span class="form-name">3D 生成</span><span class="form-works"><span>SUPRA-Tex、SCULPT、</span><span>UniLat3D</span></span></button>
+        <button type="button" data-form="3" aria-pressed="false"><span class="form-name">重建与理解</span><span class="form-works"><span>GaussianObject、</span><span>SA3D、SAGA</span></span></button>
+        <button type="button" data-form="1" aria-pressed="false"><span class="form-name">具身与仿真</span><span class="form-works"><span>WorldAct、VDSim、</span><span>EndoGSLAM</span></span></button>
+        <button type="button" data-form="2" aria-pressed="false"><span class="form-name">世界模型</span><span class="form-works"><span>WorldGrow、WorldAct、</span><span>LiftImage3D</span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="course" aria-label="章节">
+    <ol>
+      <li><a href="#about"><span>关于我</span></a></li>
+      <li><a href="#highlights"><span>精选演示</span></a></li>
+      <li><a href="#news"><span>最新动态</span></a></li>
+      <li><a href="#work"><span>项目</span></a></li>
+      <li><a href="#publications"><span>论文</span></a></li>
+      <li><a href="#service"><span>荣誉与奖励</span></a></li>
+      <li><a href="#misc"><span>随手记录</span></a></li>
+    </ol>
   </nav>
 
-  <table style="width:100%; border:0px; border-spacing:0px; border-collapse:separate; margin-right:auto; margin-left:auto;">
-    <tbody>
-        <!-- 个人简介与照片 -->
-        <tr style="padding:0px">
-            <td style="padding:2.5%; width:63%; vertical-align:middle">
-                <h1 style="text-align:center">杨辰 (Chen Yang)</h1>
-                <p><strong>个人简介：</strong><br>
-                    我目前在华为担任主任工程师，研究方向为三维生成基础模型与世界模型。我负责<strong>小艺 3D 基模型</strong>的研发，该模型已应用于团队产品<a href="https://m.thepaper.cn/newsDetail_forward_33283239">小艺3D × 像素匠PRO</a>。我的最新工作 <strong><a href="https://supra-3d.github.io/supratex/">SUPRA-Tex</a></strong> 从单张图像生成纹理与输入精准对齐的 PBR 三维资产，仅用开源数据训练，效果即可<strong>比肩主流商业三维生成模型</strong>。我与<a href="https://jaminfong.cn/">方杰民博士</a>、<a href="https://www.qitian1987.com/">田奇博士</a>长期密切合作。
-                    我于 2025 年在<a href="https://www.sjtu.edu.cn/">上海交通大学</a>计算机学院获得博士学位，师从<a href="https://shenwei1231.github.io/">沈为教授</a>；此前于 2019 年和 2021 年在上海交通大学先后获得学士和硕士学位。
-                    2023 年，我凭借可变形组织快速四维重建工作 <a href="https://github.com/Loping151/ForPlane">LerPlane</a> 获得 <strong><a href="https://miccai.org/index.php/about-miccai/awards/best-paper-award-and-young-scientist-award/">MICCAI Young Scientist Award</a></strong>。
-                    我已发表论文与预印本 20 余篇，<a href="https://scholar.google.com/citations?user=StdXTR8AAAAJ&amp;hl">Google Scholar</a> 引用接近 <strong>2,000 次</strong>。
-                </p>
-            </td>
-
-            <td style="padding:2.5%; width:40%; max-width:40%">
-                <a href="images/chenyangSIGA.jpg" class="profile-photo-frame">
-                    <img src="images/chenyangSIGA.jpg" class="profile-photo" alt="个人照片">
-                    <img src="images/chenyangghibli.jpg" class="profile-photo profile-photo-hover" alt="吉卜力风格个人照片">
-                </a>
-            </td>
-        </tr>
-        <tr style="padding:0px">
-            <td colspan="2" style="padding:0% 2.5% 2.5% 2.5%; width:100%; vertical-align:middle">
-                <p><strong>研究方向：</strong><br>
-                    我的长期目标是构建面向具身智能的<strong><a href="https://world-grow.github.io/">世界模型</a></strong>，让模型能够生成、重建并模拟复杂的三维环境。目前我聚焦三个方向：<strong><a href="https://unilat3d.github.io/">三维生成基础模型</a></strong>（UniLat3D、SUPRA-Tex、SCULPT）、<strong><a href="https://world-grow.github.io/">大规模三维世界生成</a></strong>（WorldGrow、WorldAct）与<strong><a href="https://gaussianobject.github.io/">高质量三维重建</a></strong>（GaussianObject），并探索如何将这些能力整合为通用的空间智能系统。代表性工作均公开代码或完整项目资料，便于复现与公平比较，详见<a href="research_zh.html#open-research-zh">开放研究记录</a>。我相信，世界模型将成为具身智能的关键基础，也是通往 AGI 的重要一步。
-                </p>
-                <aside class="recruitment-callout">
-                    <strong class="recruitment-title">招募研究实习生</strong>
-                    欢迎对世界模型、三维生成和具身智能感兴趣的同学加入。
-                    有实习意向或研究合作想法，可以直接<a href="mailto:chenyang.res@gmail.com">发邮件联系我</a>。
-                </aside>
-                <p style="text-align:center">
-                    <strong><a href="mailto:chenyang.res@gmail.com">邮箱</a></strong> &nbsp;/&nbsp;
-                    <strong><a href="./research_zh.html">研究路线</a></strong> &nbsp;/&nbsp;
-                    <strong><a href="./cv_en.pdf">英文简历</a></strong> &nbsp;/&nbsp;
-                    <strong><a href="./cv_zh.pdf">中文简历</a></strong> &nbsp;/&nbsp;
-                    <strong><a rel="me" href="https://scholar.google.com/citations?user=StdXTR8AAAAJ&amp;hl">Google Scholar</a></strong> &nbsp;/&nbsp;
-                    <strong><a rel="me" href="https://dblp.org/pid/01/2478-23">DBLP</a></strong> &nbsp;/&nbsp;
-                    <strong><a rel="me" href="https://orcid.org/0000-0003-4496-7849">ORCID</a></strong> &nbsp;/&nbsp;
-                    <strong><a rel="me" href="https://github.com/chensjtu">GitHub</a></strong>
-                </p>
-            </td>
-        </tr>
-    </tbody>
-  </table>
-
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-    <tbody>
-      <tr>
-        <td style="padding:20px;width:100%;vertical-align:middle">
-          <h2 class="section-heading">代表工作</h2>
-        </td>
-      </tr>
-    </tbody>
-  </table>
-
-  <div class="pill-container">
-    <div class="pill">
-      <a href="https://supra-3d.github.io/supratex/">
-        <video class="thumbnail hover-video" poster="images/highlight-supratex.jpg" autoplay preload="metadata" muted loop playsinline>
-          <source src="videos/highlight-supratex.mp4" type="video/mp4">
-        </video>
-        <span class="paper-title">SUPRA-Tex</span>
-      </a>
-      <p>商业级三维纹理生成</p>
-    </div>
-
-    <div class="pill">
-      <a href="https://world-grow.github.io/">
-        <video class="thumbnail hover-video" poster="images/highlight-worldgrow.png" autoplay preload="metadata" muted loop playsinline>
-          <source src="videos/highlight-worldgrow.mp4" type="video/mp4">
-        </video>
-        <span class="paper-title">WorldGrow</span>
-      </a>
-      <p>无限三维世界生成</p>
-    </div>
-
-    <div class="pill">
-      <a href="https://gaussianobject.github.io/">
-        <video class="thumbnail hover-video" poster="images/highlight-gaussianobject.png" autoplay preload="metadata" muted loop playsinline>
-          <source src="videos/highlight-gaussianobject.mp4" type="video/mp4">
-        </video>
-        <span class="paper-title">GaussianObject</span>
-      </a>
-      <p>四视图高质量三维重建</p>
-    </div>
-
-
-
-    <div class="pill">
-      <a href="https://github.com/Loping151/ForPlane">
-        <video class="thumbnail hover-video" poster="images/highlight-lerplane.png" autoplay preload="metadata" muted loop playsinline>
-          <source src="videos/highlight-lerplane.mp4" type="video/mp4">
-        </video>
-        <span class="paper-title">LerPlane</span>
-      </a>
-      <p>快速四维组织重建</p>
-    </div>
-  </div>
-
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-    <tbody>
-      <tr>
-        <td style="padding:20px;width:100%;vertical-align:middle">
-          <h2 class="section-heading">最新动态</h2>
-          <button class="explore-button" type="button" data-target="news">查看全部</button>
-          <p id="news-supratex"> <span class="news-date"><strong>2026-10:</strong></span> <span class="news-emoji" aria-hidden="true">🚀</span> 最新工作 <strong><a href="https://supra-3d.github.io/supratex/">SUPRA-Tex</a></strong> 全面开源！只需一张图像，即可生成纹理与参考图精准对齐的 PBR 三维资产，连细小文字与图案都清晰保留。仅用开源数据训练，在 512 组人类偏好对比中，视觉质量与输入对齐的胜率均高于 Hunyuan3D、Rodin、Tripo、Meshy 与 Hi3D 五款商业模型。<a href="https://supra-3d.github.io/supratex/">项目主页</a> / <a href="https://arxiv.org/abs/2610.22352">论文</a> / <a href="https://github.com/Supra-3D/supra-tex">代码</a> / <a href="https://huggingface.co/supra3d/supra-tex">模型权重</a> / <a href="https://huggingface.co/spaces/UniLat3D/Supra-Tex">在线体验</a>。 </p>
-          <p> <span class="news-date"><strong>2026-08:</strong></span> <span class="news-emoji" aria-hidden="true">🚀</span> <strong><a href="https://sculpt-part.github.io/">SCULPT</a></strong> 正式发布，提出面向三维部件生成的减法式组合框架。 </p>
-          <p id="news-pixel-artisan-pro-users"> <span class="news-date"><strong>2026-06:</strong></span> <span class="news-emoji" aria-hidden="true">🔥</span> <strong><a href="https://m.thepaper.cn/newsDetail_forward_33283239">像素匠PRO</a></strong> 上线 50 小时用户数突破 <strong>4 万</strong>。 </p>
-          <p id="news-xiaoyi3d-pixel-artisan-pro"> <span class="news-date"><strong>2026-06:</strong></span> <span class="news-emoji" aria-hidden="true">🚀</span> 我负责研发的<strong>小艺 3D 基模型</strong>接入团队产品<strong><a href="https://m.thepaper.cn/newsDetail_forward_33283239">小艺3D × 像素匠PRO</a></strong>；产品亮相 <strong><em>HDC 2026</em></strong>，并获<strong><a href="https://cn.chinadaily.com.cn/a/202606/12/WS6a2bd3bca310942cc49b1865.html">“鸿蒙创新精品应用奖”</a></strong>。 </p>
-          <p id="news-snap-snap"> <span class="news-date"><strong>2026-06:</strong></span> <span class="news-emoji" aria-hidden="true">🎉</span> <strong><a href="https://hustvl.github.io/Snap-Snap/">Snap-Snap</a></strong> 发表于 <strong><em>TCSVT</em></strong>。 </p>
-          <p id="news-worldact"> <span class="news-date"><strong>2026-05:</strong></span> <span class="news-emoji" aria-hidden="true">🌍</span> 由我发起并参与指导的 <strong><a href="https://sjtu-deepvisionlab.github.io/WorldAct/">WorldAct</a></strong> 正式发布（现已被 <strong><em>NeurIPS 2026</em></strong> 接收），将整体式三维世界转化为可交互、以物体为中心的场景。 </p>
-          <p id="news-tigon-cvpr-2026"> <span class="news-date"><strong>2026-03:</strong></span> <span class="news-emoji" aria-hidden="true">🎉</span> <strong><a href="https://jumpat.github.io/tigon-page/">TIGON</a></strong> 论文入选 <strong><em>CVPR 2026</em></strong>。 </p>
-          <p id="news-unilat3d-cvpr-findings-2026"> <span class="news-date"><strong>2026-03:</strong></span> <span class="news-emoji" aria-hidden="true">🎉</span> <strong><a href="https://unilat3d.github.io/">UniLat3D</a></strong> 论文入选 <strong><em><a href="https://openaccess.thecvf.com/CVPR2026_findings">Findings of CVPR 2026</a></em></strong>。 </p>
-          <p id="news-worldgrow-gallery"> <span class="news-date"><strong>2026-01:</strong></span> <span class="news-emoji" aria-hidden="true">🌐</span> <strong><a href="https://world-grow.github.io/gallery.html">WorldGrow Gallery</a></strong> 正式上线。 </p>
-          <p id="news-worldgrow-aaai-oral"> <span class="news-date"><strong>2025-11:</strong></span> <span class="news-emoji" aria-hidden="true">🚀</span> <strong><a href="https://world-grow.github.io/">WorldGrow</a></strong> 入选 <strong><em>AAAI 2026 Oral</em></strong>。 </p>
-          <p> <span class="news-date"><strong>2025-11:</strong></span> <span class="news-emoji" aria-hidden="true">🔥</span> 三篇论文入选 <strong><em>AAAI 2026</em></strong>。 </p>
-          <p id="news-gaussianobject-stars"> <span class="news-date"><strong>2025-07:</strong></span> <span class="news-emoji" aria-hidden="true">⭐</span> <strong><a href="https://gaussianobject.github.io/">GaussianObject</a></strong> GitHub Star 数突破 <strong><em>1,200</em></strong>。 </p>
-          <p> <span class="news-date"><strong>2025-06:</strong></span> <span class="news-emoji" aria-hidden="true">📘</span> <strong><a href="https://hcv.boyuai.com/">《动手学计算机视觉》</a></strong>及英文版 <strong><em><a href="https://link.springer.com/book/10.1007/978-981-95-4835-4">Hands-on Computer Vision</a></em></strong> 正式出版。本书面向计算机视觉从业者与研究人员，也可用作人工智能相关专业的计算机视觉课程教材。 </p>
-          <p data-collapsible="news"> <span class="news-date"><strong>2025-02:</strong></span> <span class="news-emoji" aria-hidden="true">⭐</span> <strong><a href="https://gaussianobject.github.io/">GaussianObject</a></strong> GitHub Star 数突破 <strong><em>1,000</em></strong>。 </p>
-          <!-- <p> <span class="news-date"><strong>2024-12:</strong></span> 💪💪💪 <strong><a href="https://jumpat.github.io/SAGA/">SAGA</a></strong> is finally accepted by <strong><em>AAAI 2025</em></strong>. </p> -->
-          <p data-collapsible="news"> <span class="news-date"><strong>2024-09:</strong></span> <span class="news-emoji" aria-hidden="true">🎉</span> <strong><a href="https://gaussianobject.github.io/">GaussianObject</a></strong> 发表于 <strong><em>TOG (SIGGRAPH Asia 2024)</em></strong>。 </p>
-          <p data-collapsible="news"> <span class="news-date"><strong>2024-06:</strong></span> <span class="news-emoji" aria-hidden="true">🎉</span> <strong><a href="https://loping151.github.io/endogslam/">EndoGSLAM</a></strong> 论文入选 <strong><em>MICCAI 2024</em></strong>。 </p>
-          <p data-collapsible="news"> <span class="news-date"><strong>2024-04:</strong></span> <span class="news-emoji" aria-hidden="true">🎉</span> <strong><a href="https://ieeexplore.ieee.org/document/10494102">ForPlane</a></strong> 发表于 <strong><em>TMI</em></strong>。 </p>
-          <p data-collapsible="news"> <span class="news-date"><strong>2023-10:</strong></span> <span class="news-emoji" aria-hidden="true">🏆</span> <strong><a href="https://link.springer.com/chapter/10.1007/978-3-031-43996-4_5">LerPlane</a></strong> 获得 <strong><a href="https://miccai.org/index.php/about-miccai/awards/best-paper-award-and-young-scientist-award/">MICCAI Young Scientist Award 2023</a></strong>。 </p>
-        </td>
-      </tr>
-    </tbody>
-</table>
-
-
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-    <tbody>
-      <tr>
-        <td style="padding:20px;width:100%;vertical-align:middle">
-          <h2 class="section-heading">近期代表性工作</h2>
-          <button class="explore-button" type="button" data-target="selected-publications">查看全部</button>
-        </td>
-      </tr>
-
-      <tr id="project-supratex">
-        <td>
-          <div class="floating-card">
-            <div class="video-container">
-              <a href="https://supra-3d.github.io/supratex/">
-              <video autoplay loop muted playsinline preload="metadata" poster="images/highlight-supratex.jpg" aria-label="SUPRA-Tex 官方宣传视频">
-                <source src="videos/highlight-supratex.mp4" type="video/mp4">
-              </video>
-              </a>
-            </div>
-            <div class="paper-info">
-              <a href="https://supra-3d.github.io/supratex/"><span class="paper-title">SUPRA-Tex: 3D Generation with Super-Aligned Texture</span></a>
-              <strong>Chen Yang*</strong>, Jiemin Fang*, Fanpeng Meng*, Zihao Huang, Jichen Pang, Guanjun Wu, Zhikuan Bao, Qi Tian<br>
-              第一作者与主要实现者：<strong>杨辰</strong><br>
-              <strong><em>arXiv</em></strong>, 2026 · <strong>全面开源</strong><br>
-              <p>只需一张图像，即可生成纹理与参考图精准对齐、可重光照的 PBR 三维资产，连细小文字、图案与材质边界都清晰保留。仅用开源数据训练，在 512 组人类偏好对比中，视觉质量与输入对齐的胜率均高于 <strong>Hunyuan3D 3.1、Rodin 2.5、Tripo H3.1、Meshy 7.1 与 Hi3D 3.0</strong> 五款商业模型。2.1B 参数模型、代码与在线体验全部开放。</p>
-              <a href="https://supra-3d.github.io/supratex/">项目主页</a> / <a href="https://arxiv.org/abs/2610.22352">论文</a> / <a href="https://github.com/Supra-3D/supra-tex">代码</a> / <a href="https://huggingface.co/supra3d/supra-tex">模型权重</a> / <a href="https://huggingface.co/spaces/UniLat3D/Supra-Tex">在线体验</a>
-              <ul class="paper-tags" aria-label="研究关键词">
-                <li>单图三维生成</li>
-                <li>PBR 材质</li>
-                <li>纹理对齐</li>
-              </ul>
-            </div>
-          </div>
-        </td>
-      </tr>
-
-      <tr>
-        <td>
-          <div class="floating-card">
-            <div class="video-container">
-              <video autoplay loop muted controls preload="metadata">
-                <source src="videos/worldgrow.mp4" type="video/mp4">
-                你的浏览器不支持视频播放。
-              </video>
-            </div>
-            <div class="paper-info">
-              <a href="papers/worldgrow_zh.html">
-                <span class="paper-title">WorldGrow: Generating Infinite 3D World</span>
-              </a>
-              Sikuang Li*, <strong>Chen Yang*</strong>, Jiemin Fang, Taoran Yi, Jia Lu, Jiazhong Cen, Lingxi Xie, Wei Shen, Qi Tian
-              <br>
-              共同一作与研究指导：<strong>杨辰</strong>
-              <br>
-              <strong><em>AAAI</em></strong>, 2026, <strong>Oral</strong>
-              <br>
-              <a href="papers/worldgrow_zh.html">论文详情</a> / <a href="https://world-grow.github.io/">项目主页</a> / <a href="https://arxiv.org/abs/2510.21682">arXiv</a> /
-              <a href="https://github.com/world-grow/WorldGrow">代码</a> / <a href="https://www.youtube.com/watch?v=blVXMwGHQO4">视频</a>
-              <ul class="paper-tags" aria-label="研究关键词">
-                <li>世界模型</li>
-                <li>无限三维生成</li>
-                <li>结构化潜变量</li>
-              </ul>
-            </div>
-          </div>
-        </td>
-      </tr>
-
-      <tr>
-        <td>
-          <div class="floating-card">
-            <div class="video-container">
-              <video autoplay loop muted controls playsinline preload="metadata" poster="images/sculpt-teaser.jpg">
-                <source src="videos/sculpt.mp4" type="video/mp4">
-                你的浏览器不支持视频播放。
-              </video>
-            </div>
-            <div class="paper-info">
-              <a href="papers/sculpt_zh.html">
-                <span class="paper-title">SCULPT: Subtractive Composition for 3D Part Generation</span>
-              </a>
-              Sikuang Li*, <strong>Chen Yang*</strong>, Jiemin Fang, Jiazhong Cen, Yuhe Wei, Jichen Pang, Wei Shen, Qi Tian
-              <br>
-              共同一作与研究指导：<strong>杨辰</strong>
-              <br>
-              <strong><em>arXiv</em></strong>, 2026
-              <br>
-              <a href="papers/sculpt_zh.html">论文详情</a> / <a href="https://sculpt-part.github.io/">项目主页</a> / <a href="https://arxiv.org/abs/2608.13541">arXiv</a> /
-              <a href="https://github.com/sculpt-part/SCULPT">代码</a>
-              <ul class="paper-tags" aria-label="研究关键词">
-                <li>部件感知三维生成</li>
-                <li>减法式组合</li>
-                <li>结构化三维潜变量</li>
-              </ul>
-            </div>
-          </div>
-        </td>
-      </tr>
-
-      <tr>
-        <td>
-          <div class="floating-card">
-            <div class="image-container">
-              <img src="images/worldact-teaser.png" alt="WorldAct 物体中心可交互三维世界示意图">
-            </div>
-            <div class="paper-info">
-              <a href="https://sjtu-deepvisionlab.github.io/WorldAct/">
-                <span class="paper-title">WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes</span>
-              </a>
-              Jichen Hu*, Jiawei Guo*, Jiazhong Cen*, <strong>Chen Yang</strong>, Sikuang Li, Wei Shen
-              <br>
-              项目发起人、共同作者与研究指导：<strong>杨辰</strong>
-              <br>
-              <strong><em>NeurIPS</em></strong>, 2026
-              <br>
-              <a href="https://sjtu-deepvisionlab.github.io/WorldAct/">项目主页</a> / <a href="https://arxiv.org/abs/2605.15843">arXiv</a> /
-              <a href="https://github.com/SJTU-DeepVisionLab/WorldAct">项目仓库</a>
-              <ul class="paper-tags" aria-label="研究关键词">
-                <li>可交互三维世界</li>
-                <li>物体中心场景</li>
-                <li>3D Gaussian Splatting</li>
-              </ul>
-            </div>
-          </div>
-        </td>
-      </tr>
-
-      <tr data-collapsible="selected-publications">
-        <td>
-          <div class="floating-card">
-            <div class="video-container">
-              <video autoplay loop muted controls preload="metadata">
-                <source src="videos/unilat3d.mp4" type="video/mp4">
-                你的浏览器不支持视频播放。
-              </video>
-            </div>
-            <div class="paper-info">
-              <a href="papers/unilat3d_zh.html">
-                <span class="paper-title">UniLat3D: Geometry-Appearance Unified Latents for Single-Stage 3D Generation</span>
-              </a>
-              Guanjun Wu*, Jiemin Fang*, <strong>Chen Yang*</strong>, Sikuang Li, Taoran Yi, Jia Lu, Zanwei Zhou, Jiazhong Cen, Lingxi Xie, Xiaopeng Zhang, Wei Wei, Wenyu Liu, Xinggang Wang, Qi Tian
-              <br>
-              共同一作与 mesh decoder 负责人：<strong>杨辰</strong>
-              <br>
-              <strong><em>Findings of CVPR</em></strong>, 2026
-              <br>
-              <a href="papers/unilat3d_zh.html">论文详情</a> / <a href="https://unilat3d.github.io/">项目主页</a> / <a href="https://arxiv.org/abs/2509.25079">arXiv</a> /
-              <a href="https://github.com/UniLat3D/UniLat3D">代码</a> / <a href="https://huggingface.co/spaces/UniLat3D/UniLat3D">在线体验</a>
-              <ul class="paper-tags" aria-label="研究关键词">
-                <li>三维生成</li>
-                <li>几何外观统一潜变量</li>
-                <li>单阶段生成</li>
-              </ul>
-            </div>
-          </div>
-        </td>
-      </tr>
-
-      <tr data-collapsible="selected-publications">
-        <td>
-          <div class="floating-card">
-            <div class="image-container">
-              <img src="images/tigon-teaser.png" alt="TIGON teaser">
-            </div>
-            <div class="paper-info">
-              <a href="papers/tigon_zh.html">
-                <span class="paper-title">TIGON: Text-Image Conditioned 3D Generation</span>
-              </a>
-              Jiazhong Cen, Jiemin Fang, Sikuang Li, Guanjun Wu, <strong>Chen Yang</strong>, Taoran Yi, Zanwei Zhou, Zhikuan Bao, Lingxi Xie, Wei Shen, Qi Tian
-              <br>
-              <strong><em>CVPR</em></strong>, 2026
-              <br>
-              <a href="papers/tigon_zh.html">论文详情</a> / <a href="https://jumpat.github.io/tigon-page/">项目主页</a> / <a href="https://arxiv.org/abs/2603.21295">arXiv</a> /
-              <a href="https://github.com/Jumpat/TIGON">代码</a> / <a href="https://huggingface.co/collections/jiazhongc/tigon-6913e091c20895d0655238cb">模型权重</a>
-              <ul class="paper-tags" aria-label="研究关键词">
-                <li>图文条件三维生成</li>
-                <li>多模态生成</li>
-                <li>视觉语言引导</li>
-              </ul>
-            </div>
-          </div>
-        </td>
-      </tr>
-
-      <tr data-collapsible="selected-publications">
-        <td>
-          <div class="floating-card">
-            <div class="video-container">
-              <video autoplay loop muted controls playsinline preload="metadata" poster="images/snap-snap-teaser.png">
-                <source src="videos/snap-snap-teaser.mp4" type="video/mp4">
-                你的浏览器不支持视频播放。
-              </video>
-            </div>
-            <div class="paper-info">
-              <a href="https://hustvl.github.io/Snap-Snap/">
-                <span class="paper-title">Snap-Snap: Taking Two Images to Reconstruct 3D Human Gaussians in Milliseconds</span>
-              </a>
-              Jia Lu*, Taoran Yi*, Jiemin Fang, <strong>Chen Yang</strong>, Chuiyun Wu, Wei Shen, Wenyu Liu, Qi Tian, Xinggang Wang
-              <br>
-              <strong><em>TCSVT</em></strong>, 2026
-              <br>
-              <a href="https://hustvl.github.io/Snap-Snap/">项目主页</a> / <a href="https://arxiv.org/abs/2508.14892v1">arXiv</a> /
-              <a href="https://github.com/hustvl/Snap-Snap">代码</a>
-            </div>
-          </div>
-        </td>
-      </tr>
-
-      <!-- <tr>
-        <td>
-          <div class="floating-card">
-            <div class="video-container">
-              <video autoplay loop muted controls preload="metadata">
-                <source src="https://loping151.github.io/endogslam/static/video/1_1.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-              </video>
-            </div>
-            <div class="paper-info">
-              <a href="https://loping151.github.io/endogslam/">
-                <span class="paper-title">EndoGSLAM: Real-Time Dense Reconstruction and Tracking in Endoscopic Surgeries using Gaussian Splatting</span>
-              </a>
-              Kailing Wang*, <strong>Chen Yang*</strong>, Yuehao Wang, Sikuang Li, Yan Wang, Qi Dou, Xiaokang Yang, Wei Shen
-              <br>
-              <strong><em>MICCAI</em></strong>, 2024
-              <br>
-              <a href="https://loping151.github.io/endogslam/">项目主页</a> / <a href="https://arxiv.org/abs/2403.15124">arXiv</a> /
-              <a href="https://github.com/Loping151/EndoGSLAM">代码</a> / <a href="https://drive.google.com/drive/folders/1wT4cILcbf4TUlWlmK_wJPiIrZ2AqZ43W?usp=drive_link">数据</a>
-            </div>
-          </div>
-        </td>
-      </tr> -->
-
-      <tr data-collapsible="selected-publications">
-        <td>
-          <div class="floating-card">
-            <div class="paper-card-content">
-              <div class="image-container">
-                <video autoplay loop muted controls preload="metadata">
-                  <source src="videos/sa3d.mp4" type="video/mp4">
-                  你的浏览器不支持视频播放。
-                </video>
-              </div>
-              <div class="paper-info">
-                <a href="https://jumpat.github.io/SA3D/">
-                  <span class="paper-title">Segment Anything in 3D with NeRFs</span>
-                </a>
-                Jiazhong Cen*, Zanwei Zhou*, Jiemin Fang, <strong>Chen Yang</strong>,
-                Wei Shen, Lingxi Xie, Dongsheng Jiang, Xiaopeng Zhang, Qi Tian
-                <br>
-                <strong><em>NeurIPS</em></strong>, 2023
-                <br>
-                <a href="https://jumpat.github.io/SA3D/">项目主页</a> / <a href="https://arxiv.org/abs/2304.12308">arXiv</a> /
-                <a href="https://github.com/Jumpat/SegmentAnythingin3D">代码</a>
-              </div>
-            </div>
-          </div>
-        </td>
-      </tr>
-
-      <tr data-collapsible="selected-publications">
-        <td>
-          <div class="floating-card">
-            <div class="video-container">
-              <video autoplay loop muted controls preload="metadata">
-                <source src="videos/lerplane.mov" type="video/mp4">
-                你的浏览器不支持视频播放。
-              </video>
-            </div>
-            <div class="paper-info">
-              <a href="https://link.springer.com/chapter/10.1007/978-3-031-43996-4_5">
-                <span class="paper-title">LerPlane: Neural Representations for Fast 4D Reconstruction of Deformable Tissues</span>
-              </a>
-              <strong>Chen Yang</strong>, Kailing Wang, Yuehao Wang, Xiaokang Yang, Wei Shen
-              <br>
-              <strong><em>MICCAI</em></strong>, 2023, <strong>Best Student Paper (Young Scientist Award)</strong>
-              <br>
-              <a href="https://link.springer.com/chapter/10.1007/978-3-031-43996-4_5">论文</a> /
-              <a href="https://github.com/Loping151/ForPlane">代码</a>
-            </div>
-          </div>
-      </td>
-    </tr>
-
-    <tr data-collapsible="selected-publications">
-      <td>
-        <div class="floating-card">
-          <div class="video-container">
-            <video autoplay loop muted controls preload="metadata">
-              <source src="videos/nerfvs.mp4" type="video/mp4">
-              你的浏览器不支持视频播放。
-            </video>
-          </div>
-          <div class="paper-info">
-            <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Yang_NeRFVS_Neural_Radiance_Fields_for_Free_View_Synthesis_via_Geometry_CVPR_2023_paper.pdf">
-              <span class="paper-title">NeRFVS: Neural Radiance Fields for Free View Synthesis via Geometry Scaffolds</span>
-            </a>
-            <strong>Chen Yang</strong>, Peihao Li, Zanwei Zhou, Shanxin Yuan, Bingbing Liu, Xiaokang Yang, Weichao Qiu, Wei Shen
-            <br>
-            <strong><em>CVPR</em></strong>, 2023
-            <br>
-            <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Yang_NeRFVS_Neural_Radiance_Fields_for_Free_View_Synthesis_via_Geometry_CVPR_2023_paper.pdf">论文</a> /
-            <a href="https://arxiv.org/abs/2304.06287">arXiv</a>
-          </div>
+  <main id="main">
+    <section class="band about" id="about">
+      <figure class="portrait">
+        <div class="profile-photo-frame" data-scene="assets/portrait.bin?v=b5cab582">
+          <img src="images/web/portrait-life.jpg" class="profile-photo" width="800" height="800" alt="杨辰的照片">
+          <img data-src="images/web/portrait-toon.jpg" class="profile-photo profile-photo-hover" width="800" height="800" alt="同一张照片的夏日漫画版，天上飞过一架战机">
+          <button type="button" class="profile-photo-switch" aria-pressed="false" aria-label="切换成 3D 漫画版"></button>
         </div>
-    </td>
-  </tr>
+      </figure>
+      <div class="about-text">
+        <h2>关于我</h2>
+        <p>我目前在华为担任主任工程师，研究方向为三维生成基础模型与世界模型。我负责<strong>小艺 3D 基模型</strong>的研发，该模型已应用于团队产品<a href="https://m.thepaper.cn/newsDetail_forward_33283239">小艺3D × 像素匠PRO</a>。我的最新工作 <strong><a href="https://supra-3d.github.io/supratex/">SUPRA-Tex</a></strong> 从单张图像生成纹理与输入精准对齐的 PBR 三维资产，仅用开源数据训练，效果即可<strong>比肩主流商业三维生成模型</strong>。我与<a href="https://jaminfong.cn/">方杰民博士</a>、<a href="https://www.qitian1987.com/">田奇博士</a>长期密切合作。</p>
+<p>我本科、硕士、博士均就读于<strong><a href="https://www.sjtu.edu.cn/">上海交通大学</a></strong>（2015–2025），博士导师为<a href="https://shenwei1231.github.io/">沈为教授</a>。</p>
+<p>2023 年，我凭借可变形组织快速四维重建工作 <a href="https://github.com/Loping151/ForPlane">LerPlane</a> 获得 <strong><a href="https://miccai.org/index.php/about-miccai/awards/best-paper-award-and-young-scientist-award/">MICCAI Young Scientist Award</a></strong>。</p>
+<p>我已发表论文与预印本 20 余篇，<a href="https://scholar.google.com/citations?user=StdXTR8AAAAJ&amp;hl">Google Scholar</a> 引用接近 <strong>2,000 次</strong>。</p>
+<p>我的长期目标是构建面向具身智能的<strong><a href="https://world-grow.github.io/">世界模型</a></strong>，让模型能够生成、重建并模拟复杂的三维环境。代表性工作均公开代码或完整项目资料，便于复现与公平比较，详见<a href="research_zh.html#open-research-zh">开放研究记录</a>。</p>
 
-    </tbody>
-  </table>
+      </div>
+      <aside class="recruitment-callout">
+                    <strong class="recruitment-title">招募研究实习生</strong>
+                    欢迎对世界模型、三维生成和具身智能感兴趣的同学加入。有实习意向或研究合作想法，可以直接<a href="mailto:chenyang.res@gmail.com">发邮件联系我</a>。
+                </aside>
+      <div class="path">
+        <h3>教育与工作经历</h3>
+        <svg viewBox="0 0 1000 420" preserveAspectRatio="none" aria-hidden="true"><path class="study" pathLength="1" d="M0.0 330.0 C6.7 329.5 26.7 328.5 40.0 327.2 C53.3 325.9 66.7 324.2 80.0 322.4 C93.3 320.5 106.7 318.5 120.0 316.3 C133.3 314.1 146.7 311.7 160.0 309.2 C173.3 306.6 186.7 304.0 200.0 301.2 C213.3 298.4 226.7 295.5 240.0 292.5 C253.3 289.5 266.7 286.3 280.0 283.1 C293.3 279.8 306.7 276.5 320.0 273.1 C333.3 269.6 346.7 266.1 360.0 262.5 C373.3 258.8 386.7 255.1 400.0 251.3 C413.3 247.5 426.7 243.6 440.0 239.6 C453.3 235.7 466.7 231.6 480.0 227.5 C493.3 223.4 506.7 219.2 520.0 214.9 C533.3 210.6 546.7 206.2 560.0 201.8 C573.3 197.4 586.7 192.9 600.0 188.3 C613.3 183.8 626.7 179.1 640.0 174.4 C653.3 169.7 666.7 165.0 680.0 160.1 C693.3 155.3 706.7 150.4 720.0 145.5 C733.3 140.5 746.7 135.5 760.0 130.4 C773.3 125.3 793.3 117.6 800.0 115.0"/><path class="work-years" pathLength="1" d="M480.0 227.5 C483.3 228.5 493.3 232.2 500.0 233.7 C506.7 235.1 513.3 235.6 520.0 236.2 C526.7 236.8 533.3 237.1 540.0 237.1 C546.7 237.2 553.3 237.1 560.0 236.7 C566.7 236.3 573.3 235.7 580.0 234.8 C586.7 233.9 593.3 232.9 600.0 231.5 C606.7 230.2 613.3 228.6 620.0 226.7 C626.7 224.9 633.3 222.8 640.0 220.4 C646.7 218.1 653.3 215.5 660.0 212.6 C666.7 209.8 673.3 206.7 680.0 203.3 C686.7 200.0 693.3 196.4 700.0 192.5 C706.7 188.7 713.3 184.6 720.0 180.3 C726.7 176.0 733.3 171.5 740.0 166.7 C746.7 162.0 753.3 157.0 760.0 151.7 C766.7 146.5 773.3 141.3 780.0 135.2 C786.7 129.1 796.7 118.4 800.0 115.0"/><path class="onward" d="M800.0 115.0 C806.7 112.4 826.7 104.5 840.0 99.2 C853.3 93.9 866.7 88.6 880.0 83.1 C893.3 77.7 906.7 72.2 920.0 66.7 C933.3 61.2 946.7 55.6 960.0 49.9 C973.3 44.3 993.3 35.7 1000.0 32.9"/></svg>
+        <svg class="guide" viewBox="0 0 1000 420" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0 330.0 C6.7 329.5 26.7 328.5 40.0 327.2 C53.3 325.9 66.7 324.2 80.0 322.4 C93.3 320.5 106.7 318.5 120.0 316.3 C133.3 314.1 146.7 311.7 160.0 309.2 C173.3 306.6 186.7 304.0 200.0 301.2 C213.3 298.4 226.7 295.5 240.0 292.5 C253.3 289.5 266.7 286.3 280.0 283.1 C293.3 279.8 306.7 276.5 320.0 273.1 C333.3 269.6 346.7 266.1 360.0 262.5 C373.3 258.8 386.7 255.1 400.0 251.3 C413.3 247.5 426.7 243.6 440.0 239.6 C453.3 235.7 466.7 231.6 480.0 227.5 C493.3 223.4 506.7 219.2 520.0 214.9 C533.3 210.6 546.7 206.2 560.0 201.8 C573.3 197.4 586.7 192.9 600.0 188.3 C613.3 183.8 626.7 179.1 640.0 174.4 C653.3 169.7 666.7 165.0 680.0 160.1 C693.3 155.3 706.7 150.4 720.0 145.5 C733.3 140.5 746.7 135.5 760.0 130.4 C773.3 125.3 793.3 117.6 800.0 115.0"/><path d="M480.0 227.5 C483.3 228.5 493.3 232.2 500.0 233.7 C506.7 235.1 513.3 235.6 520.0 236.2 C526.7 236.8 533.3 237.1 540.0 237.1 C546.7 237.2 553.3 237.1 560.0 236.7 C566.7 236.3 573.3 235.7 580.0 234.8 C586.7 233.9 593.3 232.9 600.0 231.5 C606.7 230.2 613.3 228.6 620.0 226.7 C626.7 224.9 633.3 222.8 640.0 220.4 C646.7 218.1 653.3 215.5 660.0 212.6 C666.7 209.8 673.3 206.7 680.0 203.3 C686.7 200.0 693.3 196.4 700.0 192.5 C706.7 188.7 713.3 184.6 720.0 180.3 C726.7 176.0 733.3 171.5 740.0 166.7 C746.7 162.0 753.3 157.0 760.0 151.7 C766.7 146.5 773.3 141.3 780.0 135.2 C786.7 129.1 796.7 118.4 800.0 115.0"/></svg>
+        <ol>
+          <li class="school" style="--x:0.0%;--y:15.0%"><span class="when">2015–2025</span><strong><a href="https://www.sjtu.edu.cn/">上海交通大学</a></strong><span>本硕博十年</span></li>
+          <li class="up" style="--x:0.0%;--y:78.57%;--stem:38px"><span class="when">2015–2019</span><strong>学士</strong><span>精密仪器</span></li>
+          <li class="up" style="--x:32.0%;--y:65.01%;--stem:54px"><span class="when">2019–2021</span><strong>硕士</strong><span>精密仪器</span></li>
+          <li class="up" style="--x:48.0%;--y:54.16%;--stem:104px"><span class="when">2021–2025</span><strong>博士</strong><span>计算机科学与技术，导师<a href="https://shenwei1231.github.io/">沈为教授</a></span></li>
+          <li class="down" style="--x:52.8%;--y:56.37%"><span class="when">2021–2022</span><strong>华为诺亚方舟实验室</strong><span>机器视觉实习生，以第一作者提出 NeRFVS</span></li>
+          <li class="down" style="--x:67.2%;--y:49.34%"><span class="when">2023–2024</span><strong>华为云</strong><span>3D 视觉实习生，以第一作者完成 GaussianObject</span></li>
+          <li class="now" style="--x:80.0%;--y:27.38%"><span class="when">2025 至今</span><strong>华为</strong><span>主任工程师，小艺&nbsp;3D&nbsp;基模型研发负责人</span></li>
+        </ol>
+      </div>
+    </section>
 
-  <!-- 荣誉与奖励 -->
-  <table style="width:100%; border:0px; border-spacing:0px; border-collapse:separate; margin-right:auto; margin-left:auto;">
-    <tbody>
-      <tr>
-        <td style="padding:20px;width:100%;vertical-align:middle">
-          <h2 class="section-heading">荣誉与奖励</h2>
-          <ul>
-            <li><strong>2023:</strong> 英特尔奖学金</li>
-            <li><strong>2023:</strong> MICCAI Young Scientist Award</li>
-            <li><strong>2022:</strong> 全国研究生数学建模竞赛二等奖</li>
-            <li><strong>2021:</strong> 国家奖学金</li>
-            <li><strong>2021:</strong> 华为中国大学生 ICT 大赛一等奖</li>
-          </ul>
-        </td>
-      </tr>
-    </tbody>
-  </table>
+    <section class="band" id="highlights">
+      <div class="band-head"><h2>精选演示</h2><button class="explore-button" type="button" data-target="highlights" data-more="查看全部" data-less="收起" aria-expanded="false">查看全部</button><button class="motion-button" type="button" data-pause="暂停动画" data-play="恢复动画" hidden>暂停动画</button></div>
+      <div class="tiles">
+        <a class="tile tile-highlight-supratex" href="https://supra-3d.github.io/supratex/">
+          <span class="tile-media"><video data-autoplay data-day="highlight-supratex" data-night="highlight-supratex-dark" loop muted playsinline preload="none" poster="images/web/highlight-supratex.jpg" aria-hidden="true"><source src="videos/web/highlight-supratex.mp4" type="video/mp4"></video></span>
+          <span class="tile-name">SUPRA-Tex</span>
+          <span class="tile-note">商业级三维纹理生成</span>
+        </a>
+        <a class="tile tile-worldgrow" href="https://world-grow.github.io/">
+          <span class="tile-media"><video data-autoplay data-day="worldgrow-light" data-night="worldgrow" loop muted playsinline preload="none" poster="images/web/worldgrow.jpg" aria-hidden="true"><source src="videos/web/worldgrow.mp4" type="video/mp4"></video></span>
+          <span class="tile-name">WorldGrow</span>
+          <span class="tile-note">无限三维世界生成</span>
+        </a>
+        <a class="tile tile-gaussianobject" href="https://gaussianobject.github.io/">
+          <span class="tile-media"><video data-autoplay data-day="gaussianobject" data-night="gaussianobject-dark" loop muted playsinline preload="none" poster="images/web/gaussianobject.jpg" aria-hidden="true"><source src="videos/web/gaussianobject.mp4" type="video/mp4"></video></span>
+          <span class="tile-name">GaussianObject</span>
+          <span class="tile-note">四视图高质量三维重建</span>
+        </a>
+        <a class="tile tile-lerplane" href="https://github.com/Loping151/ForPlane" data-collapsible="highlights">
+          <span class="tile-media"><video data-autoplay loop muted playsinline preload="none" poster="images/web/lerplane.jpg" aria-hidden="true"><source src="videos/web/lerplane.mp4" type="video/mp4"></video></span>
+          <span class="tile-name">LerPlane</span>
+          <span class="tile-note">快速四维组织重建</span>
+        </a>
+      </div>
+    </section>
 
-  <!-- 学术服务 -->
-  <table style="width:100%; border:0px; border-spacing:0px; border-collapse:separate; margin-right:auto; margin-left:auto;">
-    <tbody>
-      <tr>
-        <td style="padding:20px;width:100%;vertical-align:middle">
-          <h2 class="section-heading">学术服务</h2>
-          <p><strong>会议审稿：</strong></p>
-          CVPR; ICCV; ECCV; NeurIPS; ICLR; ICML; AAAI; MICCAI; SIGGRAPH; SIGGRAPH Asia
-          <p><strong>期刊审稿：</strong></p>
-          <p>
-          TOG; TMI; TPAMI; TVCG; TIP; TCSVT; TOMM
-          </p>
-          <p><strong>助教经历：</strong></p>
-          <ul>
-            <li><strong>2019:</strong> MI 321：仪器总线及虚拟环境课程设计</li>
-            <li><strong>2020:</strong> MI 318：测控电路</li>
-            <li><strong>2021:</strong> EE 334：工业测控技术与系统</li>
-          </ul>
-        </td>
-      </tr>
-    </tbody>
-  </table>
+    <section class="band split" id="news">
+      <div class="band-head"><h2>最新动态</h2><button class="explore-button" type="button" data-target="news" data-more="查看全部" data-less="收起" aria-expanded="false">查看全部</button></div>
+      <div class="news-lead">
+          <p data-act="parts"><span class="news-date">2026-12</span> <strong id="news-supratex-iclr-2027"><a href="papers/supratex_zh.html">SUPRA-Tex</a></strong> 与 <strong id="news-sculpt-iclr-2027"><a href="papers/sculpt_zh.html">SCULPT</a></strong> 被 <strong><em>ICLR 2027</em></strong> 接收。</p>
+          <p data-act="press"><span class="news-date">2026-12</span> <strong id="news-surgisim-tmi-2026"><a href="papers/surgisim_zh.html">VDSim</a></strong><span class="whole">（原名 SurgiSim）</span>被 <strong><em>IEEE TMI</em></strong> 接收。</p>
+          <p data-act="thousand" id="news-supratex-stars"><span class="news-date">2026-12</span> <strong><a href="papers/supratex_zh.html">SUPRA-Tex</a></strong> GitHub&nbsp;Star 数突破 <strong><em>1,000</em></strong>。</p>
+      </div>
+      <div class="news-list">
+          <p data-act="grow" id="news-worldgrow-martel"> <span class="news-date">2026-12</span> <strong><a href="papers/worldgrow_zh.html">WorldGrow</a></strong> 被李飞飞、Justin Johnson 等人在 World Labs 的新作 <strong><a href="https://arxiv.org/abs/2612.35454">Martel</a></strong> 引用。两者都逐块生成三维世界，先定布局、再补细节，并不断向外扩展。 </p>
+          <p data-act="texture" id="news-supratex"> <span class="news-date">2026-10</span> <strong><a href="https://supra-3d.github.io/supratex/">SUPRA-Tex</a></strong> 全面开源，代码、模型权重与在线体验均已开放。<a href="https://supra-3d.github.io/supratex/">项目主页</a> / <a href="https://arxiv.org/abs/2610.22352">论文</a> / <a href="https://github.com/Supra-3D/supra-tex">代码</a> / <a href="https://huggingface.co/supra3d/supra-tex">模型权重</a> / <a href="https://huggingface.co/spaces/UniLat3D/Supra-Tex">在线体验</a>。 </p>
+          <p data-act="carve"> <span class="news-date">2026-08</span> <strong><a href="https://sculpt-part.github.io/">SCULPT</a></strong> 正式发布，提出面向三维部件生成的减法式组合框架。 </p>
+          <p data-act="pixels" id="news-pixel-artisan-pro-users"> <span class="news-date">2026-06</span> <strong><a href="https://m.thepaper.cn/newsDetail_forward_33283239">像素匠PRO</a></strong> 上线 50 小时用户数突破 <strong>4 万</strong>。 </p>
+          <p data-act="phone" id="news-xiaoyi3d-pixel-artisan-pro"> <span class="news-date">2026-06</span> 我负责研发的<strong>小艺 3D 基模型</strong>接入团队产品<strong><a href="https://m.thepaper.cn/newsDetail_forward_33283239">小艺3D × 像素匠PRO</a></strong>；产品亮相 <strong><em>HDC 2026</em></strong>，并获<strong><a href="https://cn.chinadaily.com.cn/a/202606/12/WS6a2bd3bca310942cc49b1865.html">“鸿蒙创新精品应用奖”</a></strong>。 </p>
+          <p data-act="snap" id="news-snap-snap"> <span class="news-date">2026-06</span> <strong><a href="https://hustvl.github.io/Snap-Snap/">Snap-Snap</a></strong> 发表于 <strong><em>TCSVT</em></strong>。 </p>
+          <p data-act="loosen" id="news-worldact"> <span class="news-date">2026-05</span> 由我发起并参与指导的 <strong><a href="https://sjtu-deepvisionlab.github.io/WorldAct/">WorldAct</a></strong> 正式发布（现已被 <strong><em>NeurIPS 2026</em></strong> 接收），将整体式三维世界转化为可交互、以物体为中心的场景。 </p>
+          <p data-act="join" data-collapsible="news" id="news-tigon-cvpr-2026"> <span class="news-date">2026-03</span> <strong><a href="https://jumpat.github.io/tigon-page/">TIGON</a></strong> 论文入选 <strong><em>CVPR 2026</em></strong>。 </p>
+          <p data-act="unite" data-collapsible="news" id="news-unilat3d-cvpr-findings-2026"> <span class="news-date">2026-03</span> <strong><a href="https://unilat3d.github.io/">UniLat3D</a></strong> 论文入选 <strong><em><a href="https://openaccess.thecvf.com/CVPR2026_findings">Findings of CVPR 2026</a></em></strong>。 </p>
+          <p data-act="gallery" data-collapsible="news" id="news-worldgrow-gallery"> <span class="news-date">2026-01</span> <strong><a href="https://world-grow.github.io/gallery.html">WorldGrow Gallery</a></strong> 正式上线。 </p>
+          <p data-act="speak" data-collapsible="news" id="news-worldgrow-aaai-oral"> <span class="news-date">2025-11</span> <strong><a href="https://world-grow.github.io/">WorldGrow</a></strong> 入选 <strong><em>AAAI 2026 Oral</em></strong>。 </p>
+          <p data-act="papers" data-collapsible="news"> <span class="news-date">2025-11</span> 三篇论文入选 <strong><em>AAAI 2026</em></strong>。 </p>
+          <p data-act="star" data-collapsible="news" id="news-gaussianobject-stars"> <span class="news-date">2025-07</span> <strong><a href="https://gaussianobject.github.io/">GaussianObject</a></strong> GitHub Star 数突破 <strong><em>1,200</em></strong>。 </p>
+          <p data-act="book" data-collapsible="news"> <span class="news-date">2025-06</span> <strong><a href="https://hcv.boyuai.com/">《动手学计算机视觉》</a></strong>及英文版 <strong><em><a href="https://link.springer.com/book/10.1007/978-981-95-4835-4">Hands-on Computer Vision</a></em></strong> 正式出版。本书面向计算机视觉从业者与研究人员，也可用作人工智能相关专业的计算机视觉课程教材。 </p>
+          <p data-act="star small" data-collapsible="news"> <span class="news-date">2025-02</span> <strong><a href="https://gaussianobject.github.io/">GaussianObject</a></strong> GitHub Star 数突破 <strong><em>1,000</em></strong>。 </p>
+          
+          <p data-act="splat" data-collapsible="news"> <span class="news-date">2024-09</span> <strong><a href="https://gaussianobject.github.io/">GaussianObject</a></strong> 发表于 <strong><em>TOG (SIGGRAPH Asia 2024)</em></strong>。 </p>
+          <p data-act="tunnel" data-collapsible="news"> <span class="news-date">2024-06</span> <strong><a href="https://loping151.github.io/endogslam/">EndoGSLAM</a></strong> 论文入选 <strong><em>MICCAI 2024</em></strong>。 </p>
+          <p data-act="planes" data-collapsible="news"> <span class="news-date">2024-04</span> <strong><a href="https://ieeexplore.ieee.org/document/10494102">ForPlane</a></strong> 发表于 <strong><em>TMI</em></strong>。 </p>
+          <p data-act="medal" data-collapsible="news"> <span class="news-date">2023-10</span> <strong><a href="https://link.springer.com/chapter/10.1007/978-3-031-43996-4_5">LerPlane</a></strong> 获得 <strong><a href="https://miccai.org/index.php/about-miccai/awards/best-paper-award-and-young-scientist-award/">MICCAI Young Scientist Award 2023</a></strong>。 </p>
+      </div>
+      <div class="band-foot"><button class="explore-button" type="button" data-target="news" data-more="查看全部动态" data-less="收起" aria-expanded="false">查看全部动态</button></div>
+    </section>
 
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-    <tbody>
-      <tr>
-        <td style="padding:20px;width:100%;vertical-align:middle">
-          <h2 class="section-heading" id="publications">论文</h2>
-          <p>完整列表请见 <a href="https://scholar.google.com/citations?user=StdXTR8AAAAJ&amp;hl">Google Scholar</a>。机器可读记录：<a href="publications.bib">BibTeX</a> / <a href="publications.json">JSON</a> / <a href="feed.xml">Atom 订阅</a>。</p>
-          <button class="explore-button" type="button" data-target="publications">查看全部</button>
+    <section class="band" id="work">
+      <div class="band-head"><h2>近期代表性工作</h2><button class="explore-button" type="button" data-target="selected-publications" data-more="查看全部" data-less="收起" aria-expanded="false">查看全部</button></div>
+      <div class="works">
+      <article class="work work-supratex work-lead" id="project-supratex">
+        <div class="work-media" data-work="supratex"><video data-autoplay loop muted playsinline preload="none" poster="images/web/supratex.jpg" aria-label="SUPRA-Tex 演示视频"><source src="videos/web/supratex.mp4" type="video/mp4"></video></div>
+        <div class="work-text">
+          <h3><a href="papers/supratex_zh.html">SUPRA-Tex: 3D Generation with Super-Aligned Texture</a></h3>
+          <p class="work-venue">ICLR 2027</p>
+          <p class="work-authors"><strong>Chen Yang*</strong>, Jiemin Fang*, Fanpeng Meng*, Zihao Huang, Jichen Pang, Guanjun Wu, Zhikuan Bao, Qi Tian</p>
+          <p class="work-role">第一作者与主要实现者</p>
+          <p class="work-desc">只需一张图像，即可生成纹理与参考图精准对齐、可重光照的 PBR 三维资产，连细小文字、图案与材质边界都清晰保留。仅用开源数据训练，在 512 组人类偏好对比中，视觉质量与输入对齐的胜率均高于 Hunyuan3D 3.1、Rodin 2.5、Tripo H3.1、Meshy 7.1 与 Hi3D 3.0 五款商业模型。2.1B 参数模型、代码与在线体验全部开放。</p>
+          <p class="work-links"><a href="papers/supratex_zh.html">论文详情</a> <a href="https://supra-3d.github.io/supratex/">项目主页</a> <a href="https://arxiv.org/abs/2610.22352">arXiv</a> <a href="https://github.com/Supra-3D/supra-tex">代码</a> <a href="https://huggingface.co/supra3d/supra-tex">模型权重</a> <a href="https://huggingface.co/spaces/UniLat3D/Supra-Tex">在线体验</a></p>
+          <p class="work-tags"><span class="visually-hidden">关键词: </span>单图三维生成、PBR 材质、纹理对齐</p>
+        </div>
+      </article>
+      <article class="work work-sculpt" id="project-sculpt">
+        <div class="work-media" data-work="sculpt"><video data-hover tabindex=0 data-day="sculpt" data-night="sculpt-dark" loop muted playsinline preload="none" data-poster="images/web/sculpt.jpg" aria-label="SCULPT 演示视频"><source src="videos/web/sculpt.mp4" type="video/mp4"></video></div>
+        <div class="work-text">
+          <h3><a href="papers/sculpt_zh.html">SCULPT: Subtractive Composition for 3D Part Generation</a></h3>
+          <p class="work-venue">ICLR 2027</p>
+          <p class="work-authors">Sikuang Li*, <strong>Chen Yang*</strong>, Jiemin Fang, Jiazhong Cen, Yuhe Wei, Jichen Pang, Wei Shen, Qi Tian</p>
+          <p class="work-role">共同一作与研究指导</p>
+          <p class="work-desc">SCULPT 从完整物体出发，每次取出一个部件并同时重新生成剩余部分，得到数量自适应、边界天然吻合的可编辑部件。</p>
+          <p class="work-links"><a href="papers/sculpt_zh.html">论文详情</a> <a href="https://sculpt-part.github.io/">项目主页</a> <a href="https://arxiv.org/abs/2608.13541">arXiv</a> <a href="https://github.com/sculpt-part/SCULPT">代码</a></p>
+          <p class="work-tags"><span class="visually-hidden">关键词: </span>部件感知三维生成、减法式组合、结构化三维潜变量</p>
+        </div>
+      </article>
+      <article class="work work-worldact" id="project-worldact">
+        <div class="work-media" data-work="worldact"><video data-autoplay loop muted playsinline preload="none" data-poster="images/web/worldact.jpg" aria-label="WorldAct 演示视频"><source src="videos/web/worldact.mp4" type="video/mp4"></video></div>
+        <div class="work-text">
+          <h3><a href="papers/worldact_zh.html">WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes</a></h3>
+          <p class="work-venue">NeurIPS 2026</p>
+          <p class="work-authors">Jichen Hu*, Jiawei Guo*, Jiazhong Cen*, <strong>Chen Yang</strong>, Sikuang Li, Wei Shen</p>
+          <p class="work-role">项目发起人与研究指导</p>
+          <p class="work-desc">WorldAct 将整体式 3D Gaussian 世界转化为以物体为中心的场景，供具身智能体编辑与交互。</p>
+          <p class="work-links"><a href="papers/worldact_zh.html">论文详情</a> <a href="https://sjtu-deepvisionlab.github.io/WorldAct/">项目主页</a> <a href="https://arxiv.org/abs/2605.15843">arXiv</a> <a href="https://github.com/SJTU-DeepVisionLab/WorldAct">代码</a> <a href="https://huggingface.co/datasets/sjtu-deepvision-lab/WorldAct_data">数据</a></p>
+          <p class="work-tags"><span class="visually-hidden">关键词: </span>可交互三维世界、物体中心场景、3D Gaussian Splatting</p>
+        </div>
+      </article>
+      <article class="work work-worldgrow" id="project-worldgrow">
+        <div class="work-media" data-work="worldgrow"><video data-autoplay data-day="worldgrow-light" data-night="worldgrow" loop muted playsinline preload="none" data-poster="images/web/worldgrow.jpg" aria-label="WorldGrow 演示视频"><source src="videos/web/worldgrow.mp4" type="video/mp4"></video></div>
+        <div class="work-text">
+          <h3><a href="papers/worldgrow_zh.html">WorldGrow: Generating Infinite 3D World</a></h3>
+          <p class="work-venue">AAAI 2026 Oral</p>
+          <p class="work-authors">Sikuang Li*, <strong>Chen Yang*</strong>, Jiemin Fang, Taoran Yi, Jia Lu, Jiazhong Cen, Lingxi Xie, Wei Shen, Qi Tian</p>
+          <p class="work-role">共同一作与研究指导</p>
+          <p class="work-desc">WorldGrow 将三维世界组织为结构化场景块，结合上下文感知的补全与由粗到细的合成，在持续扩展中保持几何与外观一致。</p>
+          <p class="work-links"><a href="papers/worldgrow_zh.html">论文详情</a> <a href="https://world-grow.github.io/">项目主页</a> <a href="https://arxiv.org/abs/2510.21682">arXiv</a> <a href="https://github.com/world-grow/WorldGrow">代码</a> <a href="https://www.youtube.com/watch?v=blVXMwGHQO4">视频</a></p>
+          <p class="work-tags"><span class="visually-hidden">关键词: </span>世界模型、无限三维生成、结构化潜变量</p>
+        </div>
+      </article>
+      <article class="work work-surgisim" id="project-surgisim" data-collapsible="selected-publications">
+        <div class="work-media" data-work="surgisim"><video data-hover tabindex=0 loop muted playsinline preload="none" data-poster="images/web/surgisim.jpg" aria-label="VDSim 演示视频"><source src="videos/web/surgisim.mp4" type="video/mp4"></video></div>
+        <div class="work-text">
+          <h3><a href="papers/surgisim_zh.html">VDSim: Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos</a></h3>
+          <p class="work-venue">IEEE TMI 2026</p>
+          <p class="work-authors">Kailing Wang*, <strong>Chen Yang*</strong>, Keyang Zhao, Xiaokang Yang, Wei Shen</p>
+          <p class="work-role">共同一作</p>
+          <p class="work-desc">VDSim 将一段单目手术视频转化为可仿真的环境：以带形变场的 3D Gaussians 重建场景，再用黏弹性物理模型驱动组织形变，组织参数直接从视频中估计。</p>
+          <p class="work-links"><a href="papers/surgisim_zh.html">论文详情</a> <a href="https://namaenashibot.github.io/000_SurgiSim/">项目主页</a> <a href="https://arxiv.org/abs/2412.02359">arXiv</a> <a href="https://github.com/NamaeNashiBot/SurgiSim">项目仓库</a></p>
+          <p class="work-tags"><span class="visually-hidden">关键词: </span>手术仿真、3D Gaussian Splatting、黏弹性物理</p>
+        </div>
+      </article>
+      <article class="work work-unilat3d" id="project-unilat3d" data-collapsible="selected-publications">
+        <div class="work-media" data-work="unilat3d"><video data-autoplay loop muted playsinline preload="none" data-poster="images/web/unilat3d.jpg" aria-label="UniLat3D 演示视频"><source src="videos/web/unilat3d.mp4" type="video/mp4"></video></div>
+        <div class="work-text">
+          <h3><a href="papers/unilat3d_zh.html">UniLat3D: Geometry-Appearance Unified Latents for Single-Stage 3D Generation</a></h3>
+          <p class="work-venue">Findings of CVPR 2026</p>
+          <p class="work-authors">Guanjun Wu*, Jiemin Fang*, <strong>Chen Yang*</strong>, Sikuang Li, Taoran Yi, Jia Lu, Zanwei Zhou, Jiazhong Cen, Lingxi Xie, Xiaopeng Zhang, Wei Wei, Wenyu Liu, Xinggang Wang, Qi Tian</p>
+          <p class="work-role">共同一作与 mesh decoder 负责人</p>
+          
+          <p class="work-links"><a href="papers/unilat3d_zh.html">论文详情</a> <a href="https://unilat3d.github.io/">项目主页</a> <a href="https://arxiv.org/abs/2509.25079">arXiv</a> <a href="https://github.com/UniLat3D/UniLat3D">代码</a> <a href="https://huggingface.co/spaces/UniLat3D/UniLat3D">在线体验</a></p>
+          <p class="work-tags"><span class="visually-hidden">关键词: </span>三维生成、几何外观统一潜变量、单阶段生成</p>
+        </div>
+      </article>
+      <article class="work work-gaussianobject" id="project-gaussianobject" data-collapsible="selected-publications">
+        <div class="work-media" data-work="gaussianobject"><video data-autoplay data-day="gaussianobject" data-night="gaussianobject-dark" loop muted playsinline preload="none" data-poster="images/web/gaussianobject.jpg" aria-label="GaussianObject 演示视频"><source src="videos/web/gaussianobject.mp4" type="video/mp4"></video></div>
+        <div class="work-text">
+          <h3><a href="papers/gaussianobject_zh.html">GaussianObject: High-Quality 3D Object Reconstruction from Four Views with Gaussian Splatting</a></h3>
+          <p class="work-venue">ACM TOG (SIGGRAPH Asia 2024)</p>
+          <p class="work-authors"><strong>Chen Yang*</strong>, Sikuang Li*, Jiemin Fang, Ruofan Liang, Lingxi Xie, Xiaopeng Zhang, Wei Shen, Qi Tian</p>
+          <p class="work-role">第一作者</p>
+          
+          <p class="work-links"><a href="papers/gaussianobject_zh.html">论文详情</a> <a href="https://gaussianobject.github.io/">项目主页</a> <a href="https://arxiv.org/abs/2402.10259">arXiv</a> <a href="https://github.com/GaussianObject/GaussianObject">代码</a></p>
+          
+        </div>
+      </article>
+      <article class="work work-tigon" id="project-tigon" data-collapsible="selected-publications">
+        <div class="work-media" data-work="tigon"><img src="images/web/tigon.jpg" loading="lazy" alt="TIGON 示意图"></div>
+        <div class="work-text">
+          <h3><a href="papers/tigon_zh.html">TIGON: Text-Image Conditioned 3D Generation</a></h3>
+          <p class="work-venue">CVPR 2026</p>
+          <p class="work-authors">Jiazhong Cen, Jiemin Fang, Sikuang Li, Guanjun Wu, <strong>Chen Yang</strong>, Taoran Yi, Zanwei Zhou, Zhikuan Bao, Lingxi Xie, Wei Shen, Qi Tian</p>
+          
+          
+          <p class="work-links"><a href="papers/tigon_zh.html">论文详情</a> <a href="https://jumpat.github.io/tigon-page/">项目主页</a> <a href="https://arxiv.org/abs/2603.21295">arXiv</a> <a href="https://github.com/Jumpat/TIGON">代码</a> <a href="https://huggingface.co/JumpCat/TIGON">模型权重</a></p>
+          <p class="work-tags"><span class="visually-hidden">关键词: </span>图文条件三维生成、多模态生成、视觉语言引导</p>
+        </div>
+      </article>
+      <article class="work work-snapsnap" id="project-snapsnap" data-collapsible="selected-publications">
+        <div class="work-media" data-work="snapsnap"><video data-autoplay loop muted playsinline preload="none" data-poster="images/web/snapsnap.jpg" aria-label="Snap-Snap 演示视频"><source src="videos/web/snapsnap.mp4" type="video/mp4"></video></div>
+        <div class="work-text">
+          <h3><a href="https://hustvl.github.io/Snap-Snap/">Snap-Snap: Taking Two Images to Reconstruct 3D Human Gaussians in Milliseconds</a></h3>
+          <p class="work-venue">TCSVT 2026</p>
+          <p class="work-authors">Jia Lu*, Taoran Yi*, Jiemin Fang, <strong>Chen Yang</strong>, Chuiyun Wu, Wei Shen, Wenyu Liu, Qi Tian, Xinggang Wang</p>
+          
+          
+          <p class="work-links"><a href="https://hustvl.github.io/Snap-Snap/">项目主页</a> <a href="https://arxiv.org/abs/2508.14892v1">arXiv</a> <a href="https://github.com/hustvl/Snap-Snap">代码</a></p>
+          
+        </div>
+      </article>
+      <article class="work work-sa3d" id="project-sa3d" data-collapsible="selected-publications">
+        <div class="work-media" data-work="sa3d"><video data-autoplay loop muted playsinline preload="none" data-poster="images/web/sa3d.jpg" aria-label="Segment Anything in 3D with NeRFs 演示视频"><source src="videos/web/sa3d.mp4" type="video/mp4"></video></div>
+        <div class="work-text">
+          <h3><a href="https://jumpat.github.io/SA3D/">Segment Anything in 3D with NeRFs</a></h3>
+          <p class="work-venue">NeurIPS 2023</p>
+          <p class="work-authors">Jiazhong Cen*, Zanwei Zhou*, Jiemin Fang, <strong>Chen Yang</strong>, Wei Shen, Lingxi Xie, Dongsheng Jiang, Xiaopeng Zhang, Qi Tian</p>
+          
+          
+          <p class="work-links"><a href="https://jumpat.github.io/SA3D/">项目主页</a> <a href="https://arxiv.org/abs/2304.12308">arXiv</a> <a href="https://github.com/Jumpat/SegmentAnythingin3D">代码</a></p>
+          
+        </div>
+      </article>
+      <article class="work work-lerplane" id="project-lerplane" data-collapsible="selected-publications">
+        <div class="work-media" data-work="lerplane"><video data-hover tabindex=0 loop muted playsinline preload="none" data-poster="images/web/lerplane.jpg" aria-label="LerPlane 演示视频"><source src="videos/web/lerplane.mp4" type="video/mp4"></video></div>
+        <div class="work-text">
+          <h3><a href="https://link.springer.com/chapter/10.1007/978-3-031-43996-4_5">LerPlane: Neural Representations for Fast 4D Reconstruction of Deformable Tissues</a></h3>
+          <p class="work-venue">MICCAI 2023, Best Student Paper (Young Scientist Award)</p>
+          <p class="work-authors"><strong>Chen Yang</strong>, Kailing Wang, Yuehao Wang, Xiaokang Yang, Wei Shen</p>
+          <p class="work-role">第一作者</p>
+          
+          <p class="work-links"><a href="https://link.springer.com/chapter/10.1007/978-3-031-43996-4_5">论文</a> <a href="https://github.com/Loping151/ForPlane">代码</a></p>
+          
+        </div>
+      </article>
+      <article class="work work-nerfvs" id="project-nerfvs" data-collapsible="selected-publications">
+        <div class="work-media" data-work="nerfvs"><video data-autoplay loop muted playsinline preload="none" data-poster="images/web/nerfvs.jpg" aria-label="NeRFVS 演示视频"><source src="videos/web/nerfvs.mp4" type="video/mp4"></video></div>
+        <div class="work-text">
+          <h3><a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Yang_NeRFVS_Neural_Radiance_Fields_for_Free_View_Synthesis_via_Geometry_CVPR_2023_paper.pdf">NeRFVS: Neural Radiance Fields for Free View Synthesis via Geometry Scaffolds</a></h3>
+          <p class="work-venue">CVPR 2023</p>
+          <p class="work-authors"><strong>Chen Yang</strong>, Peihao Li, Zanwei Zhou, Shanxin Yuan, Bingbing Liu, Xiaokang Yang, Weichao Qiu, Wei Shen</p>
+          <p class="work-role">第一作者</p>
+          
+          <p class="work-links"><a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Yang_NeRFVS_Neural_Radiance_Fields_for_Free_View_Synthesis_via_Geometry_CVPR_2023_paper.pdf">论文</a> <a href="https://arxiv.org/abs/2304.06287">arXiv</a></p>
+          
+        </div>
+      </article>
+      </div>
+      <div class="band-foot"><button class="explore-button" type="button" data-target="selected-publications" data-more="查看全部 12 个项目" data-less="收起" aria-expanded="false">查看全部 12 个项目</button></div>
+    </section>
 
-          <h3>2026</h3>
-          <p>
+    <section class="band split" id="publications">
+      <div class="band-head"><h2>论文</h2><p>完整列表请见 <a href="https://scholar.google.com/citations?user=StdXTR8AAAAJ&amp;hl">Google Scholar</a>。机器可读记录：<a href="publications.bib">BibTeX</a> / <a href="publications.json">JSON</a> / <a href="feed.xml">Atom 订阅</a>。</p><button class="explore-button" type="button" data-target="publications" data-more="查看全部" data-less="收起" aria-expanded="false">查看全部</button></div>
+      <div class="orbit" data-orbit hidden>
+        <div class="orbit-filters" role="group" aria-label="论文星图">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="worlds" aria-pressed="false">世界模型</button>
+          <button type="button" data-filter="generation" aria-pressed="false">三维生成</button>
+          <button type="button" data-filter="reconstruction" aria-pressed="false">三维重建</button>
+          <button type="button" data-filter="medical" aria-pressed="false">医学三维</button>
+          <button type="button" data-filter="other" aria-pressed="false">其他视觉研究</button>
+        </div>
+        <div class="orbit-chart"></div>
+        <div class="orbit-foot">
+          <div class="orbit-card" aria-live="polite"><a href="#publications"></a><p></p></div>
+          <p class="orbit-hint">代表工作</p>
+        </div>
+      </div>
+      <div class="pubs">
+          <h3>2027</h3>
+          <p data-paper="SUPRA-Tex" data-thread="generation" data-lead>
             <strong>Chen Yang*</strong>, Jiemin Fang*, Fanpeng Meng*, Zihao Huang, Jichen Pang, Guanjun Wu, Zhikuan Bao, Qi Tian.<br>
             <a href="https://supra-3d.github.io/supratex/">SUPRA-Tex: 3D Generation with Super-Aligned Texture</a>.
-            <strong><em>arXiv preprint</em></strong>, 2026. <a href="https://supra-3d.github.io/supratex/">项目主页</a> / <a href="https://arxiv.org/abs/2610.22352">论文</a> / <a href="https://github.com/Supra-3D/supra-tex">代码</a> / <a href="https://huggingface.co/supra3d/supra-tex">模型权重</a> / <a href="https://huggingface.co/spaces/UniLat3D/Supra-Tex">在线体验</a>
+            <strong><em>ICLR</em></strong>, 2027. <a href="https://supra-3d.github.io/supratex/">项目主页</a> / <a href="https://arxiv.org/abs/2610.22352">论文</a> / <a href="https://github.com/Supra-3D/supra-tex">代码</a> / <a href="https://huggingface.co/supra3d/supra-tex">模型权重</a> / <a href="https://huggingface.co/spaces/UniLat3D/Supra-Tex">在线体验</a>
           </p>
-
-          <p>
-            Jichen Hu*, Jiawei Guo*, Jiazhong Cen*, <strong>Chen Yang</strong>, Sikuang Li, Wei Shen.<br>
-            <a href="https://sjtu-deepvisionlab.github.io/WorldAct/">WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes</a>.
-            <strong><em>NeurIPS</em></strong>, 2026.
-          </p>
-
-          <p>
+          <p data-paper="SCULPT" data-thread="generation" data-lead>
             Sikuang Li*, <strong>Chen Yang*</strong>, Jiemin Fang, Jiazhong Cen, Yuhe Wei, Jichen Pang, Wei Shen, Qi Tian.<br>
             <a href="papers/sculpt_zh.html">SCULPT: Subtractive Composition for 3D Part Generation</a>.
-            <strong><em>arXiv preprint</em></strong>, 2026.
+            <strong><em>ICLR</em></strong>, 2027.
           </p>
-
-          <p>
+          <h3>2026</h3>
+          <p data-paper="VDSim" data-thread="medical" data-also="worlds" data-lead>
+            Kailing Wang*, <strong>Chen Yang*</strong>, Keyang Zhao, Xiaokang Yang, Wei Shen.<br>
+            <a href="papers/surgisim_zh.html">VDSim: Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos</a>.
+            <strong><em>IEEE Trans. Medical Imaging (TMI)</em></strong>, 2026.
+          </p>
+          <p data-paper="WorldAct" data-thread="worlds">
+            Jichen Hu*, Jiawei Guo*, Jiazhong Cen*, <strong>Chen Yang</strong>, Sikuang Li, Wei Shen.<br>
+            <a href="papers/worldact_zh.html">WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes</a>.
+            <strong><em>NeurIPS</em></strong>, 2026.
+          </p>
+          <p data-paper="TIGON" data-thread="generation">
             Jiazhong Cen, Jiemin Fang, Sikuang Li, Guanjun Wu, <strong>Chen Yang</strong>, Taoran Yi, Zanwei Zhou, Zhikuan Bao, Lingxi Xie, Wei Shen, Qi Tian.<br>
             <a href="papers/tigon_zh.html">TIGON: Text-Image Conditioned 3D Generation</a>.
             <strong><em>CVPR</em></strong>, 2026.
           </p>
-
-          <p>
+          <p data-paper="UniLat3D" data-thread="generation" data-lead>
             Guanjun Wu*, Jiemin Fang*, <strong>Chen Yang*</strong>, Sikuang Li, Taoran Yi, Jia Lu, Zanwei Zhou, Jiazhong Cen, Lingxi Xie, Xiaopeng Zhang, Wei Wei, Wenyu Liu, Xinggang Wang, Qi Tian.<br>
             <a href="papers/unilat3d_zh.html">UniLat3D: Geometry-Appearance Unified Latents for Single-Stage 3D Generation</a>.
             <strong><em>Findings of CVPR</em></strong>, 2026.
           </p>
-
-          <p>
+          <p data-paper="Snap-Snap" data-thread="reconstruction">
             Jia Lu*, Taoran Yi*, Jiemin Fang, <strong>Chen Yang</strong>, Chuiyun Wu, Wei Shen, Wenyu Liu, Qi Tian, Xinggang Wang.<br>
             <a href="https://hustvl.github.io/Snap-Snap/">Snap-Snap: Taking Two Images to Reconstruct 3D Human Gaussians in Milliseconds</a>.
-            <strong><em>IEEE Trans. Circuits and Systems for Video Technology (TCSVT)</em></strong>, 2026.
+            <strong><em>IEEE Trans. Circuits and Systems for Video&nbsp;Technology&nbsp;(TCSVT)</em></strong>, 2026.
           </p>
-
-          <p>
+          <p data-paper="WorldGrow" data-thread="worlds" data-lead>
             Sikuang Li*, <strong>Chen Yang*</strong>, Jiemin Fang, Taoran Yi, Jia Lu, Jiazhong Cen, Lingxi Xie, Wei Shen, Qi Tian.<br>
             <a href="papers/worldgrow_zh.html">WorldGrow: Generating Infinite 3D World</a>.
             <strong><em>AAAI</em></strong>, 2026. <strong><em>(Oral)</em></strong>
           </p>
-
-          <p>
+          <p data-paper="DAI" data-thread="other" data-lead>
             Jichen Hu*, <strong>Chen Yang*</strong>, Zanwei Zhou, Jiemin Fang, Qi Tian, Wei Shen.<br>
             <a href="https://abuuu122.github.io/DAI.github.io/">Dereflection Any Image with Diffusion Priors and Diversified Data</a>.
             <strong><em>AAAI</em></strong>, 2026.
           </p>
-
-          <p>
+          <p data-paper="MDT-dist" data-thread="generation">
             Zanwei Zhou, Taoran Yi, Jiemin Fang, <strong>Chen Yang</strong>, Lingxi Xie, Xinggang Wang, Wei Shen, Qi Tian.<br>
             <a href="https://zanue.github.io/mdt-dist/">Few-step Diffusion for 3D Generation by Learning Marginal Probability Path</a>.
             <strong><em>AAAI</em></strong>, 2026.
           </p>
-
           <h3>2025</h3>
-          <p>
+          <p data-paper="SAGA" data-thread="reconstruction" data-lead>
             Jiazhong Cen, Jiemin Fang, <strong>Chen Yang</strong>, Lingxi Xie, Xiaopeng Zhang, Wei Shen, Qi Tian.<br>
-            <a href="https://arxiv.org/abs/2412.08031">Segment Any 3D Gaussians</a>.
+            <a href="https://arxiv.org/abs/2312.00860">Segment Any 3D Gaussians</a>.
             <strong><em>AAAI</em></strong>, 2025.
           </p>
-
-          <p>
+          <p data-paper="EndoDAV" data-thread="medical">
             Zanwei Zhou, <strong>Chen Yang</strong>, Piao Yang, Xiaokang Yang, Wei Shen.<br>
-            <a href="https://arxiv.org/abs/2412.08032">EndoDAV: Depth Any Video in Endoscopy with Spatiotemporal Accuracy</a>.
+            <a href="https://papers.miccai.org/miccai-2025/0288-Paper1355.html">EndoDAV: Depth Any Video in Endoscopy with Spatiotemporal Accuracy</a>.
             <strong><em>MICCAI</em></strong>, 2025.
           </p>
-
           <h3 data-collapsible="publications">2024</h3>
-          <p data-collapsible="publications">
+          <p data-collapsible="publications" data-paper="LiftImage3D" data-thread="generation" data-also="worlds" data-lead>
             Yabo Chen*, <strong>Chen Yang*</strong>, Jiemin Fang, Xiaopeng Zhang, Lingxi Xie, Wei Shen, Wenrui Dai, Hongkai Xiong, Qi Tian.<br>
             <a href="https://arxiv.org/abs/2412.09597">LiftImage3D: Lifting any single image to 3D Gaussians with video generation priors.</a>
             arXiv preprint, 2024.
           </p>
-
-          <p data-collapsible="publications">
+          <p data-collapsible="publications" data-paper="GaussianObject" data-thread="reconstruction" data-lead>
             <strong>Chen Yang*</strong>, Sikuang Li*, Jiemin Fang, Ruofan Liang, Lingxi Xie, Xiaopeng Zhang, Wei Shen, Qi Tian.<br>
             <a href="papers/gaussianobject_zh.html">GaussianObject: High-Quality 3D Object Reconstruction from Four Views with Gaussian Splatting</a>.
             <strong><em>ACM Trans. Graphics (SIGGRAPH Asia)</em></strong>, 2024.
           </p>
-
-          <p data-collapsible="publications">
+          <p data-collapsible="publications" data-paper="EndoGSLAM" data-thread="medical" data-lead>
             <strong>Chen Yang*</strong>, Kailing Wang*, Yuehao Wang, Sikuang Li, Yan Wang, Qi Dou, Xiaokang Yang, Wei Shen.<br>
             <a href="https://loping151.github.io/endogslam/">EndoGSLAM: Real-time Dense Reconstruction and Tracking in Endoscopic Surgeries using Gaussian Splatting</a>.
             <strong><em>MICCAI</em></strong>, 2024.
           </p>
-
-          <p data-collapsible="publications">
+          <p data-collapsible="publications" data-paper="ForPlane" data-thread="medical" data-lead>
             <strong>Chen Yang</strong>, Kailing Wang, Yuehao Wang, Qi Dou, Xiaokang Yang, Wei Shen.<br>
             <a href="https://ieeexplore.ieee.org/document/10494102">Efficient Deformable Tissue Reconstruction via Orthogonal Neural Plane</a>.
             <strong><em>IEEE Trans. Medical Imaging (TMI)</em></strong>, 2024.
           </p>
-
-          <p data-collapsible="publications">
-            Kailing Wang*, <strong>Chen Yang*</strong>, Keyang Zhao, Xiaokang Yang, Wei Shen.<br>
-            <a href="https://arxiv.org/abs/2403.17744">Realistic surgical simulation from monocular videos</a>.
-            arXiv preprint, 2024.
-          </p>
-
-          <p data-collapsible="publications">
+          <p data-collapsible="publications" data-paper="SG-GS" data-thread="reconstruction">
             <strong>Chen Yang*</strong>, Haoyu Zhao*, Hao Wang, Xingyue Zhao, Wei Shen.<br>
-            <a href="https://arxiv.org/abs/2404.11368">SG-GS: Photo-realistic Animatable Human Avatars with Semantically-Guided Gaussian Splatting</a>.
+            <a href="https://arxiv.org/abs/2408.09665">SG-GS: Photo-realistic Animatable Human Avatars with Semantically-Guided Gaussian Splatting</a>.
             arXiv preprint, 2024.
           </p>
-
-          <p data-collapsible="publications">
+          <p data-collapsible="publications" data-paper="CHASE" data-thread="reconstruction">
             <strong>Chen Yang*</strong>, Haoyu Zhao*, Hao Wang, Wei Shen.<br>
-            <a href="https://arxiv.org/abs/2404.10642">CHASE: 3D-Consistent Human Avatars with Sparse Inputs via Gaussian Splatting and Contrastive Learning</a>.
+            <a href="https://arxiv.org/abs/2408.09663">CHASE: 3D-Consistent Human Avatars with Sparse Inputs via Gaussian Splatting and Contrastive Learning</a>.
             arXiv preprint, 2024.
           </p>
-
           <h3 data-collapsible="publications">2023</h3>
-          <p data-collapsible="publications">
+          <p data-collapsible="publications" data-paper="SA3D" data-thread="reconstruction" data-lead>
             Jiazhong Cen*, Zanwei Zhou*, Jiemin Fang, <strong>Chen Yang</strong>, Wei Shen, Lingxi Xie, Dongsheng Jiang, Xiaopeng Zhang, Qi Tian.<br>
             <a href="https://jumpat.github.io/SA3D/">Segment Anything in 3D with NeRFs</a>.
             <strong><em>NeurIPS</em></strong>, 2023.
           </p>
-
-          <p data-collapsible="publications">
+          <p data-collapsible="publications" data-paper="LerPlane" data-thread="medical" data-lead>
             <strong>Chen Yang</strong>, Kailing Wang, Yuehao Wang, Xiaokang Yang, Wei Shen.<br>
             <a href="https://link.springer.com/chapter/10.1007/978-3-031-43996-4_5">Neural LerPlane Representations for Fast 4D Reconstruction of Deformable Tissues</a>.
             <strong><em>MICCAI</em></strong>, 2023. <strong><em>(Best Student Paper, Young Scientist Award)</em></strong>
           </p>
-
-          <p data-collapsible="publications">
+          <p data-collapsible="publications" data-paper="NeRFVS" data-thread="reconstruction" data-lead>
             <strong>Chen Yang</strong>, Peihao Li, Zanwei Zhou, Shanxin Yuan, Bingbing Liu, Xiaokang Yang, Weichao Qiu, Wei Shen.<br>
             <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Yang_NeRFVS_Neural_Radiance_Fields_for_Free_View_Synthesis_via_Geometry_CVPR_2023_paper.pdf">NeRFVS: Neural Radiance Fields for Free View Synthesis via Geometry Scaffolds</a>.
             <strong><em>CVPR</em></strong>, 2023.
           </p>
-
-          <p data-collapsible="publications">
+          <p data-collapsible="publications" data-paper="NeRF-MS" data-thread="reconstruction">
             Peihao Li, Shaohui Wang, <strong>Chen Yang</strong>, Bingbing Liu, Weichao Qiu, Haoqian Wang.<br>
             <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Li_NeRF-MS_Neural_Radiance_Fields_with_Multi-Sequence_ICCV_2023_paper.pdf">NeRF-MS: Neural Radiance Fields with Multi-Sequence</a>.
             <strong><em>ICCV</em></strong>, 2023.
           </p>
-
           <h3 data-collapsible="publications">2022</h3>
-          <p data-collapsible="publications">
+          <p data-collapsible="publications" data-paper="Poxture" data-thread="other" data-lead>
             <strong>Chen Yang</strong>, Shun-Yu Yao, Zan-Wei Zhou, Bin Ji, Guang-Tao Zhai, Wei Shen.<br>
             <a href="https://ieeexplore.ieee.org/document/9764674">Poxture: Human Posture Imitation Using Neural Texture</a>.
-            <strong><em>IEEE Trans. Circuits and Systems for Video Technology (TCSVT)</em></strong>, 2022.
+            <strong><em>IEEE Trans. Circuits and Systems for Video&nbsp;Technology&nbsp;(TCSVT)</em></strong>, 2022.
           </p>
-
-          <p data-collapsible="publications">
+          <p data-collapsible="publications" data-paper="k-variate" data-thread="other">
             Zanwei Zhou, Ruizhe Zhong, <strong>Chen Yang</strong>, Yan Wang, Xiaokang Yang, Wei Shen.<br>
-            <a href="https://arxiv.org/abs/2209.09904">A k-variate Time Series is Worth k Words: Evolution of the Vanilla Transformer Architecture for Long-term Multivariate Time Series Forecasting</a>.
+            <a href="https://arxiv.org/abs/2212.02789">A k-variate Time Series is Worth k Words: Evolution of the Vanilla Transformer Architecture for Long-term Multivariate Time Series Forecasting</a>.
             arXiv preprint, 2022.
           </p>
-
-          <p data-collapsible="publications">
+          <p data-collapsible="publications" data-paper="SPIDR" data-thread="reconstruction">
             Ruofan Liang, Jiahao Zhang, Haoda Li, <strong>Chen Yang</strong>, Yushi Guan, Nandita Vijaykumar.<br>
             <a href="https://arxiv.org/abs/2210.08398">SPIDR: SDF-based Neural Point Fields for Illumination and Deformation</a>.
             <strong><em>CVPR Workshop</em></strong>, 2022.
           </p>
-
           <h3 data-collapsible="publications">2021</h3>
-          <p data-collapsible="publications">
+          <p data-collapsible="publications" data-paper="HPOF" data-thread="other">
             Bin Ji, <strong>Chen Yang</strong>, Shunyu Yao, Ye Pan.<br>
             <a href="https://dl.acm.org/doi/10.1145/3460426.3463663">HPOF: 3D Human Pose Recovery from Monocular Video with Optical Flow</a>.
             <strong><em>ICMR</em></strong>, 2021.
           </p>
-        </td>
-      </tr>
-    </tbody>
-  </table>
+      </div>
+      <div class="band-foot"><button class="explore-button" type="button" data-target="publications" data-more="查看全部 26 篇论文" data-less="收起" aria-expanded="false">查看全部 26 篇论文</button></div>
+    </section>
 
-  <table style="width:100%; border:0px; border-spacing:0px; border-collapse:separate; margin-right:auto; margin-left:auto;">
-    <tbody>
-      <tr>
-        <td style="padding:20px;width:100%;vertical-align:middle">
-          <h2 class="section-heading">随手记录</h2>
+    <section class="band pair" id="service">
+      <div>
+        <h2>荣誉与奖励</h2>
+        <ul class="ledger">
+          <li><span class="when">2023</span><span>MICCAI Young Scientist Award</span></li>
+          <li><span class="when">2023</span><span>英特尔奖学金</span></li>
+          <li><span class="when">2022</span><span>全国研究生数学建模竞赛二等奖</span></li>
+          <li><span class="when">2021</span><span>国家奖学金</span></li>
+          <li><span class="when">2021</span><span>华为中国大学生 ICT 大赛一等奖</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2>学术服务</h2>
+        <h3>会议审稿</h3>
+        <p>CVPR, ICCV, ECCV, NeurIPS, ICLR, ICML, AAAI, MICCAI, SIGGRAPH (Asia)</p>
+        <h3>期刊审稿</h3>
+        <p>TOG, TMI, TPAMI, TVCG, TIP, TCSVT, TOMM</p>
+        <h3>助教经历</h3>
+        <ul class="ledger">
+          <li><span class="when">2019</span><span>MI 321：仪器总线及虚拟环境课程设计</span></li>
+          <li><span class="when">2020</span><span>MI 318：测控电路</span></li>
+          <li><span class="when">2021</span><span>EE 334：工业测控技术与系统</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band split" id="misc">
+      <div class="band-head"><h2>随手记录</h2></div>
+      <div>
           <p class="misc-intro">
             论文之外，我也喜欢用三维技术记录、重建和生成生活中的片段。
           </p>
@@ -973,27 +971,51 @@
             <div class="misc-carousel-viewport" data-carousel-viewport tabindex="0">
               <div class="misc-carousel-track">
                 <article class="misc-model">
-                  <model-viewer
-                    src="misc/37d7b50f-eab1-4bd9-b25f-3f38761b78ea.glb"
+                  <div class="turntable" data-turntable="images/web/life-scene/" data-frames="59" data-front="31" tabindex="0" role="slider" aria-label="转动场景" aria-valuemin="-62" aria-valuemax="54" aria-valuenow="0" aria-valuetext="正面">
+                    <img src="images/web/life-scene/31.webp" width="1120" height="960" loading="lazy" draggable="false" alt="杨辰坐在白色沙发上、身边围着圆滚滚毛绒玩偶的三维场景">
+                    <span class="turntable-hint">拖动，换个角度看</span>
+                  </div>
+                  <a class="source-photo" href="images/web/life-photo.jpg">
+                    <img src="images/web/life-photo-small.webp" width="360" height="480" loading="lazy" alt="重建这个场景所用的照片">
+                    <span>参考图</span>
+                  </a>
+                  <p class="misc-caption">
+                    <strong>作品 1：</strong>我的一张生活照，由 <strong>AI Agent</strong> 在 Blender 里重建成完整的三维场景。
+                  </p>
+                </article>
+                <article class="misc-model">
+                  <a class="model-open" href="misc/37d7b50f-eab1-4bd9-b25f-3f38761b78ea.glb" data-model>
+                    <img src="images/web/model.webp" width="900" height="900" loading="lazy" alt="由单张照片生成的杨辰三维人像">
+                    <span>查看三维模型</span>
+                  </a>
+                  <template><model-viewer
+                    src="misc/siga-figure.glb"
                     camera-controls
                     auto-rotate
-                    interaction-prompt="auto"
-                    touch-action="none"
+                    interaction-prompt="none"
+                    disable-zoom
+                    touch-action="pan-y"
                     loading="eager"
+                    poster="images/web/model.webp"
                     reveal="auto"
                     camera-orbit="0deg 75deg auto"
                     field-of-view="30deg"
                     environment-image="neutral"
                     exposure="1"
                     shadow-intensity="0.7"
-                    alt="三维模型">
+                    alt="由单张照片生成的杨辰三维人像">
                     <div class="model-progress" slot="progress-bar">正在加载三维模型...</div>
+                    <span class="turntable-hint">拖动，换个角度看</span>
                     <div class="model-error" slot="error">
                       三维模型加载失败。<a href="misc/37d7b50f-eab1-4bd9-b25f-3f38761b78ea.glb">打开 GLB 文件</a>
                     </div>
-                  </model-viewer>
+                  </model-viewer></template>
+                  <a class="source-photo" href="images/chenyangSIGA.jpg">
+                    <img src="images/web/siga-photo-small.webp" width="400" height="400" loading="lazy" alt="生成这个三维人像所用的照片">
+                    <span>参考图</span>
+                  </a>
                   <p class="misc-caption">
-                    <strong>作品 1：</strong>基于单张图像生成的三维场景，记录了东京 <strong>SIGGRAPH Asia 2024</strong> 期间的一个瞬间。
+                    <strong>作品 2：</strong>基于单张图像生成的三维场景，记录了东京 <strong>SIGGRAPH Asia 2024</strong> 期间的一个瞬间。
                   </p>
                 </article>
                 <article class="misc-model">
@@ -1001,7 +1023,7 @@
                     <img class="misc-photo misc-photo-cover" src="images/xiaoyi3d.jpg" loading="lazy" alt="HDC 2026 现场的小艺3D展示">
                   </a>
                   <p class="misc-caption">
-                    <strong>作品 2：</strong><strong>小艺3D</strong>亮相 <strong>HDC 2026</strong>，将单图三维生成技术带入真实的消费级应用。
+                    <strong>作品 3：</strong><strong>小艺3D</strong>亮相 <strong>HDC 2026</strong>，将单图三维生成技术带入真实的消费级应用。
                   </p>
                 </article>
                 <article class="misc-model">
@@ -1009,132 +1031,37 @@
                     <img class="misc-photo" src="images/nuonuo.jpg" loading="lazy" alt="杨辰的猫喏喏">
                   </a>
                   <p class="misc-caption">
-                    <strong>作品 3：</strong><strong>喏喏</strong>，我的猫。它最喜欢做的事，就是趴在我的笔记本电脑键盘上。
+                    <strong>作品 4：</strong><strong>喏喏</strong>，我的猫。它最喜欢做的事，就是趴在我的笔记本电脑键盘上。
                   </p>
                 </article>
               </div>
             </div>
             <button class="misc-carousel-button misc-carousel-next" type="button" data-carousel-next aria-label="下一项">&#8250;</button>
-            <p class="misc-carousel-status" data-carousel-status aria-live="polite">1 / 3</p>
+            <p class="misc-carousel-status" data-carousel-status aria-live="polite">1 / 4</p>
           </div>
-        </td>
-      </tr>
-    </tbody>
-  </table>
+      </div>
+    </section>
+  </main>
 
   <footer class="site-footer">
-    <p class="last-updated">最后更新：2026 年 10 月</p>
-    <div class="visit-counter">
-      <a href="https://www.easycounter.com/">
-        <img src="https://www.easycounter.com/counter.php?chensjtu" alt="网站访问计数">
-      </a>
+    <div class="footer-inner">
+      <p class="footer-line"><span>我相信，</span><span>世界模型将成为</span><span>具身智能的关键基础，</span><span>也是通往 AGI 的重要一步。</span></p>
+      <p class="footer-invite">如果你也在做世界模型、三维生成或具身智能，<a href="mailto:chenyang.res@gmail.com">欢迎来信</a>。</p>
+      <p class="footer-links">
+          <a href="mailto:chenyang.res@gmail.com">邮箱</a>
+          <a rel="me" href="https://scholar.google.com/citations?user=StdXTR8AAAAJ&amp;hl">Google Scholar</a>
+          <a rel="me" href="https://github.com/chensjtu">GitHub</a>
+          <a rel="me" href="https://dblp.org/pid/01/2478-23">DBLP</a>
+          <a rel="me" href="https://orcid.org/0000-0003-4496-7849">ORCID</a>
+          <a href="./cv_zh.pdf">CV</a>
+      </p>
+      <div class="footer-meta">
+        <p class="last-updated">最后更新：2026 年 12 月</p>
+        <a class="visit-counter" href="https://www.easycounter.com/"><img src="https://www.easycounter.com/counter.php?chensjtu" alt="网站访问计数"></a>
+        <a class="to-top" href="#top">回到顶部</a>
+      </div>
     </div>
   </footer>
-
-  <script>
-    document.querySelectorAll('.hover-video, #project-supratex video').forEach(function (video) {
-      var playPreview = function () {
-        video.muted = true;
-        var attempt = video.play();
-        if (attempt && typeof attempt.catch === 'function') {
-          attempt.catch(function () {});
-        }
-      };
-
-      video.addEventListener('canplay', playPreview);
-      if (video.readyState >= 2) {
-        playPreview();
-      }
-      if ('IntersectionObserver' in window) {
-        var previewObserver = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) playPreview();
-          });
-        }, { threshold: 0.1 });
-        previewObserver.observe(video);
-      }
-    });
-
-    document.querySelectorAll('model-viewer').forEach(function (viewer) {
-      var markReady = function () {
-        viewer.classList.add('model-ready');
-      };
-
-      if (viewer.loaded) {
-        markReady();
-      }
-
-      viewer.addEventListener('load', markReady);
-      viewer.addEventListener('progress', function (event) {
-        if (event.detail && event.detail.totalProgress >= 1) {
-          markReady();
-        }
-      });
-      viewer.addEventListener('error', function () {
-        viewer.classList.add('model-failed');
-      });
-    });
-
-    document.querySelectorAll('.explore-button').forEach(function (button) {
-      var target = button.getAttribute('data-target');
-      var className = 'show-' + target;
-
-      button.addEventListener('click', function () {
-        document.body.classList.toggle(className);
-        button.textContent = document.body.classList.contains(className) ? '收起' : '查看全部';
-      });
-    });
-
-    document.querySelectorAll('[data-carousel]').forEach(function (carousel) {
-      var viewport = carousel.querySelector('[data-carousel-viewport]');
-      var cards = Array.from(carousel.querySelectorAll('.misc-model'));
-      var previousButton = carousel.querySelector('[data-carousel-prev]');
-      var nextButton = carousel.querySelector('[data-carousel-next]');
-      var status = carousel.querySelector('[data-carousel-status]');
-      var currentIndex = 0;
-
-      var updateCarousel = function (index) {
-        currentIndex = (index + cards.length) % cards.length;
-        cards[currentIndex].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
-        status.textContent = (currentIndex + 1) + ' / ' + cards.length;
-      };
-
-      previousButton.addEventListener('click', function () {
-        updateCarousel(currentIndex - 1);
-      });
-
-      nextButton.addEventListener('click', function () {
-        updateCarousel(currentIndex + 1);
-      });
-
-      viewport.addEventListener('keydown', function (event) {
-        if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
-          event.preventDefault();
-          updateCarousel(currentIndex + (event.key === 'ArrowLeft' ? -1 : 1));
-        }
-      });
-
-      viewport.addEventListener('scroll', function () {
-        window.requestAnimationFrame(function () {
-          var viewportCenter = viewport.scrollLeft + viewport.clientWidth / 2;
-          var closestIndex = 0;
-          var closestDistance = Infinity;
-
-          cards.forEach(function (card, index) {
-            var cardCenter = card.offsetLeft + card.offsetWidth / 2;
-            var distance = Math.abs(cardCenter - viewportCenter);
-            if (distance < closestDistance) {
-              closestDistance = distance;
-              closestIndex = index;
-            }
-          });
-
-          currentIndex = closestIndex;
-          status.textContent = (currentIndex + 1) + ' / ' + cards.length;
-        });
-      });
-    });
-  </script>
 
 </body>
 

@@ -1,0 +1,146 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes | Chen Yang</title>
+  <meta name="author" content="Jichen Hu, Jiawei Guo, Jiazhong Cen, Chen Yang, Sikuang Li, Wei Shen">
+  <meta name="description" content="WorldAct turns a static 3D Gaussian world into separate objects and a repaired background, so the scene can be edited and used by a robot.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://chensjtu.github.io/papers/worldact.html">
+  <link rel="alternate" hreflang="en" href="https://chensjtu.github.io/papers/worldact.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://chensjtu.github.io/papers/worldact_zh.html">
+  <link rel="alternate" hreflang="x-default" href="https://chensjtu.github.io/papers/worldact.html">
+  <script src="../assets/theme.js?v=aa4977a7"></script>
+  <link rel="stylesheet" href="../global.css?v=bd90e95e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes">
+  <meta property="og:description" content="From a static 3D world to a scene whose objects can be edited, moved, and grasped.">
+  <meta property="og:url" content="https://chensjtu.github.io/papers/worldact.html">
+  <meta property="og:image" content="https://chensjtu.github.io/images/web/worldact.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="citation_title" content="WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes">
+  <meta name="citation_author" content="Jichen Hu">
+  <meta name="citation_author" content="Jiawei Guo">
+  <meta name="citation_author" content="Jiazhong Cen">
+  <meta name="citation_author" content="Chen Yang">
+  <meta name="citation_author" content="Sikuang Li">
+  <meta name="citation_author" content="Wei Shen">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_online_date" content="2026/05/15">
+  <meta name="citation_conference_title" content="Advances in Neural Information Processing Systems (NeurIPS)">
+  <meta name="citation_arxiv_id" content="2605.15843">
+  <meta name="citation_doi" content="10.48550/arXiv.2605.15843">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2605.15843">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "@id": "https://chensjtu.github.io/papers/worldact.html#article",
+    "url": "https://chensjtu.github.io/papers/worldact.html",
+    "headline": "WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes",
+    "description": "WorldAct turns a static 3D Gaussian world into separate objects and a repaired background, so the scene can be edited and used by a robot.",
+    "datePublished": "2026-05-15",
+    "isPartOf": {"@type": "CreativeWork", "name": "Advances in Neural Information Processing Systems (NeurIPS) 2026"},
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "image": "https://chensjtu.github.io/images/web/worldact.jpg",
+    "identifier": ["arXiv:2605.15843", "https://doi.org/10.48550/arXiv.2605.15843"],
+    "sameAs": ["https://arxiv.org/abs/2605.15843", "https://sjtu-deepvisionlab.github.io/WorldAct/", "https://github.com/SJTU-DeepVisionLab/WorldAct"],
+    "keywords": ["interactive 3D worlds", "object-centric scenes", "3D Gaussian splatting", "embodied simulation"],
+    "author": [
+      {"@type":"Person","name":"Jichen Hu"},
+      {"@type":"Person","name":"Jiawei Guo"},
+      {"@type":"Person","name":"Jiazhong Cen"},
+      {"@type":"Person","@id":"https://chensjtu.github.io/#person","name":"Chen Yang","url":"https://chensjtu.github.io/","identifier":"https://orcid.org/0000-0003-4496-7849","sameAs":"https://orcid.org/0000-0003-4496-7849"},
+      {"@type":"Person","name":"Sikuang Li"},
+      {"@type":"Person","name":"Wei Shen"}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","@id":"https://chensjtu.github.io/#person","identifier":{"@type":"PropertyValue","propertyID":"ORCID","value":"0000-0003-4496-7849","url":"https://orcid.org/0000-0003-4496-7849"},"sameAs":"https://orcid.org/0000-0003-4496-7849"}
+  </script>
+  <link rel="icon" type="image/png" sizes="64x64" href="../images/web/icon.png">
+</head>
+<body class="paper-page">
+  <main class="paper-page-shell">
+    <nav class="paper-page-nav" aria-label="Paper navigation">
+      <a href="../index.html">← Chen Yang</a>
+      <span><strong>English</strong> &nbsp;/&nbsp; <a href="worldact_zh.html" lang="zh-CN">中文</a></span>
+      <button class="theme-switch" type="button" aria-label="Switch between light and dark" title="Switch between light and dark"></button>
+    </nav>
+    <article>
+      <header class="paper-page-header">
+        <p class="paper-kicker">Interactive 3D worlds</p>
+        <h1>WorldAct: Activating Monolithic 3D Worlds into <span class="keep">Interactive-Ready</span> <span class="keep">Object-Centric</span> Scenes</h1>
+        <p class="paper-authors">Jichen Hu*, Jiawei Guo*, Jiazhong Cen*, <strong><a href="../index.html">Chen Yang</a></strong>, Sikuang Li, Wei Shen</p>
+        <p class="paper-venue"><strong>NeurIPS</strong>, 2026</p>
+        <p class="paper-role">Chen Yang initiated the project and mentored the research.</p>
+        <div class="paper-resource-links" aria-label="Paper resources">
+          <a href="https://sjtu-deepvisionlab.github.io/WorldAct/">Project Page</a>
+          <a href="https://arxiv.org/abs/2605.15843">arXiv</a>
+          <a href="https://arxiv.org/pdf/2605.15843">PDF</a>
+          <a href="https://github.com/SJTU-DeepVisionLab/WorldAct">Code</a>
+          <a href="https://huggingface.co/datasets/sjtu-deepvision-lab/WorldAct_data">Data</a>
+        </div>
+        <ul class="paper-tags" aria-label="Research keywords">
+          <li>World Models</li><li>Object-Centric Scenes</li><li>Embodied Simulation</li>
+        </ul>
+      </header>
+      <figure class="paper-hero"><video autoplay loop muted playsinline controls preload="metadata" poster="../images/web/worldact.jpg" aria-label="WorldAct demo: a robot arm working in a converted 3D scene"><source src="../videos/web/worldact.mp4" type="video/mp4"></video></figure>
+      <section class="paper-section" aria-labelledby="worldact-tldr">
+        <h2 id="worldact-tldr">TL;DR</h2>
+        <p class="paper-summary">Generated 3D worlds look real, but everything in them is one solid piece. WorldAct finds the objects in such a world, takes them apart, repairs what was behind them, and puts clean copies back, so people can edit the scene and robots can act in it.</p>
+      </section>
+      <section class="paper-section" aria-labelledby="worldact-overview">
+        <h2 id="worldact-overview">Overview</h2>
+        <p>Recent 3D world models can generate large, coherent scenes from text or images. Their output, however, is usually a single set of 3D Gaussians in which a cup, a table, and a wall are fused together. Nothing can be picked up, moved, or replaced, which limits these worlds both as creative material and as places to train embodied agents.</p>
+        <p>WorldAct takes such a scene as input, whether generated or reconstructed, and converts it without manual annotation. The result keeps the look of the original while giving each object its own Gaussians and mesh, and the background its own collision geometry.</p>
+        <figure class="paper-hero"><img src="../images/worldact-teaser.png" width="1110" height="486" loading="lazy" alt="Left: the original static scene. Right: the same scene with separate objects that a robot arm picks up and moves."></figure>
+      </section>
+      <section class="paper-section" aria-labelledby="worldact-method">
+        <h2 id="worldact-method">How it works</h2>
+        <ol class="paper-contributions">
+          <li><strong>Find.</strong> A vision-language agent looks through rendered views of the scene and names the objects that could be handled.</li>
+          <li><strong>Separate.</strong> Each object is segmented across views, and the masks are lifted into 3D to split its Gaussians from the rest of the scene.</li>
+          <li><strong>Repair.</strong> The holes left behind are inpainted and brought back to 3D, and a simplified mesh of the background provides collision geometry.</li>
+          <li><strong>Regenerate.</strong> The agent picks the clearest view of each object, from which a complete 3D asset is generated.</li>
+          <li><strong>Reassemble.</strong> Every asset is aligned to its original place, with terms that keep it touching its support and out of other surfaces.</li>
+        </ol>
+      </section>
+      <section class="paper-section" aria-labelledby="worldact-contributions">
+        <h2 id="worldact-contributions">Key contributions</h2>
+        <ul class="paper-contributions">
+          <li>A framework that converts monolithic 3D scenes into decomposed environments ready for object-level editing and manipulation.</li>
+          <li>An agent-driven pipeline that discovers objects, decomposes the scene, restores the background, and rebuilds object assets without manual annotation.</li>
+          <li>An evaluation centered on use, covering scene editing, robotic grasping, visual quality, and a user study.</li>
+        </ul>
+      </section>
+      <section class="paper-section" aria-labelledby="worldact-results">
+        <h2 id="worldact-results">What the experiments show</h2>
+        <ul class="paper-contributions">
+          <li><strong>The agent finds far more objects.</strong> Recall of interactable objects rises from 23.8% to 78.8% on Marble scenes and from 8.1% to 71.0% on HY-World scenes.</li>
+          <li><strong>Robots can learn in the converted scenes.</strong> A pretrained policy failed all 10 grasps of both a cup and a thin bottle. After fine-tuning on 20 demonstrations per object, collected automatically in the scene, it succeeded 10 out of 10 times with the cup and 7 out of 10 with the bottle.</li>
+          <li><strong>Objects get better, at a small cost to the whole.</strong> With 20 participants rating on a five-point scale, regenerated objects rose from 2.49 to 3.75 in overall quality, while converted scenes scored slightly lower than the originals, 4.13 against 4.41.</li>
+          <li><strong>It runs on one consumer GPU.</strong> Converting a scene typically takes about an hour on a single RTX 3090.</li>
+        </ul>
+        <p>Current limits: mass and friction are still set by hand, and only rigid objects are supported.</p>
+      </section>
+      <section class="paper-section" aria-labelledby="worldact-citation">
+        <h2 id="worldact-citation">Citation</h2>
+        <pre class="paper-citation">@inproceedings{hu2026worldact,
+  title={{WorldAct}: Activating Monolithic {3D} Worlds into Interactive-Ready Object-Centric Scenes},
+  author={Hu, Jichen and Guo, Jiawei and Cen, Jiazhong and Yang, Chen and Li, Sikuang and Shen, Wei},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2026},
+  eprint={2605.15843},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2605.15843}
+}</pre>
+      </section>
+    </article>
+    <footer class="paper-page-footer"><a href="../index.html#publications">← Back to Chen Yang's publications</a></footer>
+  </main>
+</body>
+</html>

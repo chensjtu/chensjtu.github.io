@@ -1,0 +1,129 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SUPRA-Tex: 3D Generation with Super-Aligned Texture | Chen Yang</title>
+  <meta name="author" content="Chen Yang, Jiemin Fang, Fanpeng Meng, Zihao Huang, Jichen Pang, Guanjun Wu, Zhikuan Bao, Qi Tian">
+  <meta name="description" content="SUPRA-Tex turns a single image into a relightable PBR 3D asset whose textures stay aligned with the reference image.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://chensjtu.github.io/papers/supratex.html">
+  <link rel="alternate" hreflang="en" href="https://chensjtu.github.io/papers/supratex.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://chensjtu.github.io/papers/supratex_zh.html">
+  <link rel="alternate" hreflang="x-default" href="https://chensjtu.github.io/papers/supratex.html">
+  <script src="../assets/theme.js?v=aa4977a7"></script>
+  <link rel="stylesheet" href="../global.css?v=bd90e95e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="SUPRA-Tex: 3D Generation with Super-Aligned Texture">
+  <meta property="og:description" content="Reference-aligned, relightable PBR textures for single-image 3D generation.">
+  <meta property="og:url" content="https://chensjtu.github.io/papers/supratex.html">
+  <meta property="og:image" content="https://chensjtu.github.io/images/web/supratex.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="citation_title" content="SUPRA-Tex: 3D Generation with Super-Aligned Texture">
+  <meta name="citation_author" content="Chen Yang">
+  <meta name="citation_author" content="Jiemin Fang">
+  <meta name="citation_author" content="Fanpeng Meng">
+  <meta name="citation_author" content="Zihao Huang">
+  <meta name="citation_author" content="Jichen Pang">
+  <meta name="citation_author" content="Guanjun Wu">
+  <meta name="citation_author" content="Zhikuan Bao">
+  <meta name="citation_author" content="Qi Tian">
+  <meta name="citation_publication_date" content="2027">
+  <meta name="citation_online_date" content="2026/10/15">
+  <meta name="citation_conference_title" content="International Conference on Learning Representations (ICLR)">
+  <meta name="citation_arxiv_id" content="2610.22352">
+  <meta name="citation_doi" content="10.48550/arXiv.2610.22352">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2610.22352">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "@id": "https://chensjtu.github.io/papers/supratex.html#article",
+    "url": "https://chensjtu.github.io/papers/supratex.html",
+    "headline": "SUPRA-Tex: 3D Generation with Super-Aligned Texture",
+    "description": "SUPRA-Tex turns a single image into a relightable PBR 3D asset whose textures stay aligned with the reference image.",
+    "datePublished": "2026-10-15",
+    "isPartOf": {"@type": "CreativeWork", "name": "International Conference on Learning Representations (ICLR) 2027"},
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "image": "https://chensjtu.github.io/images/web/supratex.jpg",
+    "identifier": ["arXiv:2610.22352", "https://doi.org/10.48550/arXiv.2610.22352"],
+    "sameAs": ["https://arxiv.org/abs/2610.22352", "https://supra-3d.github.io/supratex/", "https://github.com/Supra-3D/supra-tex"],
+    "keywords": ["single-image 3D generation", "3D texture generation", "PBR materials", "texture alignment"],
+    "author": [
+      {"@type":"Person","@id":"https://chensjtu.github.io/#person","name":"Chen Yang","url":"https://chensjtu.github.io/","identifier":"https://orcid.org/0000-0003-4496-7849","sameAs":"https://orcid.org/0000-0003-4496-7849"},
+      {"@type":"Person","name":"Jiemin Fang"},
+      {"@type":"Person","name":"Fanpeng Meng"},
+      {"@type":"Person","name":"Zihao Huang"},
+      {"@type":"Person","name":"Jichen Pang"},
+      {"@type":"Person","name":"Guanjun Wu"},
+      {"@type":"Person","name":"Zhikuan Bao"},
+      {"@type":"Person","name":"Qi Tian"}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","@id":"https://chensjtu.github.io/#person","identifier":{"@type":"PropertyValue","propertyID":"ORCID","value":"0000-0003-4496-7849","url":"https://orcid.org/0000-0003-4496-7849"},"sameAs":"https://orcid.org/0000-0003-4496-7849"}
+  </script>
+  <link rel="icon" type="image/png" sizes="64x64" href="../images/web/icon.png">
+</head>
+<body class="paper-page">
+  <main class="paper-page-shell">
+    <nav class="paper-page-nav" aria-label="Paper navigation">
+      <a href="../index.html">← Chen Yang</a>
+      <span><strong>English</strong> &nbsp;/&nbsp; <a href="supratex_zh.html" lang="zh-CN">中文</a></span>
+      <button class="theme-switch" type="button" aria-label="Switch between light and dark" title="Switch between light and dark"></button>
+    </nav>
+    <article>
+      <header class="paper-page-header">
+        <p class="paper-kicker">Single-image 3D generation</p>
+        <h1>SUPRA-Tex: 3D Generation with <span class="keep">Super-Aligned</span> Texture</h1>
+        <p class="paper-authors"><strong><a href="../index.html">Chen Yang*</a></strong>, Jiemin Fang*, Fanpeng Meng*, Zihao Huang, Jichen Pang, Guanjun Wu, Zhikuan Bao, Qi Tian</p>
+        <p class="paper-venue"><strong>ICLR</strong>, 2027</p>
+        <div class="paper-resource-links" aria-label="Paper resources">
+          <a href="https://supra-3d.github.io/supratex/">Project Page</a>
+          <a href="https://arxiv.org/abs/2610.22352">arXiv</a>
+          <a href="https://arxiv.org/pdf/2610.22352">PDF</a>
+          <a href="https://github.com/Supra-3D/supra-tex">Code</a>
+          <a href="https://huggingface.co/supra3d/supra-tex">Model Weights</a>
+          <a href="https://huggingface.co/spaces/UniLat3D/Supra-Tex">Live Demo</a>
+        </div>
+        <ul class="paper-tags" aria-label="Research keywords">
+          <li>Image-to-3D</li><li>PBR Materials</li><li>Texture Alignment</li>
+        </ul>
+      </header>
+      <figure class="paper-hero"><video autoplay loop muted playsinline controls preload="metadata" poster="../images/web/supratex.jpg" aria-label="SUPRA-Tex reference-aligned 3D texture generation demo"><source src="../videos/web/supratex.mp4" type="video/mp4"></video></figure>
+      <section class="paper-section" aria-labelledby="supratex-tldr">
+        <h2 id="supratex-tldr">TL;DR</h2>
+        <p class="paper-summary">From a single image, SUPRA-Tex builds a relightable PBR 3D asset whose textures stay locked to the reference, down to fine lettering, patterns, and material boundaries. It aligns observed materials to the mesh surface first, then completes the regions the image does not show.</p>
+      </section>
+      <section class="paper-section" aria-labelledby="supratex-abstract">
+        <h2 id="supratex-abstract">Abstract</h2>
+        <p>Single-image 3D generation should dress a 3D mesh with relightable materials while faithfully preserving the visual details of a reference image. Existing methods either introduce artifacts when fusing inconsistent multi-view predictions or lose fine details through implicit image-feature conditioning. SUPRA-Tex decouples visible-material estimation, surface alignment, and observation-guided 3D completion, so that the 3D generator, trained on limited 3D data, can focus on preserving visible evidence and completing unobserved surfaces. An MLLM-based image editing model first predicts lighting-separated PBR maps in the reference view. These maps are projected onto the visible surface and encoded by the pretrained material VAE encoder into native observation latents that share the latent space of the generation target. An interleaved flow transformer then holds these latents as fixed, read-only anchors while alternating unobserved-region and full-surface updates to generate complete material latents. The result is What You See Is What You Get fidelity on visible regions and coherent completion on unobserved surfaces. Trained solely on public datasets, SUPRA-Tex achieves SOTA performance in both geometry-conditioned texturing and end-to-end asset generation, matching or even exceeding leading commercial systems on in-the-wild images.</p>
+      </section>
+      <section class="paper-section" aria-labelledby="supratex-contributions">
+        <h2 id="supratex-contributions">Key contributions</h2>
+        <ul class="paper-contributions">
+          <li>Establishes surface-aligned material observations before 3D generation, so the generator can focus on preserving reference details and completing unobserved surfaces.</li>
+          <li>Introduces native observation encoding, which projects reference-view PBR estimates onto valid surface locations and encodes partial materials in the target latent space.</li>
+          <li>Proposes an interleaved flow transformer that uses fixed, read-only observation anchors and alternates unobserved-region and full-surface updates for coherent material completion.</li>
+          <li>Trained solely on public datasets; with synthetic back-view conditioning, it was preferred over each of five commercial systems for both input alignment and visual quality across 512 paired human evaluations.</li>
+        </ul>
+      </section>
+      <section class="paper-section" aria-labelledby="supratex-citation">
+        <h2 id="supratex-citation">Citation</h2>
+        <pre class="paper-citation">@inproceedings{yang2026supratex,
+  title={{SUPRA-Tex}: 3D Generation with Super-Aligned Texture},
+  author={Yang, Chen and Fang, Jiemin and Meng, Fanpeng and Huang, Zihao and Pang, Jichen and Wu, Guanjun and Bao, Zhikuan and Tian, Qi},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
+  eprint={2610.22352},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2610.22352}
+}</pre>
+      </section>
+    </article>
+    <footer class="paper-page-footer"><a href="../index.html#publications">← Back to Chen Yang's publications</a></footer>
+  </main>
+</body>
+</html>

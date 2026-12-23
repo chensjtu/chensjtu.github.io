@@ -1,7 +1,7 @@
 {
   "schema": "academic-publications",
   "version": "1.0",
-  "last_updated": "2026-10-20",
+  "last_updated": "2026-12-22",
   "author": {
     "name": "Chen Yang",
     "name_zh": "杨辰",
@@ -54,10 +54,11 @@
         "Zhikuan Bao",
         "Qi Tian"
       ],
-      "year": 2026,
-      "venue": "arXiv",
-      "type": "preprint",
+      "year": 2027,
+      "venue": "ICLR",
+      "type": "conference-paper",
       "urls": {
+        "details": "https://chensjtu.github.io/papers/supratex.html",
         "project": "https://supra-3d.github.io/supratex/",
         "arxiv": "https://arxiv.org/abs/2610.22352",
         "code": "https://github.com/Supra-3D/supra-tex",
@@ -75,9 +76,9 @@
       "id": "sculpt",
       "title": "SCULPT: Subtractive Composition for 3D Part Generation",
       "authors": ["Sikuang Li", "Chen Yang", "Jiemin Fang", "Jiazhong Cen", "Yuhe Wei", "Jichen Pang", "Wei Shen", "Qi Tian"],
-      "year": 2026,
-      "venue": "arXiv",
-      "type": "preprint",
+      "year": 2027,
+      "venue": "ICLR",
+      "type": "conference-paper",
       "doi": "10.48550/arXiv.2608.13541",
       "urls": {
         "details": "https://chensjtu.github.io/papers/sculpt.html",
@@ -91,6 +92,24 @@
       "contribution_note": "Chen Yang is a co-first author and provided research guidance."
     },
     {
+      "id": "surgical-simulation-monocular",
+      "title": "Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos",
+      "display_title": "VDSim: Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos",
+      "authors": ["Kailing Wang", "Chen Yang", "Keyang Zhao", "Xiaokang Yang", "Wei Shen"],
+      "year": 2026,
+      "venue": "IEEE Transactions on Medical Imaging (TMI)",
+      "type": "journal-article",
+      "urls": {
+        "details": "https://chensjtu.github.io/papers/surgisim.html",
+        "project": "https://namaenashibot.github.io/000_SurgiSim/",
+        "arxiv": "https://arxiv.org/abs/2412.02359",
+        "pdf": "https://arxiv.org/pdf/2412.02359",
+        "repository": "https://github.com/NamaeNashiBot/SurgiSim"
+      },
+      "keywords": ["surgical simulation", "3D Gaussian splatting", "visco-elastic deformation"],
+      "contribution_note": "Kailing Wang and Chen Yang contributed equally."
+    },
+    {
       "id": "worldact",
       "title": "WorldAct: Activating Monolithic 3D Worlds into Interactive-Ready Object-Centric Scenes",
       "authors": ["Jichen Hu", "Jiawei Guo", "Jiazhong Cen", "Chen Yang", "Sikuang Li", "Wei Shen"],
@@ -99,10 +118,12 @@
       "type": "conference",
       "doi": "10.48550/arXiv.2605.15843",
       "urls": {
+        "details": "https://chensjtu.github.io/papers/worldact.html",
         "project": "https://sjtu-deepvisionlab.github.io/WorldAct/",
         "arxiv": "https://arxiv.org/abs/2605.15843",
         "pdf": "https://arxiv.org/pdf/2605.15843",
-        "repository": "https://github.com/SJTU-DeepVisionLab/WorldAct"
+        "code": "https://github.com/SJTU-DeepVisionLab/WorldAct",
+        "data": "https://huggingface.co/datasets/sjtu-deepvision-lab/WorldAct_data"
       },
       "keywords": ["interactive 3D worlds", "object-centric scenes", "3D Gaussian splatting"],
       "contribution_note": "Chen Yang is a co-author and proposed the idea."
@@ -122,7 +143,7 @@
         "arxiv": "https://arxiv.org/abs/2603.21295",
         "pdf": "https://arxiv.org/pdf/2603.21295",
         "code": "https://github.com/Jumpat/TIGON",
-        "models": "https://huggingface.co/collections/jiazhongc/tigon-6913e091c20895d0655238cb",
+        "models": "https://huggingface.co/JumpCat/TIGON",
         "venue": "https://openaccess.thecvf.com/content/CVPR2026/html/Cen_Text-Image_Conditioned_3D_Generation_CVPR_2026_paper.html",
         "openalex": "https://openalex.org/W7140208534",
         "semantic_scholar": "https://www.semanticscholar.org/paper/341ffe36febe6bb95c2f4ae957c42b14fe212e03"
@@ -210,7 +231,7 @@
       "venue": "AAAI",
       "type": "conference-paper",
       "urls": {
-        "arxiv": "https://arxiv.org/abs/2412.08031"
+        "arxiv": "https://arxiv.org/abs/2312.00860"
       }
     },
     {
@@ -221,7 +242,7 @@
       "venue": "MICCAI",
       "type": "conference-paper",
       "urls": {
-        "arxiv": "https://arxiv.org/abs/2412.08032"
+        "paper": "https://papers.miccai.org/miccai-2025/0288-Paper1355.html"
       }
     },
     {
@@ -279,17 +300,6 @@
       }
     },
     {
-      "id": "surgical-simulation-monocular",
-      "title": "Realistic surgical simulation from monocular videos",
-      "authors": ["Kailing Wang", "Chen Yang", "Keyang Zhao", "Xiaokang Yang", "Wei Shen"],
-      "year": 2024,
-      "venue": "arXiv preprint",
-      "type": "preprint",
-      "urls": {
-        "arxiv": "https://arxiv.org/abs/2403.17744"
-      }
-    },
-    {
       "id": "sg-gs",
       "title": "SG-GS: Photo-realistic Animatable Human Avatars with Semantically-Guided Gaussian Splatting",
       "authors": ["Chen Yang", "Haoyu Zhao", "Hao Wang", "Xingyue Zhao", "Wei Shen"],
@@ -297,7 +307,7 @@
       "venue": "arXiv preprint",
       "type": "preprint",
       "urls": {
-        "arxiv": "https://arxiv.org/abs/2404.11368"
+        "arxiv": "https://arxiv.org/abs/2408.09665"
       }
     },
     {
@@ -308,7 +318,7 @@
       "venue": "arXiv preprint",
       "type": "preprint",
       "urls": {
-        "arxiv": "https://arxiv.org/abs/2404.10642"
+        "arxiv": "https://arxiv.org/abs/2408.09663"
       }
     },
     {
@@ -379,7 +389,7 @@
       "venue": "arXiv preprint",
       "type": "preprint",
       "urls": {
-        "arxiv": "https://arxiv.org/abs/2209.09904"
+        "arxiv": "https://arxiv.org/abs/2212.02789"
       }
     },
     {
